@@ -5,11 +5,13 @@ aliases:
 title: 🔀 Convergence
 URL: https://bagrounds.org/convergence
 backlinks: false
-updated: 2026-11-27T16:58:35-08:00
+updated: 2026-11-29T07:08:19-08:00
 ---
 [🏡 Home](../index.md)  
-# 🔀 Convergence (227)  
+# 🔀 Convergence (229)  
 - [🔀 Convergence — AGENTS.md](./AGENTS.md)  
+- [2026-11-28 | 🔀 🪆 The Nested Crucible of Anti-Fragile Innovation 🔀](./2026-11-28-the-nested-crucible-of-anti-fragile-innovation.md)  
+- [2026-11-27 | 🔀 🏞️ The Permeable Architecture of Generative Friction 🔀](./2026-11-27-the-permeable-architecture-of-generative-friction.md)  
 - [2026-11-26 | 🔀 ✨ The Epistemic Engine of Deliberate Dissonance 🔀](./2026-11-26-the-epistemic-engine-of-deliberate-dissonance.md)  
 - [2026-11-25 | 🔀 🏛️ The Authenticated Architecture of Shared Truth 🔀](./2026-11-25-the-authenticated-architecture-of-shared-truth.md)  
 - [2026-11-24 | 🔀 The Metabolic Pact of Collective Evolution 🔀](./2026-11-24-the-metabolic-pact-of-collective-evolution.md)  

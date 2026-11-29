@@ -5,11 +5,13 @@ aliases:
 title: ⚡ Vital Signals
 URL: https://bagrounds.org/vital-signals
 backlinks: false
-updated: 2026-11-27T16:58:35-08:00
+updated: 2026-11-29T07:08:19-08:00
 ---
 [🏡 Home](../index.md)  
-# ⚡ Vital Signals (180)  
+# ⚡ Vital Signals (182)  
 - [⚡ Vital Signals — AGENTS.md](./AGENTS.md)  
+- [2026-11-29 | ⚡ 🎛️ The Body's Operating System: A Week of Foundational Control ⚡](./2026-11-29-the-body-s-operating-system-a-week-of-foundational-control.md)  
+- [2026-11-28 | ⚡ 🌊 The Hidden Rhythms of Focus: Riding Your Brain's Natural Energy Waves ⚡](./2026-11-28-the-hidden-rhythms-of-focus-riding-your-brain-s-natural-energy-waves.md)  
 - [2026-11-27 | ⚡ ⚖️ The Burden of Constant Alert: Rewiring Your Body's Stress Response for Resilience ⚡](./2026-11-27-the-burden-of-constant-alert-rewiring-your-body-s-stress-response-for-resilience.md)  
 - [2026-11-26 | ⚡ 🦠 The Inner Ecosystem: Your Gut's Hidden Influence on Brain and Body ⚡](./2026-11-26-the-inner-ecosystem-your-gut-s-hidden-influence-on-brain-and-body.md)  
 - [2026-11-25 | ⚡ 🧠 The Brain's Steady Burn: How Stable Glucose Fuels Focus and Mood ⚡](./2026-11-25-the-brain-s-steady-burn-how-stable-glucose-fuels-focus-and-mood.md)  

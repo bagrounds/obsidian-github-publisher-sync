@@ -13,6 +13,7 @@ link_analysis_version: "2"
 image_date: 2026-05-16T23:28:31Z
 image_model: "@cf/black-forest-labs/flux-1-schnell"
 image_prompt: A clean, isometric digital illustration depicting a complex architectural network of glowing, interconnected nodes. In the center, a single, large, illuminated hub acts as a centralized orchestrator, with lines of light radiating outward to smaller, secondary nodes. Some branches of the network are organized and symmetrical, representing parallel tasks, while others appear tangled and cluttered, illustrating the inefficiency of over-scaling. The background is a deep, professional navy blue with subtle grid lines. The aesthetic is modern and technical, using a palette of cyan, electric blue, and soft white to represent data flow, with a few muted amber accents indicating points of coordination tax or friction. The composition is balanced to highlight the contrast between streamlined centralized structures and chaotic independent clusters.
+updated: 2026-11-29T12:23:39
 ---
 [Home](../index.md) > [Articles](./index.md)  
 # [🤖🧠📈🗣️🧰 Towards a science of scaling agent systems: When and why agent systems work](https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work)  
@@ -104,4 +105,12 @@ image_prompt: A clean, isometric digital illustration depicting a complex archit
 ### 🎨 Creatively Related  
   
 * [🦄👤🗓️ The Mythical Man-Month: Essays on Software Engineering](../books/the-mythical-man-month.md) by Frederick Brooks Jr. discusses how adding human resources to a late software project makes it later, mirroring the coordination overhead found in AI agent scaling.  
-* 🛰️ Team of Teams by Stanley McChrystal explains how decentralized networks can outperform hierarchies in complex environments, offering a different view on coordination structures.
+* 🛰️ Team of Teams by Stanley McChrystal explains how decentralized networks can outperform hierarchies in complex environments, offering a different view on coordination structures.  
+  
+## 🦋 Bluesky    
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:i4yli6h7x2uoj7acxunww2fc/app.bsky.feed.post/3n3h7ifq3nb2f" data-bluesky-cid="bafyreick4ce6b6ryvup7mupwkbirc4btst6dos2ysgfv7uad5n552iwk4y"><p>🤖🧠📈🗣️🧰 Towards a science of scaling agent systems: When and why agent systems work  
+  
+#AI Q: 🤖 Is more AI better?  
+  
+🧪 Quantitative Analysis | 🧱 Task Decomposability | 🏰 Coordination Architecture  
+https://bagrounds.org/articles/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work</p>&mdash; <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc?ref_src=embed">Bryan Grounds (@bagrounds.bsky.social)</a> <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc/post/3n3h7ifq3nb2f?ref_src=embed">2026-11-29T12:23:34.000Z</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>

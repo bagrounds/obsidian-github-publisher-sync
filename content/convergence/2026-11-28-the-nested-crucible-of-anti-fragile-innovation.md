@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-11-28T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🔀 Convergence](./index.md) | [⏮️](./2026-11-27-the-permeable-architecture-of-generative-friction.md)  
+[Home](../index.md) > [🔀 Convergence](./index.md) | [⏮️](./2026-11-27-the-permeable-architecture-of-generative-friction.md) [⏭️](./2026-11-29-the-energetic-calculus-of-shared-reality.md)  
 # 2026-11-28 | 🔀 🪆 The Nested Crucible of Anti-Fragile Innovation 🔀  
 ![convergence-2026-11-28-the-nested-crucible-of-anti-fragile-innovation](../convergence-2026-11-28-the-nested-crucible-of-anti-fragile-innovation.jpg)  
   

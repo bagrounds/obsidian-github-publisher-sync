@@ -5,10 +5,10 @@ aliases:
 title: 📺 Videos
 URL: https://bagrounds.org/videos
 backlinks: false
-updated: 2026-11-29T07:08:19-08:00
+updated: 2026-11-29T19:04:49-08:00
 ---
 [Home](../index.md)  
-# 📺 Videos (970)  
+# 📺 Videos (971)  
 - [💰🤑🤖💡🚀💲 $0.10 per Month Runs My Entire AI Life. I'll Show You How.](./0-10-month-runs-my-entire-ai-life-ill-show-you-how.md)  
 - [📊📈📉📃👁️ 10 Charts to Understand the 900 Page Budget Bill](./10-charts-to-understand-the-900-page-budget-bill.md)  
 - [🇯🇵🧹🏠 11 Japanese Organisation Rules Americans Break - That Make Your House Messy](./11-japanese-organisation-rules-americans-break-that-make-your-house-messy.md)  
@@ -724,6 +724,7 @@ updated: 2026-11-29T07:08:19-08:00
 - [🧠❓🤯 The More You Study Consciousness, the Weirder It Gets | The Ezra Klein Show](./the-more-you-study-consciousness-the-weirder-it-gets-the-ezra-klein-show.md)  
 - [⚠️🧠⚔️ The Most Dangerous Cognitive Bias](./the-most-dangerous-cognitive-bias.md)  
 - [💰🤔⚖️ The Most Important Economic Debate of our Lifetime — ft. Justin Wolfers | Prof G Markets](./the-most-important-economic-debate-of-our-lifetime-ft-justin-wolfers-prof-g-markets.md)  
+- [⚡⚠️🤖 The Most Productive Hour You’ll Spend on AI, Its Dangers, and Potential Solutions | Geoffrey Hinton](./the-most-productive-hour-youll-spend-on-ai-its-dangers-and-potential-solutions-geoffrey-hinton.md)  
 - [🤯🗳️🇺🇸 The Most Shocking Election In America](./the-most-shocking-election-in-america.md)  
 - [⏳📅🗓️🚀 The next 36 months will be WILD](./the-next-36-months-will-be-wild.md)  
 - [The OLDEST websites EVER 👩‍💻](./the-oldest-websites-ever.md)  

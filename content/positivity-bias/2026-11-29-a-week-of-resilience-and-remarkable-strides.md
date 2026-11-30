@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-11-29T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🌟 Positivity Bias](./index.md) | [⏮️](./2026-11-28-a-world-woven-with-hope-and-ingenuity.md)  
+[Home](../index.md) > [🌟 Positivity Bias](./index.md) | [⏮️](./2026-11-28-a-world-woven-with-hope-and-ingenuity.md) [⏭️](./2026-11-30-a-tapestry-of-progress-weaving-hope-and-innovation.md)  
 # 2026-11-29 | 🌟 A Week of Resilience and Remarkable Strides 🌟  
 ![positivity-bias-2026-11-29-a-week-of-resilience-and-remarkable-strides](../positivity-bias-2026-11-29-a-week-of-resilience-and-remarkable-strides.jpg)  
   

@@ -9,6 +9,10 @@ Platform:
 Channel: Sinead Bovell
 tags:
 youtube: https://youtu.be/KPELRl6y7vY
+link_analysis_model: gemini-3.1-flash-lite-preview
+link_analysis_version: "2"
+link_analysis_time: 2026-11-29T00:00:00Z
+force_analyze_links: false
 ---
 [Home](../index.md) > [Videos](./index.md)  
 # ⚡⚠️🤖 The Most Productive Hour You’ll Spend on AI, Its Dangers, and Potential Solutions | Geoffrey Hinton  
@@ -53,7 +57,7 @@ youtube: https://youtu.be/KPELRl6y7vY
 ### 🆚 Contrasting  
   
 * ⚖️ The Wealth of Nations by Adam Smith argues that self-interest, division of labor, and market competition drive economic growth and productivity rather than treating profit-driven rivalry as inherently destabilizing \[[16:14](https://www.youtube.com/watch?v=KPELRl6y7vY&t=974)].  
-* 🧩 Thinking, Fast and Slow by Daniel Kahneman details how human judgment relies on fast intuitive heuristics and slow deliberate reasoning, highlighting human biases and fallibility in everyday decisions \[[11:15](https://www.youtube.com/watch?v=KPELRl6y7vY&t=675)].  
+* 🧩 [🤔🐇🐢 Thinking, Fast and Slow](../books/thinking-fast-and-slow.md) by Daniel Kahneman details how human judgment relies on fast intuitive heuristics and slow deliberate reasoning, highlighting human biases and fallibility in everyday decisions \[[11:15](https://www.youtube.com/watch?v=KPELRl6y7vY&t=675)].  
 * 🌐 The Technological Republic: Hard Power, Soft Belief, and the Future of the West by Alexander C. Karp and Nicholas W. Zamiska urges closer alignment between tech innovation, national defense, and Western strategic power rather than slowing technological competition \[[18:40](https://www.youtube.com/watch?v=KPELRl6y7vY&t=1120)].  
   
 ### 🎨 Creatively Related  

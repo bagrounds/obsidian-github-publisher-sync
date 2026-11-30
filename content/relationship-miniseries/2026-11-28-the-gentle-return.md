@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-11-28T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [💑 Relationship Miniseries](./index.md) | [⏮️](./2026-11-27-the-weight-of-shielding.md)  
+[Home](../index.md) > [💑 Relationship Miniseries](./index.md) | [⏮️](./2026-11-27-the-weight-of-shielding.md) [⏭️](./2026-11-29-the-gentle-return-weekly-recap-and-reflection.md)  
 # 2026-11-28 | 💑 The Gentle Return 💑  
 ![relationship-miniseries-2026-11-28-the-gentle-return](../relationship-miniseries-2026-11-28-the-gentle-return.jpg)  
   

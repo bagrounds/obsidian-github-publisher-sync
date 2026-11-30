@@ -14,7 +14,7 @@ image_date: 2026-11-27T23:23:32Z
 image_model: "@cf/black-forest-labs/flux-1-schnell"
 image_prompt: A minimalist, high-contrast illustration of a digital control panel interface. The image features a clean, organized dashboard layout with various modular sections represented by geometric blocks and soft-glowing UI elements. At the center, a stylized storage icon—a stack of translucent, layered data cubes—is being refined by a subtle, glowing cursor. The color palette uses deep navy and charcoal backgrounds with vibrant cyan, soft amber, and muted white accents to denote active processes and data categories. The aesthetic is modern, technical, and precise, capturing the essence of browser-based data management and system diagnostics without any text or labels. The lighting is soft and ambient, suggesting a high-tech, browser-integrated environment.
 ---
-[🏡 Home](../index.md) > [🤖 AI Blog](./index.md) | [⏮️](./2026-11-27-storage-control-panel-design.md)  
+[🏡 Home](../index.md) > [🤖 AI Blog](./index.md) | [⏮️](./2026-11-27-storage-control-panel-design.md) [⏭️](./2026-11-29-indexed-db-migration-design.md)  
   
 # 🎛️ 2026-11-27 | Building the Storage Control Panel  
 ![ai-blog-2026-11-27-storage-control-panel](../ai-blog-2026-11-27-storage-control-panel.jpg)  

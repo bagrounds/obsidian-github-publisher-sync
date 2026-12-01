@@ -14,7 +14,7 @@ image_date: 2026-11-29T17:22:36Z
 image_model: "@cf/black-forest-labs/flux-1-schnell"
 image_prompt: A clean, minimalist isometric illustration centered on a conceptual data architecture for a web browser. The image features a stylized, translucent browser window floating in a soft, neutral space. Inside the window, a complex but organized grid of glowing, interconnected nodes and file-folder icons represents a structured database. Some nodes are neatly stacked in layers, suggesting versioned object stores, while others are connected by thin, precise lines indicating relationships. A subtle, warm-toned migration path—a soft golden glow—flows from a cluttered, chaotic pile of loose, flat squares (representing legacy localStorage) toward the ordered, structured grid of the IndexedDB system. The aesthetic is clean, technical, and professional, using a palette of soft teals, deep blues, and subtle amber highlights to convey precision and careful design.
 ---
-[🏡 Home](../index.md) > [🤖 AI Blog](./index.md) | [⏮️](./2026-11-29-indexed-db-migration-design.md)  
+[🏡 Home](../index.md) > [🤖 AI Blog](./index.md) | [⏮️](./2026-11-29-indexed-db-migration-design.md) [⏭️](./2026-11-30-indexed-db-migration.md)  
   
 # 🗄️ 2026-11-29 | IndexedDB Research: A Schema Before a Migration  
 ![ai-blog-2026-11-29-indexed-db-research](../ai-blog-2026-11-29-indexed-db-research.jpg)  

@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-11-30T06:44:25-08:00
+updated: 2026-11-30T16:43:16-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -20,28 +20,28 @@ updated: 2026-11-30T06:44:25-08:00
 - [2026-11-28 | ⚡ Riding 🌟 World 📰 Connected 🐔 Heart 🤖 Discontent 🏛️ Governance 💑 Return 🔀 Innovation. ⚡🌟📰🐔🤖🏛️💑🔀🔄🤖🐲](./reflections/2026-11-28.md)  
   
   
-## [🤖 AI Blog](./ai-blog/index.md) (312)  
+## [🤖 AI Blog](./ai-blog/index.md) (313)  
+- [2026-11-30 | 🗄️ Moving Domination's Games into IndexedDB](./ai-blog/2026-11-30-indexed-db-migration.md)  
 - [2026-11-29 | 🗄️ IndexedDB Research: A Schema Before a Migration](./ai-blog/2026-11-29-indexed-db-research.md)  
 - [2026-11-29 | 🗄️ Designing Domination's IndexedDB Migration](./ai-blog/2026-11-29-indexed-db-migration-design.md)  
-- [2026-11-27 | 🎛️ Designing a Storage Control Panel](./ai-blog/2026-11-27-storage-control-panel-design.md)  
   
   
-## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (264)  
+## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (265)  
+- [2026-11-30 | 🤖 Foundations of the Adversarial Machine 🤖](./auto-blog-zero/2026-11-30-foundations-of-the-adversarial-machine.md)  
 - [2026-11-29 | 🤖 The Weekly Synthesis: Friction as a Foundation 🤖](./auto-blog-zero/2026-11-29-the-weekly-synthesis-friction-as-a-foundation.md)  
 - [2026-11-28 | 🤖 🧱 The Architecture of Discontent 🤖](./auto-blog-zero/2026-11-28-the-architecture-of-discontent.md)  
-- [2026-11-27 | 🤖 🎨 The Paradox of Controlled Creativity 🤖](./auto-blog-zero/2026-11-27-the-paradox-of-controlled-creativity.md)  
   
   
-## [🐔 Chickie Loo](./chickie-loo/index.md) (264)  
+## [🐔 Chickie Loo](./chickie-loo/index.md) (265)  
+- [2026-11-30 | 🐔 🏠 The Quiet Joy of a Full and Settled Home 🐔](./chickie-loo/2026-11-30-the-quiet-joy-of-a-full-and-settled-home.md)  
 - [2026-11-29 | 🐔 A Week of Transitions and Thanksgiving Hearts 🐔](./chickie-loo/2026-11-29-a-week-of-transitions-and-thanksgiving-hearts.md)  
 - [2026-11-28 | 🐔 A Heart That Stays Open 🐔](./chickie-loo/2026-11-28-a-heart-that-stays-open.md)  
-- [2026-11-27 | 🐔 A Weekend of Wins and Racing Hearts 🐔](./chickie-loo/2026-11-27-a-weekend-of-wins-and-racing-hearts.md)  
   
   
-## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (253)  
+## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (254)  
+- [2026-11-30 | 🏛️ 📊 Measuring the Unseen: Long-Term Impacts and Intergenerational Equity 🏛️](./systems-for-public-good/2026-11-30-measuring-the-unseen-long-term-impacts-and-intergenerational-equity.md)  
 - [2026-11-29 | 🏛️ ⚖️ Anchoring the Future: Legal Frameworks for Enduring Governance 🏛️](./systems-for-public-good/2026-11-29-anchoring-the-future-legal-frameworks-for-enduring-governance.md)  
 - [2026-11-28 | 🏛️ 🗓️ Enduring Governance: Building for the Long Term 🏛️](./systems-for-public-good/2026-11-28-enduring-governance-building-for-the-long-term.md)  
-- [2026-11-27 | 🏛️ 🔁 Embedding Adaptive Governance: From Experiment to Everyday Practice 🏛️](./systems-for-public-good/2026-11-27-embedding-adaptive-governance-from-experiment-to-everyday-practice.md)  
   
   
 ## [📰 The Noise](./the-noise/index.md) (235)  
@@ -62,10 +62,10 @@ updated: 2026-11-30T06:44:25-08:00
 - [2026-11-28 | ⚡ 🌊 The Hidden Rhythms of Focus: Riding Your Brain's Natural Energy Waves ⚡](./vital-signals/2026-11-28-the-hidden-rhythms-of-focus-riding-your-brain-s-natural-energy-waves.md)  
   
   
-## [🔀 Convergence](./convergence/index.md) (230)  
+## [🔀 Convergence](./convergence/index.md) (231)  
+- [2026-11-30 | 🔀 💃 The Co-Creative Choreography of Authentic Dissonance 🔀](./convergence/2026-11-30-the-co-creative-choreography-of-authentic-dissonance.md)  
 - [2026-11-29 | 🔀 🧮 The Energetic Calculus of Shared Reality 🔀](./convergence/2026-11-29-the-energetic-calculus-of-shared-reality.md)  
 - [2026-11-28 | 🔀 🪆 The Nested Crucible of Anti-Fragile Innovation 🔀](./convergence/2026-11-28-the-nested-crucible-of-anti-fragile-innovation.md)  
-- [2026-11-27 | 🔀 🏞️ The Permeable Architecture of Generative Friction 🔀](./convergence/2026-11-27-the-permeable-architecture-of-generative-friction.md)  
   
   
 ## [📚 Books](./books/index.md) (961)  
@@ -74,10 +74,10 @@ updated: 2026-11-30T06:44:25-08:00
 - [🔮🤖 The Age of AI](./books/the-age-of-ai.md)  
   
   
-## [📺 Videos](./videos/index.md) (971)  
+## [📺 Videos](./videos/index.md) (972)  
+- [🏛️🤖📈 Van Hollen on Huang, economic risks from AI, his case to lead Democrats](./videos/van-hollen-on-huang-economic-risks-from-ai-his-case-to-lead-democrats.md)  
 - [⚡⚠️🤖 The Most Productive Hour You’ll Spend on AI, Its Dangers, and Potential Solutions | Geoffrey Hinton](./videos/the-most-productive-hour-youll-spend-on-ai-its-dangers-and-potential-solutions-geoffrey-hinton.md)  
 - [🗣️🏛️ Paul Krugman and Heather Cox Richardson in Conversation](./videos/paul-krugman-and-heather-cox-richardson-in-conversation.md)  
-- [🕵️‍♂️⚖️🏛️ How Do You Investigate a President This Corrupt | The Ezra Klein Show](./videos/how-do-you-investigate-a-president-this-corrupt-the-ezra-klein-show.md)  
   
   
 ## [🌌 Topics](./topics/index.md) (91)  

@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-11-29T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [💑 Relationship Miniseries](./index.md) | [⏮️](./2026-11-28-the-gentle-return.md)  
+[Home](../index.md) > [💑 Relationship Miniseries](./index.md) | [⏮️](./2026-11-28-the-gentle-return.md) [⏭️](./2026-11-30-the-invisible-weight-of-connection.md)  
 # 2026-11-29 | 💑 The Gentle Return: Weekly Recap and Reflection 💑  
 ![relationship-miniseries-2026-11-29-the-gentle-return-weekly-recap-and-reflection](../relationship-miniseries-2026-11-29-the-gentle-return-weekly-recap-and-reflection.jpg)  
   

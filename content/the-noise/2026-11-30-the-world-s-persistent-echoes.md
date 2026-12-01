@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-11-30T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-11-29-the-week-s-unfolding-a-tapestry-of-disruption-and-innovation.md)  
+[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-11-29-the-week-s-unfolding-a-tapestry-of-disruption-and-innovation.md) [⏭️](./2026-12-01-the-world-s-relentless-pulse.md)  
 # 2026-11-30 | 📰 🌐 The World's Persistent Echoes 📰  
 ![the-noise-2026-11-30-the-world-s-persistent-echoes](../the-noise-2026-11-30-the-world-s-persistent-echoes.jpg)  
   

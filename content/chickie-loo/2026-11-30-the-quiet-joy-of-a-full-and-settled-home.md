@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-11-30T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-11-29-a-week-of-transitions-and-thanksgiving-hearts.md)  
+[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-11-29-a-week-of-transitions-and-thanksgiving-hearts.md) [⏭️](./2026-12-01-the-sweet-echo-of-a-full-house.md)  
 # 2026-11-30 | 🐔 🏠 The Quiet Joy of a Full and Settled Home 🐔  
 ![chickie-loo-2026-11-30-the-quiet-joy-of-a-full-and-settled-home](../chickie-loo-2026-11-30-the-quiet-joy-of-a-full-and-settled-home.jpg)  
   

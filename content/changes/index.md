@@ -4,11 +4,12 @@ aliases:
   - 🔄 Changes
 title: 🔄 Changes
 URL: https://bagrounds.org/changes
-updated: 2026-11-30T19:41:23-08:00
+updated: 2026-12-01T07:27:34-08:00
 ---
 [Home](../index.md)  
 # 🔄 Changes  
   
+- [2026-12-01](./2026-12-01.md)  
 - [2026-11-30](./2026-11-30.md)  
 - [2026-11-29](./2026-11-29.md)  
 - [2026-11-28](./2026-11-28.md)  

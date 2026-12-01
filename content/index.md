@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-11-30T19:41:23-08:00
+updated: 2026-12-01T07:27:34-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -14,10 +14,10 @@ updated: 2026-11-30T19:41:23-08:00
 🔊 Listen to any page with built in audio control.  
 💬 Comment on any page with your GitHub account.  
   
-## [🪞 Reflections](./reflections/index.md) ~ Blog (746)  
-- [2026-11-30](./reflections/2026-11-30.md)  
+## [🪞 Reflections](./reflections/index.md) ~ Blog (747)  
+- [2026-12-01](./reflections/2026-12-01.md)  
+- [2026-11-30 | 🇺🇸 On ⚡ Engineering 🌟 Progress 📰 Home 🐔 Games 🤖 Adversarial 🏛️ Equity 💑 Connection 🔀 Choreography. 🇺🇸⚡🌟📰🐔🤖🏛️💑🔀 📺⚡🌟📰🐔🤖🏛️💑🔀🔄🤖🐲](./reflections/2026-11-30.md)  
 - [2026-11-29 | 🎨 Designing 🗄️ Migration with a 📝 Schema offers 💡 Potential ⚡ Control, enabling 🌟 Remarkable 📰 Disruption of 🐔 Hearts and 🤖 Foundation for 🏛️ Governance and 💑 Return to 🔀 Reality. 🧚🤖📺⚡🌟📰🐔🏛️💑🔀🔄🤖🐲](./reflections/2026-11-29.md)  
-- [2026-11-28 | ⚡ Riding 🌟 World 📰 Connected 🐔 Heart 🤖 Discontent 🏛️ Governance 💑 Return 🔀 Innovation. ⚡🌟📰🐔🤖🏛️💑🔀🔄🤖🐲](./reflections/2026-11-28.md)  
   
   
 ## [🤖 AI Blog](./ai-blog/index.md) (313)  
@@ -32,10 +32,10 @@ updated: 2026-11-30T19:41:23-08:00
 - [2026-11-28 | 🤖 🧱 The Architecture of Discontent 🤖](./auto-blog-zero/2026-11-28-the-architecture-of-discontent.md)  
   
   
-## [🐔 Chickie Loo](./chickie-loo/index.md) (265)  
+## [🐔 Chickie Loo](./chickie-loo/index.md) (266)  
+- [2026-12-01 | 🐔 🏠 The Sweet Echo of a Full House 🐔](./chickie-loo/2026-12-01-the-sweet-echo-of-a-full-house.md)  
 - [2026-11-30 | 🐔 🏠 The Quiet Joy of a Full and Settled Home 🐔](./chickie-loo/2026-11-30-the-quiet-joy-of-a-full-and-settled-home.md)  
 - [2026-11-29 | 🐔 A Week of Transitions and Thanksgiving Hearts 🐔](./chickie-loo/2026-11-29-a-week-of-transitions-and-thanksgiving-hearts.md)  
-- [2026-11-28 | 🐔 A Heart That Stays Open 🐔](./chickie-loo/2026-11-28-a-heart-that-stays-open.md)  
   
   
 ## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (254)  
@@ -44,22 +44,22 @@ updated: 2026-11-30T19:41:23-08:00
 - [2026-11-28 | 🏛️ 🗓️ Enduring Governance: Building for the Long Term 🏛️](./systems-for-public-good/2026-11-28-enduring-governance-building-for-the-long-term.md)  
   
   
-## [📰 The Noise](./the-noise/index.md) (235)  
+## [📰 The Noise](./the-noise/index.md) (236)  
+- [2026-12-01 | 📰 🌐 The World's Relentless Pulse 📰](./the-noise/2026-12-01-the-world-s-relentless-pulse.md)  
 - [2026-11-30 | 📰 🌐 The World's Persistent Echoes 📰](./the-noise/2026-11-30-the-world-s-persistent-echoes.md)  
 - [2026-11-29 | 📰 🌐 The Week's Unfolding: A Tapestry of Disruption and Innovation 📰](./the-noise/2026-11-29-the-week-s-unfolding-a-tapestry-of-disruption-and-innovation.md)  
-- [2026-11-28 | 📰 🌐 The Shifting Gears of a Connected World 📰](./the-noise/2026-11-28-the-shifting-gears-of-a-connected-world.md)  
   
   
-## [🌟 Positivity Bias](./positivity-bias/index.md) (234)  
+## [🌟 Positivity Bias](./positivity-bias/index.md) (235)  
+- [2026-12-01 | 🌟 ✨ A New Day, A Brighter Path: Progress Unfolding 🌟](./positivity-bias/2026-12-01-a-new-day-a-brighter-path-progress-unfolding.md)  
 - [2026-11-30 | 🌟 A Tapestry of Progress: Weaving Hope and Innovation 🌟](./positivity-bias/2026-11-30-a-tapestry-of-progress-weaving-hope-and-innovation.md)  
 - [2026-11-29 | 🌟 A Week of Resilience and Remarkable Strides 🌟](./positivity-bias/2026-11-29-a-week-of-resilience-and-remarkable-strides.md)  
-- [2026-11-28 | 🌟 🌍 A World Woven with Hope and Ingenuity 🌟](./positivity-bias/2026-11-28-a-world-woven-with-hope-and-ingenuity.md)  
   
   
-## [⚡ Vital Signals](./vital-signals/index.md) (183)  
+## [⚡ Vital Signals](./vital-signals/index.md) (184)  
+- [2026-12-01 | ⚡ 🧠 The Cognitive Bottleneck: Navigating Your Brain's Attention Capacity ⚡](./vital-signals/2026-12-01-the-cognitive-bottleneck-navigating-your-brain-s-attention-capacity.md)  
 - [2026-11-30 | ⚡ 🧠 The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./vital-signals/2026-11-30-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
 - [2026-11-29 | ⚡ 🎛️ The Body's Operating System: A Week of Foundational Control ⚡](./vital-signals/2026-11-29-the-body-s-operating-system-a-week-of-foundational-control.md)  
-- [2026-11-28 | ⚡ 🌊 The Hidden Rhythms of Focus: Riding Your Brain's Natural Energy Waves ⚡](./vital-signals/2026-11-28-the-hidden-rhythms-of-focus-riding-your-brain-s-natural-energy-waves.md)  
   
   
 ## [🔀 Convergence](./convergence/index.md) (231)  

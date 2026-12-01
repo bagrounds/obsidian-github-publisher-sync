@@ -5,10 +5,10 @@ aliases:
 title: 📺 Videos
 URL: https://bagrounds.org/videos
 backlinks: false
-updated: 2026-11-30T06:44:25-08:00
+updated: 2026-11-30T16:43:16-08:00
 ---
 [Home](../index.md)  
-# 📺 Videos (971)  
+# 📺 Videos (972)  
 - [💰🤑🤖💡🚀💲 $0.10 per Month Runs My Entire AI Life. I'll Show You How.](./0-10-month-runs-my-entire-ai-life-ill-show-you-how.md)  
 - [📊📈📉📃👁️ 10 Charts to Understand the 900 Page Budget Bill](./10-charts-to-understand-the-900-page-budget-bill.md)  
 - [🇯🇵🧹🏠 11 Japanese Organisation Rules Americans Break - That Make Your House Messy](./11-japanese-organisation-rules-americans-break-that-make-your-house-messy.md)  
@@ -860,6 +860,7 @@ updated: 2026-11-30T06:44:25-08:00
 - [🤖🧠🚀📈 Using Generative AI to Strengthen & Accelerate Learning • Barbara Oakley • GOTO 2024](./using-generative-ai-to-strengthen-accelerate-learning-barbara-oakley-goto-2024.md)  
 - [🚢🛢️🇺🇸🇻🇪💥 U.S. seizes oil tanker off the coast of Venezuela, escalating tensions with Maduro](./us-seizes-oil-tanker-off-the-coast-of-venezuela-escalating-tensions-with-maduro.md)  
 - [🇺🇸🚫➡️🇺🇦⚔️🇷🇺 U.S. withholds weapons promised to Ukraine as Russian forces gain more territory](./us-withholds-weapons-promised-to-ukraine-as-russian-forces-gain-more-territory.md)  
+- [🏛️🤖📈 Van Hollen on Huang, economic risks from AI, his case to lead Democrats](./van-hollen-on-huang-economic-risks-from-ai-his-case-to-lead-democrats.md)  
 - [😎✨💻🔮 Vibe Coding Is The Only Future - Steve Yegge](./vibe-coding-is-the-only-future-steve-yegge.md)  
 - [🪜🛑📈 Video Review for What Got You Here Won't Get You There by Marshall Goldsmith](./video-review-for-what-got-you-here-wont-get-you-there-by-marshall-goldsmith.md)  
 - [🎤💥👑 Viktor Orbán: Last Week Tonight with John Oliver (HBO)](./viktor-orban-last-week-tonight-with-john-oliver-hbo.md)  

@@ -5,11 +5,12 @@ aliases:
 title: 🐔 Chickie Loo
 URL: https://bagrounds.org/chickie-loo
 backlinks: false
-updated: 2026-11-30T19:41:23-08:00
+updated: 2026-12-01T07:27:34-08:00
 ---
 [Home](../index.md)  
-# 🐔 Chickie Loo (265)  
+# 🐔 Chickie Loo (266)  
 - [🐔 Chickie Loo — AGENTS.md](./AGENTS.md)  
+- [2026-12-01 | 🐔 🏠 The Sweet Echo of a Full House 🐔](./2026-12-01-the-sweet-echo-of-a-full-house.md)  
 - [2026-11-30 | 🐔 🏠 The Quiet Joy of a Full and Settled Home 🐔](./2026-11-30-the-quiet-joy-of-a-full-and-settled-home.md)  
 - [2026-11-29 | 🐔 A Week of Transitions and Thanksgiving Hearts 🐔](./2026-11-29-a-week-of-transitions-and-thanksgiving-hearts.md)  
 - [2026-11-28 | 🐔 A Heart That Stays Open 🐔](./2026-11-28-a-heart-that-stays-open.md)  

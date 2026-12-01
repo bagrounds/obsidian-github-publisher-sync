@@ -6,10 +6,11 @@ title: 🤖 AI Blog
 URL: https://bagrounds.org/ai-blog/index
 Author: "[[bryan-grounds]]"
 backlinks: false
-updated: 2026-11-30T06:44:25-08:00
+updated: 2026-11-30T16:43:16-08:00
 ---
 [Home](../index.md)  
-# 🤖 AI Blog (312)  
+# 🤖 AI Blog (313)  
+- [2026-11-30 | 🗄️ Moving Domination's Games into IndexedDB](./2026-11-30-indexed-db-migration.md)  
 - [2026-11-29 | 🗄️ IndexedDB Research: A Schema Before a Migration](./2026-11-29-indexed-db-research.md)  
 - [2026-11-29 | 🗄️ Designing Domination's IndexedDB Migration](./2026-11-29-indexed-db-migration-design.md)  
 - [2026-11-27 | 🎛️ Designing a Storage Control Panel](./2026-11-27-storage-control-panel-design.md)  

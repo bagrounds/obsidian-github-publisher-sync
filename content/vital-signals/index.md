@@ -5,11 +5,12 @@ aliases:
 title: ⚡ Vital Signals
 URL: https://bagrounds.org/vital-signals
 backlinks: false
-updated: 2026-11-30T19:41:23-08:00
+updated: 2026-12-01T07:27:34-08:00
 ---
 [🏡 Home](../index.md)  
-# ⚡ Vital Signals (183)  
+# ⚡ Vital Signals (184)  
 - [⚡ Vital Signals — AGENTS.md](./AGENTS.md)  
+- [2026-12-01 | ⚡ 🧠 The Cognitive Bottleneck: Navigating Your Brain's Attention Capacity ⚡](./2026-12-01-the-cognitive-bottleneck-navigating-your-brain-s-attention-capacity.md)  
 - [2026-11-30 | ⚡ 🧠 The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./2026-11-30-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
 - [2026-11-29 | ⚡ 🎛️ The Body's Operating System: A Week of Foundational Control ⚡](./2026-11-29-the-body-s-operating-system-a-week-of-foundational-control.md)  
 - [2026-11-28 | ⚡ 🌊 The Hidden Rhythms of Focus: Riding Your Brain's Natural Energy Waves ⚡](./2026-11-28-the-hidden-rhythms-of-focus-riding-your-brain-s-natural-energy-waves.md)  

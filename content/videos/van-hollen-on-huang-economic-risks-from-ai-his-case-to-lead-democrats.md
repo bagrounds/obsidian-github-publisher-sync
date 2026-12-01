@@ -9,6 +9,10 @@ Platform:
 Channel: PBS NewsHour
 tags:
 youtube: https://youtu.be/cE1y-oZsVBA
+link_analysis_model: gemini-3.1-flash-lite-preview
+link_analysis_version: "2"
+link_analysis_time: 2026-11-30T00:00:00Z
+force_analyze_links: false
 ---
 [Home](../index.md) > [Videos](./index.md)  
 # 🏛️🤖📈 Van Hollen on Huang, economic risks from AI, his case to lead Democrats  
@@ -48,13 +52,13 @@ youtube: https://youtu.be/cE1y-oZsVBA
 ### ↔️ Similar  
   
 * 💡 Chip War by Chris Miller traces the geopolitical struggle and supply chain stakes surrounding semiconductors and computing power between the United States and China.  
-* 🌐 The Coming Wave by Mustafa Suleyman examines how fast-moving technologies like artificial intelligence create power concentration, security dilemmas, and governance challenges.  
+* 🌐 [🌊🤖🤔 The Coming Wave: Technology, Power, and the 21st Century's Greatest Dilemma](../books/the-coming-wave-technology-power-and-the-21st-centurys-greatest-dilemma.md) by Mustafa Suleyman examines how fast-moving technologies like artificial intelligence create power concentration, security dilemmas, and governance challenges.  
 * ⚖️ Power and Progress by Daron Acemoglu and Simon Johnson analyzes how technological shifts and political choices determine whether economic gains are shared or concentrated among elites.  
   
 ### 🆚 Contrasting  
   
 * 🏗️ Atlas Shrugged by Ayn Rand champions industrial innovators, free markets, and individual enterprise against state intervention and regulatory constraints.  
-* 🧭 The Innovator's Dilemma by Clayton M. Christensen focuses on business strategy and market dynamics when leading firms confront disruptive technologies rather than political corruption or legislative reform.  
+* 🧭 [💡🤖💰💥🏢📉 The Innovator's Dilemma: When New Technologies Cause Great Firms to Fail](../books/the-innovators-dilemma.md) by Clayton M. Christensen focuses on business strategy and market dynamics when leading firms confront disruptive technologies rather than political corruption or legislative reform.  
   
 ### 🎨 Creatively Related  
   

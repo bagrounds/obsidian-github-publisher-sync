@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-02T06:25:06-08:00
+updated: 2026-12-02T06:43:11-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -74,10 +74,10 @@ updated: 2026-12-02T06:25:06-08:00
 - [🔮🤖 The Age of AI](./books/the-age-of-ai.md)  
   
   
-## [📺 Videos](./videos/index.md) (973)  
+## [📺 Videos](./videos/index.md) (974)  
+- [🏛️⚖️🛑 How Congress Can Check the Courts](./videos/how-congress-can-check-the-courts.md)  
 - [🏛️💬 Politics Chat, December 1 2026](./videos/politics-chat-december-1-2026.md)  
 - [🏛️🤖📈 Van Hollen on Huang, economic risks from AI, his case to lead Democrats](./videos/van-hollen-on-huang-economic-risks-from-ai-his-case-to-lead-democrats.md)  
-- [⚡⚠️🤖 The Most Productive Hour You’ll Spend on AI, Its Dangers, and Potential Solutions | Geoffrey Hinton](./videos/the-most-productive-hour-youll-spend-on-ai-its-dangers-and-potential-solutions-geoffrey-hinton.md)  
   
   
 ## [🌌 Topics](./topics/index.md) (91)  

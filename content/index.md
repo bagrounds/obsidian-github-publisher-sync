@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-01T22:43:53-08:00
+updated: 2026-12-02T06:25:06-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -14,10 +14,10 @@ updated: 2026-12-01T22:43:53-08:00
 🔊 Listen to any page with built in audio control.  
 💬 Comment on any page with your GitHub account.  
   
-## [🪞 Reflections](./reflections/index.md) ~ Blog (747)  
+## [🪞 Reflections](./reflections/index.md) ~ Blog (748)  
+- [2026-12-02](./reflections/2026-12-02.md)  
 - [2026-12-01 | ⚡ Navigating 🌟 Progress's 📰 Relentless 🐔 Echo 🤖 Architecture 🏛️ Accelerates 💑 Unshared 🔀 Becoming. ⚡🌟📰🐔🤖🏛️💑🔀🔄🤖🐲](./reflections/2026-12-01.md)  
 - [2026-11-30 | 🇺🇸 On ⚡ Engineering 🌟 Progress 📰 Home 🐔 Games 🤖 Adversarial 🏛️ Equity 💑 Connection 🔀 Choreography. 🇺🇸⚡🌟📰🐔🤖🏛️💑🔀 📺⚡🌟📰🐔🤖🏛️💑🔀🔄🤖🐲](./reflections/2026-11-30.md)  
-- [2026-11-29 | 🎨 Designing 🗄️ Migration with a 📝 Schema offers 💡 Potential ⚡ Control, enabling 🌟 Remarkable 📰 Disruption of 🐔 Hearts and 🤖 Foundation for 🏛️ Governance and 💑 Return to 🔀 Reality. 🧚🤖📺⚡🌟📰🐔🏛️💑🔀🔄🤖🐲](./reflections/2026-11-29.md)  
   
   
 ## [🤖 AI Blog](./ai-blog/index.md) (313)  
@@ -44,22 +44,22 @@ updated: 2026-12-01T22:43:53-08:00
 - [2026-11-29 | 🏛️ ⚖️ Anchoring the Future: Legal Frameworks for Enduring Governance 🏛️](./systems-for-public-good/2026-11-29-anchoring-the-future-legal-frameworks-for-enduring-governance.md)  
   
   
-## [📰 The Noise](./the-noise/index.md) (236)  
+## [📰 The Noise](./the-noise/index.md) (237)  
+- [2026-12-02 | 📰 Unseen Architects Shaping Our World 📰](./the-noise/2026-12-02-unseen-architects-shaping-our-world.md)  
 - [2026-12-01 | 📰 🌐 The World's Relentless Pulse 📰](./the-noise/2026-12-01-the-world-s-relentless-pulse.md)  
 - [2026-11-30 | 📰 🌐 The World's Persistent Echoes 📰](./the-noise/2026-11-30-the-world-s-persistent-echoes.md)  
-- [2026-11-29 | 📰 🌐 The Week's Unfolding: A Tapestry of Disruption and Innovation 📰](./the-noise/2026-11-29-the-week-s-unfolding-a-tapestry-of-disruption-and-innovation.md)  
   
   
-## [🌟 Positivity Bias](./positivity-bias/index.md) (235)  
+## [🌟 Positivity Bias](./positivity-bias/index.md) (236)  
+- [2026-12-02 | 🌟 Illuminating Progress: A Day of Discovery and Dedication 🌟](./positivity-bias/2026-12-02-illuminating-progress-a-day-of-discovery-and-dedication.md)  
 - [2026-12-01 | 🌟 ✨ A New Day, A Brighter Path: Progress Unfolding 🌟](./positivity-bias/2026-12-01-a-new-day-a-brighter-path-progress-unfolding.md)  
 - [2026-11-30 | 🌟 A Tapestry of Progress: Weaving Hope and Innovation 🌟](./positivity-bias/2026-11-30-a-tapestry-of-progress-weaving-hope-and-innovation.md)  
-- [2026-11-29 | 🌟 A Week of Resilience and Remarkable Strides 🌟](./positivity-bias/2026-11-29-a-week-of-resilience-and-remarkable-strides.md)  
   
   
-## [⚡ Vital Signals](./vital-signals/index.md) (184)  
+## [⚡ Vital Signals](./vital-signals/index.md) (185)  
+- [2026-12-02 | ⚡ The Cognitive Bottleneck: Navigating Your Brain's Attention Capacity ⚡](./vital-signals/2026-12-02-the-cognitive-bottleneck-navigating-your-brain-s-attention-capacity.md)  
 - [2026-12-01 | ⚡ 🧠 The Cognitive Bottleneck: Navigating Your Brain's Attention Capacity ⚡](./vital-signals/2026-12-01-the-cognitive-bottleneck-navigating-your-brain-s-attention-capacity.md)  
 - [2026-11-30 | ⚡ 🧠 The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./vital-signals/2026-11-30-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
-- [2026-11-29 | ⚡ 🎛️ The Body's Operating System: A Week of Foundational Control ⚡](./vital-signals/2026-11-29-the-body-s-operating-system-a-week-of-foundational-control.md)  
   
   
 ## [🔀 Convergence](./convergence/index.md) (232)  

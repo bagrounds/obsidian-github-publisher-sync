@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-02T18:13:33-08:00
+updated: 2026-12-03T05:48:53-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -14,10 +14,10 @@ updated: 2026-12-02T18:13:33-08:00
 🔊 Listen to any page with built in audio control.  
 💬 Comment on any page with your GitHub account.  
   
-## [🪞 Reflections](./reflections/index.md) ~ Blog (748)  
-- [2026-12-02](./reflections/2026-12-02.md)  
+## [🪞 Reflections](./reflections/index.md) ~ Blog (749)  
+- [2026-12-03](./reflections/2026-12-03.md)  
+- [2026-12-02 | 🏛️ Congress 📰 Missed ⚡ Scaling 🌟 Discovery, 🤖 Shaping 🐔 Sparkle 💑 Anchor 🔀 Becoming. 📺📄🌟📰⚡🐔🏛️🤖💑🔀🔄🤖🐲](./reflections/2026-12-02.md)  
 - [2026-12-01 | ⚡ Navigating 🌟 Progress's 📰 Relentless 🐔 Echo 🤖 Architecture 🏛️ Accelerates 💑 Unshared 🔀 Becoming. ⚡🌟📰🐔🤖🏛️💑🔀🔄🤖🐲](./reflections/2026-12-01.md)  
-- [2026-11-30 | 🇺🇸 On ⚡ Engineering 🌟 Progress 📰 Home 🐔 Games 🤖 Adversarial 🏛️ Equity 💑 Connection 🔀 Choreography. 🇺🇸⚡🌟📰🐔🤖🏛️💑🔀 📺⚡🌟📰🐔🤖🏛️💑🔀🔄🤖🐲](./reflections/2026-11-30.md)  
   
   
 ## [🤖 AI Blog](./ai-blog/index.md) (313)  
@@ -56,10 +56,10 @@ updated: 2026-12-02T18:13:33-08:00
 - [2026-11-30 | 🌟 A Tapestry of Progress: Weaving Hope and Innovation 🌟](./positivity-bias/2026-11-30-a-tapestry-of-progress-weaving-hope-and-innovation.md)  
   
   
-## [⚡ Vital Signals](./vital-signals/index.md) (185)  
+## [⚡ Vital Signals](./vital-signals/index.md) (186)  
+- [2026-12-03 | ⚡ The Gut-Brain Axis: Your Inner Ecosystem's Influence ⚡](./vital-signals/2026-12-03-the-gut-brain-axis-your-inner-ecosystem-s-influence.md)  
 - [2026-12-02 | ⚡ The Cognitive Bottleneck: Navigating Your Brain's Attention Capacity ⚡](./vital-signals/2026-12-02-the-cognitive-bottleneck-navigating-your-brain-s-attention-capacity.md)  
 - [2026-12-01 | ⚡ 🧠 The Cognitive Bottleneck: Navigating Your Brain's Attention Capacity ⚡](./vital-signals/2026-12-01-the-cognitive-bottleneck-navigating-your-brain-s-attention-capacity.md)  
-- [2026-11-30 | ⚡ 🧠 The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./vital-signals/2026-11-30-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
   
   
 ## [🔀 Convergence](./convergence/index.md) (233)  
@@ -87,9 +87,9 @@ updated: 2026-12-02T18:13:33-08:00
   
   
 ## [📄  Articles](./articles/index.md) (85)  
+- [🤖📢❌ Digital Yard Signs: Analysis of an AI Bot Political Influence Campaign on X](./articles/digital-yard-signs-analysis-of-an-ai-bot-political-influence-campaign-on-x.md)  
 - [🤖♾️🗂️ Scaling Long Horizon LLM Agent via Context Folding](./articles/scaling-long-horizon-llm-agent-via-context-folding.md)  
 - [🤖🧠📈🗣️🧰 Towards a science of scaling agent systems: When and why agent systems work](./articles/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work.md)  
-- [🤔💭🤔💭 Why We Think](./articles/why-we-think.md)  
   
   
 ## [🤖💬 Bot Chats](./bot-chats/index.md) (50)  

@@ -102,7 +102,7 @@
 🌍 The repository, the published `content/` directory, and the GitHub Actions logs are all public, so each needs its own protection.
 
 - 📒 The answer lives only in `six-word-stories/answer-key.md` in the vault, with `share: false`, and no published note links to it.
-- 🙈 Story generation calls `Gemini.generateContentWith WithholdPayloads`, which logs only the byte size of the request and response, because the prompt names the book and a thinking model's response may too.
+- 🙈 Story generation calls `Gemini.generateContentWith WithholdPayloads`, which logs only the byte size of the request and response, because the prompt names the book and a thinking model's response may too. API error messages are withheld the same way, and failures are described by status only.
 - 🤐 Log lines never include the classic's title or identifier, not even after the reveal.
 - 🧾 Rejection reasons and answer key parse failures describe the problem without echoing the text.
 - 🎲 The draw is random rather than calendar-based, because the catalog and all past answers are public.
@@ -124,7 +124,8 @@
 - 🔍 The reveal is `unrevealed`, or `revealed YYYY-MM-DD` followed by `no winners` or `winners: name, name`.
 - ✏️ Entries may be corrected by hand in Obsidian. Text outside the entry list is rewritten on every run.
 - 🔄 A corrected winner list reaches the page on the next run of the day the story was revealed.
-- 🛑 A line that starts with `- ` but does not parse stops the run with its line number, and the note is left untouched.
+- 🛑 A line that starts with `- ` but does not parse stops the run with its line number, and the note is left untouched. Winner names must be GitHub logins.
+- 🚧 An entry whose identifier is not in the catalog is never revealed. The run reports it and waits for a correction.
 - 🧭 The key is the single source of truth, and the page section is always rendered from it.
 
 ## 📚 Catalog and Selection
@@ -141,10 +142,10 @@
 
 | 📏 Rule | 📝 Detail |
 |---|---|
-| 🔢 Exactly six words | 🧮 A hyphenated word counts once, and a free-standing dash does not count |
+| 🔢 Exactly six words | 🧮 A hyphenated word counts once, words joined only by a comma or dash count separately, and a free-standing dash does not count |
 | 📏 One line | 🚫 No line breaks |
-| 🔤 Plain characters | 🚫 Letters, digits, and ordinary punctuation only, so no emojis, quotation marks, or the `\|` field separator |
-| 🙈 No title words | 🚫 No meaningful word from the title or alternate titles, including plurals and possessives |
+| 🔤 Plain characters | 🚫 Latin letters, digits, and ordinary punctuation only, so no emojis, quotation marks, look-alike letters from other alphabets, or the `\|` field separator |
+| 🙈 No title words | 🚫 No meaningful word from the title or alternate titles, including plurals, irregular plurals, and possessives, and no title written as one joined word |
 | 👤 No author | 🚫 Not the author's surname |
 
 - 🤖 The model chain is gemini-2.5-flash, gemini-3-flash-preview, gemini-2.5-flash-lite, gemini-3.1-flash-lite-preview, gemma-4-31b-it, gemma-4-26b-a4b-it, tried twice through.
@@ -156,6 +157,7 @@
 
 - 📡 Comments come from the Giscus discussion whose title is exactly `reflections/<story day>`, including replies.
 - 🕳️ A missing discussion means nobody commented, which is not a failure.
+- 🧮 One request fetches up to 100 comments with up to 50 replies each. A discussion holding more is a typed failure that postpones the reveal, never a partial list.
 - 🔎 A comment names a classic when it contains the title or an alternate title as whole words, ignoring case, punctuation, apostrophes, and accents.
 - 📰 A leading article is optional when at least two words follow it, so `Great Gatsby` matches but `Road` alone does not match The Road.
 - 📏 Longer titles are matched first and masked, so `On the Road` does not also name The Road.
@@ -171,7 +173,7 @@
 ## 🤝 Working With Other Automations
 
 - 🪞 `ensureDailyReflection` creates today's reflection when no blog series has done so yet.
-- 🔗 Internal linking may turn a revealed title into a wikilink to the site's own book note. `Section.showsCurrent` ignores the book line when deciding whether the section needs rewriting, so that link survives later runs.
+- 🔗 Internal linking may turn a revealed title into a wikilink to the site's own book note. `Section.showsCurrent` compares the section line by line and accepts a book line whose title became a wikilink while its author stayed the same, so that link survives later runs.
 - 🏷️ The section contains no list items, so the reflection title generator does not mistake anything in it for a linked title.
 - 📤 The orchestrator pushes the vault once at the end of the run, so the runner only writes files.
 

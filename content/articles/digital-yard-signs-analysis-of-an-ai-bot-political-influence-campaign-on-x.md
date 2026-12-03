@@ -13,6 +13,7 @@ link_analysis_version: "2"
 image_date: 2026-05-15T17:56:56Z
 image_model: "@cf/black-forest-labs/flux-1-schnell"
 image_prompt: A high-angle, minimalist illustration of a suburban lawn at twilight. Instead of traditional physical yard signs, the grass is populated by dozens of glowing, translucent digital tablets standing on thin metal wires. Each tablet displays abstract, flickering lines of code or binary patterns in a soft, eerie blue light. The background features the blurred, dark silhouettes of houses, suggesting a quiet neighborhood. A network of faint, glowing geometric lines connects the tablets to one another, trailing upward into the night sky where they converge into a singular, glowing digital eye or a stylized neural network node. The scene uses a cool color palette of deep indigos, charcoal grays, and electric cyans to evoke a sense of technological intrusion in a domestic, political setting.
+updated: 2026-12-03T12:20:36
 ---
 [Home](../index.md) > [Articles](./index.md)  
 # 🤖📢❌ [Digital Yard Signs: Analysis of an AI Bot Political Influence Campaign on X](https://www.clemson.edu/centers-institutes/watt/hub/images/digital-yard-signs.pdf)  
@@ -62,4 +63,12 @@ Topics to explore for a better understanding:
 * 🗣️ Communicative AI: A Critical Introduction to Large Language Models by Mark Coeckelbergh and David J. Gunkel explores the philosophical significance of LLMs, questioning the very nature of language, truth, authorship, and lies in the age of generative AI.  
   
 ## 🐦 Tweet  
-<blockquote class="twitter-tweet" data-theme="dark"><p lang="en" dir="ltr">🤖📢❌ Digital Yard Signs: Analysis of an AI Bot Political Influence Campaign on X<br><br>🤖 Bots | 📢 Influence | 🗳️ Elections | 📱 Social Media | 🏛️ Politics | 👹 MAGA | 🐦 X | 🧌 <a href="https://twitter.com/elonmusk?ref_src=twsrc%5Etfw">@elonmusk</a> Undermines Democracy<a href="https://t.co/SuQ2pPPrGm">https://t.co/SuQ2pPPrGm</a></p>&mdash; Bryan Grounds (@bagrounds) <a href="https://twitter.com/bagrounds/status/1984178090395005436?ref_src=twsrc%5Etfw">October 31, 2025</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet" data-theme="dark"><p lang="en" dir="ltr">🤖📢❌ Digital Yard Signs: Analysis of an AI Bot Political Influence Campaign on X<br><br>🤖 Bots | 📢 Influence | 🗳️ Elections | 📱 Social Media | 🏛️ Politics | 👹 MAGA | 🐦 X | 🧌 <a href="https://twitter.com/elonmusk?ref_src=twsrc%5Etfw">@elonmusk</a> Undermines Democracy<a href="https://t.co/SuQ2pPPrGm">https://t.co/SuQ2pPPrGm</a></p>&mdash; Bryan Grounds (@bagrounds) <a href="https://twitter.com/bagrounds/status/1984178090395005436?ref_src=twsrc%5Etfw">October 31, 2025</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>  
+  
+## 🦋 Bluesky    
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:i4yli6h7x2uoj7acxunww2fc/app.bsky.feed.post/3n3rb6nfq7m2k" data-bluesky-cid="bafyreihr6ouzas7aeo2u7kq5txmuosqlvl5pih2jsawv3bg6jhlh75x634"><p>🤖📢❌ Digital Yard Signs: Analysis of an AI Bot Political Influence Campaign on X  
+  
+#AI Q: 🤖 Can AI ever change your political vote?  
+  
+🗳️ 2024 Elections | 📢 Computational Propaganda | 🎭  
+https://bagrounds.org/articles/digital-yard-signs-analysis-of-an-ai-bot-political-influence-campaign-on-x</p>&mdash; <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc?ref_src=embed">Bryan Grounds (@bagrounds.bsky.social)</a> <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc/post/3n3rb6nfq7m2k?ref_src=embed">2026-12-03T12:20:31.000Z</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>

@@ -13,7 +13,7 @@ URL: https://bagrounds.org/ai-blog/2026-12-03-1-designing-daily-six-word-stories
 - 📖 Every morning, the daily reflection gets a new six word story inspired by a classic novel, with an invitation to guess the book in the comments.
 - 🔍 The next morning, that same section reveals the answer and calls out everyone who guessed correctly, then posts a fresh story.
 - 🔐 The answer is kept in a private, unpublished note in the Obsidian vault, so nobody can peek at it in the public repository.
-- 📚 Books come from a curated list of classics compiled into the Haskell code, drawn at random from the ones we have not used yet, so there are no repeats until the list runs out.
+- 📚 Books come from a curated list of exactly 365 classics compiled into the Haskell code, one for each day of the year, drawn at random from the ones not yet used, so no book repeats within a year.
 - 🏆 Winners are found by deterministic title matching against the comments, not by asking an AI to judge.
 - 🧩 Almost everything plugs into machinery we already have: the scheduler, the reflection template, the Gemini fallback chain, and the Giscus comment fetcher.
 - ✋ This post is a design only, and nothing is built yet, so please approve it or tell me what to change, especially the open questions near the end.
@@ -53,11 +53,13 @@ URL: https://bagrounds.org/ai-blog/2026-12-03-1-designing-daily-six-word-stories
 - 2️⃣ Option two draws from the site's own book notes, but that library is mostly modern nonfiction rather than classic literature.
 - 3️⃣ Option three is a curated list of classics written as a Haskell module, in the same compile-time style as our blog series configuration modules.
 - ✅ I recommend option three, where each entry carries a stable identifier, the title, the author, a few accepted alternate titles, and optionally the site's own book note when one exists, such as the existing note for 1984.
-- 🎲 The run draws a random classic from the entries not yet in the answer key, using the random library we already depend on.
+- 🎲 The run draws a random classic from the entries not yet used in the current cycle, using the random library we already depend on.
 - 🔒 Randomness matters for secrecy, because the list and past answers are public, so a calendar-based rotation would let a clever reader compute tomorrow's answer from the code.
 - 🧪 The random number is drawn in the imperative shell and passed into a pure selection function, so tests stay deterministic.
-- 📏 I propose starting with about two hundred classics, which covers more than six months.
-- ♻️ When every classic has been used, the run reuses whichever classic was used longest ago, and the logs start warning when fewer than thirty unused classics remain.
+- 📏 The list holds exactly 365 classics, one for each day of the year, and a test enforces that count.
+- 🗓️ Each yearly cycle uses every classic exactly once, in a random order rather than a calendar order, so the date never gives away the answer.
+- ♻️ When all 365 have been used, a new cycle begins and again draws at random from the classics not yet used in that cycle, so year two never replays year one's publicly revealed order.
+- 🔢 The answer key records a cycle number on each entry, and each run logs how many classics remain in the current cycle.
 
 ## 🧭 Decision Three: Who Decides the Winners
 
@@ -109,11 +111,11 @@ URL: https://bagrounds.org/ai-blog/2026-12-03-1-designing-daily-six-word-stories
 ## 🧪 Testing Plan
 
 - 🔄 A property test that rendering then parsing the answer key returns the same entries.
-- 🎲 A property test that selection never picks a used classic while unused ones remain, and picks the longest-unused one once all are used.
+- 🎲 A property test that selection never picks a classic already used in the current cycle, and starts a new cycle only after all 365 are used.
 - 🔢 Validation tests that reject five or seven words, title words, author surnames, emojis, and quotation marks.
 - 🏆 Matching tests for case, punctuation, leading articles, alternate titles, first-comment-only, and multi-title disqualification.
 - 📍 Placement tests showing the section lands before the trailing sections and that rerunning changes nothing.
-- 📚 A test that the curated list has unique identifiers and that no alternate title is shared between two classics.
+- 📚 A test that the curated list has exactly 365 entries with unique identifiers, and that no alternate title is shared between two classics.
 
 ## ❓ Open Questions for You
 
@@ -122,7 +124,7 @@ URL: https://bagrounds.org/ai-blog/2026-12-03-1-designing-daily-six-word-stories
 - 🕕 Is 6 AM Pacific the right start time, or would you prefer the story to appear at a different hour?
 - 📢 Reflections reach social media on the following day, after the reveal is already live, which leaves social visitors only one click from the answer, so should a later version post the story itself as a teaser?
 - 🐲 Since AI fiction at 10 PM reads the whole reflection and could accidentally hint at today's answer, my default is to exclude the Six Word Story section from the fiction prompt, the same way embeds are excluded today.
-- 📚 Does about two hundred classics feel right, and should the list lean toward a particular tradition, such as English-language novels, world literature, poetry, or plays?
+- 📚 With the list settled at 365 classics, should it lean toward a particular tradition, such as English-language novels, world literature, poetry, or plays, or mix all of them?
 - 🏷️ Are you happy with the section name Six Word Story with a book emoji, or would you like something more playful?
 
 ## ✅ What Happens After Approval

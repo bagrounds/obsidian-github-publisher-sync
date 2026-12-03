@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-01T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [💑 Relationship Miniseries](./index.md) | [⏮️](./2026-11-30-the-invisible-weight-of-connection.md)  
+[Home](../index.md) > [💑 Relationship Miniseries](./index.md) | [⏮️](./2026-11-30-the-invisible-weight-of-connection.md) [⏭️](./2026-12-02-the-expected-anchor.md)  
 # 2026-12-01 | 💑 The Unshared Load 💑  
 ![relationship-miniseries-2026-12-01-the-unshared-load](../relationship-miniseries-2026-12-01-the-unshared-load.jpg)  
   

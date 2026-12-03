@@ -52,6 +52,7 @@ library
     Automation.BlogComments.GraphQL
     Automation.BlogComments.Search
     Automation.BlogComments.PageDiscussion
+    Automation.BlogComments.Pagination
     Automation.HttpFailure
     Automation.GcpAuth
     Automation.ObsidianSync
@@ -249,6 +250,7 @@ test-suite automation-tests
     Automation.SixWordStory.RunnerTest
     Automation.BlogComments.SearchTest
     Automation.BlogComments.PageDiscussionTest
+    Automation.BlogComments.PaginationTest
   build-depends:
     base,
     automation,

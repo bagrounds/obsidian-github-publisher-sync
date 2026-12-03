@@ -39,7 +39,7 @@ toComment priorityUser graphqlComment = BlogComment
 
 searchDiscussions :: Manager -> Text -> Text -> Int -> Int -> IO [GqlDiscussion]
 searchDiscussions manager token searchQuery maxResults maxComments = do
-  searched <- Search.searchDiscussions manager (Secret token) searchQuery maxResults maxComments Search.WithoutReplies
+  searched <- Search.searchDiscussions manager (Secret token) searchQuery maxResults maxComments
   case searched of
     Right discussions -> pure discussions
     Left failure -> do

@@ -1,10 +1,11 @@
 module Automation.BlogComments.Search
   ( Failure (..)
-  , Replies (..)
   , describeFailure
   , discussionRepository
   , buildQuery
+  , decodeEnvelope
   , decodeResponse
+  , post
   , searchDiscussions
   ) where
 
@@ -23,20 +24,15 @@ import Network.HTTP.Client
   )
 import Network.HTTP.Types.Status (statusCode)
 
-import Automation.BlogComments.GraphQL (GqlDiscussion, GqlResponse)
+import Automation.BlogComments.GraphQL (GqlDiscussion, GqlSearchData)
 import qualified Automation.BlogComments.GraphQL as Gql
-import Automation.Json ((.=), eitherDecode, encode, object)
+import Automation.Json (FromValue, Value, (.=), eitherDecode, encode, object)
 import Automation.Secret (Secret (..))
 
 data Failure
   = UnexpectedStatus Int
   | UndecodableResponse Text
   | GraphQlErrors [Text]
-  deriving (Show, Eq)
-
-data Replies
-  = WithoutReplies
-  | WithReplies Int
   deriving (Show, Eq)
 
 describeFailure :: Failure -> Text
@@ -54,37 +50,35 @@ graphqlEndpoint = "https://api.github.com/graphql"
 commentFields :: Text
 commentFields = "body, author { login }, createdAt"
 
-buildQuery :: Int -> Int -> Replies -> Text
-buildQuery maxDiscussions maxComments replies =
+buildQuery :: Int -> Int -> Text
+buildQuery maxDiscussions maxComments =
   "query($searchQuery: String!) { search(type: DISCUSSION, query: $searchQuery, first: "
     <> T.pack (show maxDiscussions)
     <> ") { nodes { ... on Discussion { title, comments(first: "
     <> T.pack (show maxComments)
-    <> ") { " <> commentsSelection replies <> " } } } } }"
+    <> ") { nodes { " <> commentFields <> " } } } } } }"
 
-commentsSelection :: Replies -> Text
-commentsSelection = \case
-  WithoutReplies -> "nodes { " <> commentFields <> " }"
-  WithReplies maxReplies ->
-    "totalCount, nodes { " <> commentFields
-      <> ", replies(first: " <> T.pack (show maxReplies) <> ") { totalCount, nodes { " <> commentFields <> " } } }"
-
-decodeResponse :: Int -> LBS.ByteString -> Either Failure [GqlDiscussion]
-decodeResponse 200 payload =
-  case eitherDecode payload of
+decodeEnvelope :: FromValue payload => Int -> LBS.ByteString -> Either Failure (Maybe payload)
+decodeEnvelope 200 body =
+  case eitherDecode body of
     Left reason -> Left (UndecodableResponse (T.pack reason))
     Right graphqlResponse ->
-      case Gql.errors (graphqlResponse :: GqlResponse) of
-        Just reported -> Left (GraphQlErrors (fmap Gql.message reported))
-        Nothing -> Right (maybe [] (Gql.searchNodes . Gql.search) (Gql.responseData graphqlResponse))
-decodeResponse status _ = Left (UnexpectedStatus status)
+      maybe
+        (Right (Gql.responseData graphqlResponse))
+        (Left . GraphQlErrors . fmap Gql.message)
+        (Gql.errors graphqlResponse)
+decodeEnvelope status _ = Left (UnexpectedStatus status)
 
-searchDiscussions :: Manager -> Secret -> Text -> Int -> Int -> Replies -> IO (Either Failure [GqlDiscussion])
-searchDiscussions manager token searchQuery maxDiscussions maxComments replies = do
+decodeResponse :: Int -> LBS.ByteString -> Either Failure [GqlDiscussion]
+decodeResponse status body =
+  maybe [] (Gql.searchNodes . Gql.search) <$> (decodeEnvelope status body :: Either Failure (Maybe GqlSearchData))
+
+post :: Manager -> Secret -> Text -> Value -> IO (Int, LBS.ByteString)
+post manager token query variables = do
   initialRequest <- parseRequest graphqlEndpoint
   let payload = encode $ object
-        [ "query" .= buildQuery maxDiscussions maxComments replies
-        , "variables" .= object [ "searchQuery" .= searchQuery ]
+        [ "query" .= query
+        , "variables" .= variables
         ]
       httpRequest = initialRequest
         { method = "POST"
@@ -96,4 +90,9 @@ searchDiscussions manager token searchQuery maxDiscussions maxComments replies =
             ]
         }
   response <- httpLbs httpRequest manager
-  pure (decodeResponse (statusCode (responseStatus response)) (responseBody response))
+  pure (statusCode (responseStatus response), responseBody response)
+
+searchDiscussions :: Manager -> Secret -> Text -> Int -> Int -> IO (Either Failure [GqlDiscussion])
+searchDiscussions manager token searchQuery maxDiscussions maxComments =
+  uncurry decodeResponse
+    <$> post manager token (buildQuery maxDiscussions maxComments) (object [ "searchQuery" .= searchQuery ])

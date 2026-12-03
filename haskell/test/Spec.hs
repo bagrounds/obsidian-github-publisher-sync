@@ -68,6 +68,7 @@ import qualified Automation.SixWordStory.SectionTest
 import qualified Automation.SixWordStory.RunnerTest
 import qualified Automation.BlogComments.SearchTest
 import qualified Automation.BlogComments.PageDiscussionTest
+import qualified Automation.BlogComments.PaginationTest
 
 import qualified Automation.InternalLinking.MaskingTest
 import qualified Automation.InternalLinking.LinkExtractionTest
@@ -144,4 +145,5 @@ main = defaultMain $ testGroup "Automation"
   , Automation.SixWordStory.RunnerTest.tests
   , Automation.BlogComments.SearchTest.tests
   , Automation.BlogComments.PageDiscussionTest.tests
+  , Automation.BlogComments.PaginationTest.tests
   ]

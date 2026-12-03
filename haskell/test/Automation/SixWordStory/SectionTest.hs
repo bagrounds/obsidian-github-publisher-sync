@@ -61,6 +61,7 @@ tests = testGroup "SixWordStory.Section"
             , "> Orphan governess finds love, secrets, independence."
             , "💬 Which classic is this? Guess in the comments, and tomorrow's reflection will reveal the answer and the winners."
             , "✍️ Written by gemini-2.5-flash"
+            , "❓ New to the game? [[ai-blog/2026-12-03-2-how-the-six-word-story-game-works|📖 How the Six Word Story game works]]"
             ]
       , testCase "later days show the reveal before the puzzle" $
           rendered [yesterdaysRevelation [Login "alice", Login "bob"]] (Just todaysPuzzle) @?= T.intercalate "\n\n"
@@ -73,7 +74,15 @@ tests = testGroup "SixWordStory.Section"
             , "> Orphan governess finds love, secrets, independence."
             , "💬 Which classic is this? Guess in the comments, and tomorrow's reflection will reveal the answer and the winners."
             , "✍️ Written by gemini-2.5-flash"
+            , "❓ New to the game? [[ai-blog/2026-12-03-2-how-the-six-word-story-game-works|📖 How the Six Word Story game works]]"
             ]
+      , testCase "every rendering ends with the link to the guide that explains the game" $
+          fmap (T.isSuffixOf ("\n\n" <> guideLine))
+            [ rendered [] (Just todaysPuzzle)
+            , rendered [yesterdaysRevelation []] Nothing
+            , rendered [yesterdaysRevelation [Login "alice"]] (Just todaysPuzzle)
+            ]
+            @?= [True, True, True]
       , testCase "a reveal without winners says nobody guessed it" $
           assertBool "nobody line" $ T.isInfixOf "🤷 Nobody guessed this one." (rendered [yesterdaysRevelation []] Nothing)
       , testCase "a reveal can stand alone while the story is still unwritten" $

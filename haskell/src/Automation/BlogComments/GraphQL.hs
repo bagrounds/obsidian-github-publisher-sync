@@ -9,15 +9,25 @@ module Automation.BlogComments.GraphQL
   , GqlSearchData (..)
   , GqlError (..)
   , GqlResponse (..)
+  , GqlCandidate (..)
+  , GqlThread (..)
+  , GqlDiscussionNode (..)
+  , GqlCommentNode (..)
+  , GqlNodeData (..)
+  , GqlCandidateSearch (..)
+  , pageFrom
   ) where
 
 import Automation.Json
   ( FromValue (..)
+  , Value
   , (.:)
   , (.:?)
   , withObject
   )
 import Data.Text (Text)
+
+import Automation.BlogComments.Pagination (Cursor (..), Page (..))
 
 newtype GqlAuthor = GqlAuthor
   { login :: Text
@@ -31,7 +41,6 @@ data GqlComment = GqlComment
   { body      :: Text
   , author    :: Maybe GqlAuthor
   , createdAt :: Text
-  , replies   :: Maybe GqlCommentsNode
   } deriving (Show, Eq)
 
 instance FromValue GqlComment where
@@ -40,18 +49,14 @@ instance FromValue GqlComment where
       <$> value .: "body"
       <*> value .:? "author"
       <*> value .: "createdAt"
-      <*> value .:? "replies"
 
-data GqlCommentsNode = GqlCommentsNode
-  { nodes      :: [GqlComment]
-  , totalCount :: Maybe Int
+newtype GqlCommentsNode = GqlCommentsNode
+  { nodes :: [GqlComment]
   } deriving (Show, Eq)
 
 instance FromValue GqlCommentsNode where
   fromValue = withObject "GqlCommentsNode" $ \value ->
-    GqlCommentsNode
-      <$> value .: "nodes"
-      <*> value .:? "totalCount"
+    GqlCommentsNode <$> value .: "nodes"
 
 data GqlDiscussion = GqlDiscussion
   { title    :: Text
@@ -88,13 +93,80 @@ instance FromValue GqlError where
   fromValue = withObject "GqlError" $ \value ->
     GqlError <$> value .: "message"
 
-data GqlResponse = GqlResponse
-  { responseData :: Maybe GqlSearchData
+data GqlResponse payload = GqlResponse
+  { responseData :: Maybe payload
   , errors       :: Maybe [GqlError]
   } deriving (Show, Eq)
 
-instance FromValue GqlResponse where
+instance FromValue payload => FromValue (GqlResponse payload) where
   fromValue = withObject "GqlResponse" $ \value ->
     GqlResponse
       <$> value .:? "data"
       <*> value .:? "errors"
+
+pageFrom :: FromValue item => Value -> Either String (Page item)
+pageFrom = withObject "Page" $ \value -> do
+  pageInfo <- value .: "pageInfo"
+  hasNextPage <- withObject "PageInfo" (.: "hasNextPage") pageInfo
+  endCursor <- withObject "PageInfo" (.:? "endCursor") pageInfo
+  pageItems <- value .: "nodes"
+  pure Page
+    { items = pageItems
+    , nextCursor = if hasNextPage then Cursor <$> endCursor else Nothing
+    }
+
+data GqlCandidate = GqlCandidate
+  { candidateId    :: Text
+  , candidateTitle :: Text
+  } deriving (Show, Eq)
+
+instance FromValue GqlCandidate where
+  fromValue = withObject "GqlCandidate" $ \value ->
+    GqlCandidate
+      <$> value .: "id"
+      <*> value .: "title"
+
+newtype GqlCandidateSearch = GqlCandidateSearch
+  { candidates :: [GqlCandidate]
+  } deriving (Show, Eq)
+
+instance FromValue GqlCandidateSearch where
+  fromValue = withObject "GqlCandidateSearch" $ \value ->
+    value .: "search" >>= withObject "GqlCandidateSearchNodes" (fmap GqlCandidateSearch . (.: "nodes"))
+
+data GqlThread = GqlThread
+  { threadId      :: Text
+  , openingComment :: GqlComment
+  , threadReplies :: Page GqlComment
+  } deriving (Show, Eq)
+
+instance FromValue GqlThread where
+  fromValue whole = flip (withObject "GqlThread") whole $ \value ->
+    GqlThread
+      <$> value .: "id"
+      <*> fromValue whole
+      <*> (value .: "replies" >>= pageFrom)
+
+newtype GqlDiscussionNode = GqlDiscussionNode
+  { discussionComments :: Page GqlThread
+  } deriving (Show, Eq)
+
+instance FromValue GqlDiscussionNode where
+  fromValue = withObject "GqlDiscussionNode" $ \value ->
+    GqlDiscussionNode <$> (value .: "comments" >>= pageFrom)
+
+newtype GqlCommentNode = GqlCommentNode
+  { commentReplies :: Page GqlComment
+  } deriving (Show, Eq)
+
+instance FromValue GqlCommentNode where
+  fromValue = withObject "GqlCommentNode" $ \value ->
+    GqlCommentNode <$> (value .: "replies" >>= pageFrom)
+
+newtype GqlNodeData node = GqlNodeData
+  { node :: Maybe node
+  } deriving (Show, Eq)
+
+instance FromValue node => FromValue (GqlNodeData node) where
+  fromValue = withObject "GqlNodeData" $ \value ->
+    GqlNodeData <$> value .:? "node"

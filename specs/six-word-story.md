@@ -43,6 +43,12 @@
 > Orphan governess finds love, secrets, independence.
 ```
 
+📘 Every rendering ends with a link to the player's guide, `ai-blog/2026-12-03-2-how-the-six-word-story-game-works`, which explains the game, the rules, and the known quirks for readers who know nothing about the site:
+
+```
+❓ New to the game? [[ai-blog/2026-12-03-2-how-the-six-word-story-game-works|📖 How the Six Word Story game works]]
+```
+
 🤷 A reveal without winners reads `🤷 Nobody guessed this one.`
 🗓️ A reveal that ran late is headed `### 🔍 Answer from YYYY-MM-DD` instead of `Yesterday's Answer`.
 📍 The section is inserted before the trailing Changes, Updates, and social embed sections, so it sits near the top of a morning page and later series sections stack below it.
@@ -62,7 +68,8 @@
 | 🏆 Guess | `haskell/src/Automation/SixWordStory/Guess.hs` | 🔎 Which classics a comment names, and who wins |
 | 📄 Section | `haskell/src/Automation/SixWordStory/Section.hs` | 🖋️ Rendering, upsert, and removal of the reflection section |
 | 🏃 Runner | `haskell/src/Automation/SixWordStory/Runner.hs` | 🔄 The imperative shell: read, reveal, write, publish |
-| 💬 Page discussion | `haskell/src/Automation/BlogComments/PageDiscussion.hs` | 📡 Exact-page Giscus lookup with typed failures |
+| 💬 Page discussion | `haskell/src/Automation/BlogComments/PageDiscussion.hs` | 📡 Exact-page Giscus lookup that reads every comment and reply, with typed failures |
+| 📑 Pagination | `haskell/src/Automation/BlogComments/Pagination.hs` | 🔁 Pure cursor-following over any page fetcher, with a guard against a stuck cursor |
 | 🔎 Discussion search | `haskell/src/Automation/BlogComments/Search.hs` | 📡 GitHub GraphQL discussion search with typed failures |
 | 🤫 Payload logging | `haskell/src/Automation/Gemini.hs` | 🙈 `generateContentWith WithholdPayloads` keeps prompts and responses out of the logs |
 | ⏰ Scheduler entry | `haskell/src/Automation/Scheduler.hs` | 📅 `six-word-story` at hour 6 Pacific with `atOrAfter` |
@@ -157,7 +164,7 @@
 
 - 📡 Comments come from the Giscus discussion whose title is exactly `reflections/<story day>`, including replies.
 - 🕳️ A missing discussion means nobody commented, which is not a failure.
-- 🧮 One request fetches up to 100 comments with up to 50 replies each. A discussion holding more is a typed failure that postpones the reveal, never a partial list.
+- 📑 Every comment and every reply is read, however many there are, by following GitHub's page cursors 100 at a time. A failed page is a typed failure that postpones the reveal, never a partial list.
 - 🔎 A comment names a classic when it contains the title or an alternate title as whole words, ignoring case, punctuation, apostrophes, and accents.
 - 📰 A leading article is optional when at least two words follow it, so `Great Gatsby` matches but `Road` alone does not match The Road.
 - 📏 Longer titles are matched first and masked, so `On the Road` does not also name The Road.
@@ -194,6 +201,7 @@
 - 🏆 Guess: matching rules, shadowing, first-guess and multi-title rules, eligibility, properties that nobody wins twice and every winner named the answer
 - 🔐 Answer key: rendering, every parse flaw, property that parse undoes render
 - 🎲 Selection: properties that no classic repeats within a cycle and every cycle tells the whole catalog
-- 📄 Section: exact rendering, placement, replacement in place, property that writing twice changes nothing
+- 📄 Section: exact rendering, the guide link on every rendering, placement, replacement in place, property that writing twice changes nothing
 - 🏃 Runner: day one, day two with winners, reruns, postponed and recovered reveals, late reveals, failed generation, rejected stories, flawed answer key, logs that never name the answer
-- 💬 Comments: query shape, response decoding with replies, exact-page selection, typed failures
+- 💬 Comments: query shapes, response decoding of pages and replies, exact-page selection, typed failures, and properties that every comment and reply on every page is gathered
+- 📑 Pagination: properties that every item is collected in order with each page requested once, plus failure and stuck-cursor cases

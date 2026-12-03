@@ -2,6 +2,8 @@ module Automation.SixWordStory.Section
   ( Revelation (..)
   , Puzzle (..)
   , heading
+  , guidePath
+  , guideLine
   , render
   , showsCurrent
   , upsert
@@ -33,6 +35,12 @@ data Puzzle = Puzzle
 
 heading :: Text
 heading = "## 📖 Six Word Story"
+
+guidePath :: Text
+guidePath = "ai-blog/2026-12-03-2-how-the-six-word-story-game-works"
+
+guideLine :: Text
+guideLine = "❓ New to the game? [[" <> guidePath <> "|📖 How the Six Word Story game works]]"
 
 bookLineMarker :: Text
 bookLineMarker = "📚 "
@@ -74,7 +82,7 @@ render :: Day -> [Revelation] -> Maybe Puzzle -> Maybe Text
 render pageDay revelations puzzle =
   case concatMap (renderRevelation pageDay) revelations <> maybe [] renderPuzzle puzzle of
     [] -> Nothing
-    paragraphs -> Just (T.intercalate "\n\n" (heading : paragraphs))
+    paragraphs -> Just (T.intercalate "\n\n" (heading : paragraphs <> [guideLine]))
 
 isHeadingLine :: Text -> Bool
 isHeadingLine line = T.stripEnd line == heading

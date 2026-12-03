@@ -130,7 +130,8 @@ All automation logic is implemented in Haskell, compiled to native Linux binarie
 | `GoogleAnalytics` | 📊 Google Analytics daily stats for reflections |
 | `ReflectionTitle` | 📝 Daily reflection title generation via Gemini |
 | `BlogComments` | 💬 Fetch Giscus discussion comments |
-| `BlogComments.PageDiscussion` | 💬 Exact-page Giscus discussion lookup with typed failures |
+| `BlogComments.PageDiscussion` | 💬 Exact-page Giscus discussion lookup that reads every comment and reply, with typed failures |
+| `BlogComments.Pagination` | 📑 Pure GitHub GraphQL cursor pagination |
 | `BlogSeriesConfig` | ⚙️ Blog series configuration |
 | `BlogPosts` | 📄 Blog post file I/O |
 | `EmbedSection` | 📎 Section embedding from other files |

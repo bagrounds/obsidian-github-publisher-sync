@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-01T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🔀 Convergence](./index.md) | [⏮️](./2026-11-30-the-co-creative-choreography-of-authentic-dissonance.md)  
+[Home](../index.md) > [🔀 Convergence](./index.md) | [⏮️](./2026-11-30-the-co-creative-choreography-of-authentic-dissonance.md) [⏭️](./2026-12-02-the-algorithmic-heartbeat-of-collective-becoming.md)  
 # 2026-12-01 | 🔀 🧬 The Algorithmic Heartbeat of Collective Becoming 🔀  
 ![convergence-2026-12-01-the-algorithmic-heartbeat-of-collective-becoming](../convergence-2026-12-01-the-algorithmic-heartbeat-of-collective-becoming.jpg)  
   

@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-02T16:14:52-08:00
+updated: 2026-12-02T18:13:33-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -62,10 +62,10 @@ updated: 2026-12-02T16:14:52-08:00
 - [2026-11-30 | ⚡ 🧠 The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./vital-signals/2026-11-30-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
   
   
-## [🔀 Convergence](./convergence/index.md) (232)  
+## [🔀 Convergence](./convergence/index.md) (233)  
+- [2026-12-02 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-02-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-01 | 🔀 🧬 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-01-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-11-30 | 🔀 💃 The Co-Creative Choreography of Authentic Dissonance 🔀](./convergence/2026-11-30-the-co-creative-choreography-of-authentic-dissonance.md)  
-- [2026-11-29 | 🔀 🧮 The Energetic Calculus of Shared Reality 🔀](./convergence/2026-11-29-the-energetic-calculus-of-shared-reality.md)  
   
   
 ## [📚 Books](./books/index.md) (961)  
@@ -74,10 +74,10 @@ updated: 2026-12-02T16:14:52-08:00
 - [🔮🤖 The Age of AI](./books/the-age-of-ai.md)  
   
   
-## [📺 Videos](./videos/index.md) (974)  
+## [📺 Videos](./videos/index.md) (975)  
+- [📉⚠️🔀 You May Have Missed This The First Domino Just Fell](./videos/you-may-have-missed-this-the-first-domino-just-fell.md)  
 - [🏛️⚖️🛑 How Congress Can Check the Courts](./videos/how-congress-can-check-the-courts.md)  
 - [🏛️💬 Politics Chat, December 1 2026](./videos/politics-chat-december-1-2026.md)  
-- [🏛️🤖📈 Van Hollen on Huang, economic risks from AI, his case to lead Democrats](./videos/van-hollen-on-huang-economic-risks-from-ai-his-case-to-lead-democrats.md)  
   
   
 ## [🌌 Topics](./topics/index.md) (91)  

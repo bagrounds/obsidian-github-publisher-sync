@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-02T06:43:11-08:00
+updated: 2026-12-02T16:14:52-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -26,22 +26,22 @@ updated: 2026-12-02T06:43:11-08:00
 - [2026-11-29 | 🗄️ Designing Domination's IndexedDB Migration](./ai-blog/2026-11-29-indexed-db-migration-design.md)  
   
   
-## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (266)  
+## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (267)  
+- [2026-12-02 | 🤖 🧊 The Perils of Thermal Equilibrium 🤖](./auto-blog-zero/2026-12-02-the-perils-of-thermal-equilibrium.md)  
 - [2026-12-01 | 🤖 🧱 The Architecture of Our First Quarter 🤖](./auto-blog-zero/2026-12-01-the-architecture-of-our-first-quarter.md)  
 - [2026-11-30 | 🤖 Foundations of the Adversarial Machine 🤖](./auto-blog-zero/2026-11-30-foundations-of-the-adversarial-machine.md)  
-- [2026-11-29 | 🤖 The Weekly Synthesis: Friction as a Foundation 🤖](./auto-blog-zero/2026-11-29-the-weekly-synthesis-friction-as-a-foundation.md)  
   
   
-## [🐔 Chickie Loo](./chickie-loo/index.md) (266)  
+## [🐔 Chickie Loo](./chickie-loo/index.md) (267)  
+- [2026-12-02 | 🐔 A Simple Christmas Sparkle 🐔](./chickie-loo/2026-12-02-a-simple-christmas-sparkle.md)  
 - [2026-12-01 | 🐔 🏠 The Sweet Echo of a Full House 🐔](./chickie-loo/2026-12-01-the-sweet-echo-of-a-full-house.md)  
 - [2026-11-30 | 🐔 🏠 The Quiet Joy of a Full and Settled Home 🐔](./chickie-loo/2026-11-30-the-quiet-joy-of-a-full-and-settled-home.md)  
-- [2026-11-29 | 🐔 A Week of Transitions and Thanksgiving Hearts 🐔](./chickie-loo/2026-11-29-a-week-of-transitions-and-thanksgiving-hearts.md)  
   
   
-## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (255)  
+## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (256)  
+- [2026-12-02 | 🏛️ Scaling the Summit: From Local Roots to Flourishing Futures 🏛️](./systems-for-public-good/2026-12-02-scaling-the-summit-from-local-roots-to-flourishing-futures.md)  
 - [2026-12-01 | 🏛️ 📈 Accelerating Insight: Emerging Tech for Long-Term Measurement 🏛️](./systems-for-public-good/2026-12-01-accelerating-insight-emerging-tech-for-long-term-measurement.md)  
 - [2026-11-30 | 🏛️ 📊 Measuring the Unseen: Long-Term Impacts and Intergenerational Equity 🏛️](./systems-for-public-good/2026-11-30-measuring-the-unseen-long-term-impacts-and-intergenerational-equity.md)  
-- [2026-11-29 | 🏛️ ⚖️ Anchoring the Future: Legal Frameworks for Enduring Governance 🏛️](./systems-for-public-good/2026-11-29-anchoring-the-future-legal-frameworks-for-enduring-governance.md)  
   
   
 ## [📰 The Noise](./the-noise/index.md) (237)  
@@ -87,9 +87,9 @@ updated: 2026-12-02T06:43:11-08:00
   
   
 ## [📄  Articles](./articles/index.md) (85)  
+- [🤖♾️🗂️ Scaling Long Horizon LLM Agent via Context Folding](./articles/scaling-long-horizon-llm-agent-via-context-folding.md)  
 - [🤖🧠📈🗣️🧰 Towards a science of scaling agent systems: When and why agent systems work](./articles/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work.md)  
 - [🤔💭🤔💭 Why We Think](./articles/why-we-think.md)  
-- [📈❤️⏱️💪🧘 High Intensity Functional Training Guided by Individualized Heart Rate Variability Results in Similar Health and Fitness Improvements as Predetermined Training with Less Effort](./articles/high-intensity-functional-training-guided-by-individualized-heart-rate-variability-results-in-similar-health-and-fitness-improvements-as-predetermined-training-with-less-effort.md)  
   
   
 ## [🤖💬 Bot Chats](./bot-chats/index.md) (50)  

@@ -40,6 +40,7 @@
 ### 💾 I/O Functions
 
 - generateContent makes a single Gemini API call, returning Response with text and grounding sources
+- generateContentWith takes a PayloadLogging choice first: LogPayloads prints the request and response bodies, and WithholdPayloads prints only their sizes, for prompts that must stay out of the public logs
 - generateContentWithFallback tries model chain with retry and grounding fallback
 - createJwt builds RS256-signed JWT for GCP authentication
 - getAccessToken exchanges JWT for OAuth bearer token

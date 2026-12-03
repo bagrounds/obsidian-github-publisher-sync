@@ -24,7 +24,7 @@
 🔍 The `haskell.yml` workflow only triggers on pushes that change files under `haskell/` or the workflow file itself, avoiding unnecessary builds.
 🔄 The `haskell.yml` workflow uses `concurrency` with `cancel-in-progress: true` to automatically cancel superseded CI runs on the same branch.
 ⬇️ The scheduled workflow downloads the pre-built binary from the latest successful Haskell CI run — no compilation at runtime.
-✅ Fully implemented task runners: blog-series (dynamically discovered), ai-fiction, reflection-title.
+✅ Fully implemented task runners: blog-series (dynamically discovered), six-word-story, ai-fiction, reflection-title.
 ⚠️ Stubbed task runners (log and skip): backfill-blog-images, internal-linking, social-posting.
 
 ### 🔄 Data Flow
@@ -45,6 +45,7 @@
    ├── 🏛️ blog-series:systems-for-public-good → check exists → pull → generate → image → sync
    ├── 💑 blog-series:relationship-miniseries → check exists → pull → generate → image → sync
    ├── 🔀 blog-series:convergence         → check exists → pull → evaluate context queries → generate → image → sync
+   ├── 📖 six-word-story              → reveal earlier stories → write today's story → update reflection
    ├── 🤖🐲 ai-fiction                  → pull vault → check fiction → generate → push vault
    ├── 🪞 reflection-title             → pull vault → check title → generate → push vault
    ├── 🖼️ backfill-blog-images         → pull → backfill → sync
@@ -71,6 +72,14 @@ Pacific before making decisions via `nowPacificHour()`.
 | 9 AM | `blog-series:systems-for-public-good` | 🏛️ Systems for Public Good daily post |
 | 10 AM | `blog-series:relationship-miniseries` | 💑 Relationship Miniseries weekly science-fiction drama |
 | 4 PM | `blog-series:convergence` | 🔀 Convergence cross-series synthesis post |
+
+### 📖 Six Word Story — "At or After" Scheduling
+
+🕕 The six-word-story task uses the `atOrAfter` flag, becoming eligible at 6 AM Pacific and remaining eligible for the rest of the day. Each run reveals any earlier story that is still unrevealed, writes today's story if it is missing, and otherwise changes nothing. A run that could not finish, for example because comments could not be fetched, ends as a failed task and is retried the next hour. See [`six-word-story.md`](six-word-story.md).
+
+| 🕐 Earliest Pacific Hour | 🏷️ Task ID | 📝 Description |
+|---|---|---|
+| 6 AM | `six-word-story` | 📖 Reveal yesterday's book and winners, and pose a new six word story |
 
 ### 🪞 Reflection & Fiction — "At or After" Scheduling
 

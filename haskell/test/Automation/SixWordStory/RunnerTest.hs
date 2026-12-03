@@ -220,6 +220,30 @@ tests = testGroup "SixWordStory.Runner"
       page <- TIO.readFile path
       assertBool "neighbouring section kept" $ T.isInfixOf "- [[the-noise/post|Post]]" page
 
+  , testCase "a wikilink that internal linking adds to the revealed title survives later runs" $ inVault $ \vault -> do
+      _ <- advance quietly noDiscussion (alwaysWrites usableStory) (pure 0) vault dayOne
+      _ <- advance quietly noDiscussion (alwaysWrites anotherUsableStory) (pure 1) vault dayTwo
+      answer <- titleOfDayOneAnswer vault
+      let path = reflectionPath vault dayTwo
+          linkedTitle = "[[books/some-note|" <> answer <> "]]"
+      original <- TIO.readFile path
+      TIO.writeFile path (T.replace ("📚 " <> answer) ("📚 " <> linkedTitle) original)
+      outcome <- advance quietly noDiscussion neverWrites (pure 2) vault dayTwo
+      outcome @?= Completed
+      page <- TIO.readFile path
+      assertBool "link kept" $ T.isInfixOf linkedTitle page
+
+  , testCase "a hand-corrected winner list in the answer key reaches today's page" $ inVault $ \vault -> do
+      _ <- advance quietly noDiscussion (alwaysWrites usableStory) (pure 0) vault dayOne
+      _ <- advance quietly noDiscussion (alwaysWrites anotherUsableStory) (pure 1) vault dayTwo
+      key <- TIO.readFile (answerKeyPath vault)
+      TIO.writeFile (answerKeyPath vault) (T.replace "revealed 2026-12-04 | no winners" "revealed 2026-12-04 | winners: erin" key)
+      outcome <- advance quietly noDiscussion neverWrites (pure 2) vault dayTwo
+      outcome @?= Completed
+      page <- TIO.readFile (reflectionPath vault dayTwo)
+      assertBool "corrected winner shown" $ T.isInfixOf "🏆 Winners: 🥇 erin" page
+      assertBool "old line gone" $ not (T.isInfixOf "Nobody guessed" page)
+
   , testCase "guesses are read from the discussion named after the story's reflection" $
       fmap show (discussionPathname dayOne) @?= Right "RelativePath \"reflections/2026-12-03\""
 

@@ -113,6 +113,40 @@ tests = testGroup "SixWordStory.Section"
             upsert section (upsert section page) == upsert section page
       ]
 
+  , testGroup "showsCurrent"
+      [ testCase "a page without the section does not show it" $
+          showsCurrent (rendered [] (Just todaysPuzzle)) freshReflection @?= False
+      , testCase "a freshly written section is current" $
+          let section = rendered [yesterdaysRevelation [Login "alice"]] (Just todaysPuzzle)
+          in showsCurrent section (upsert section freshReflection) @?= True
+      , testCase "a section missing today's story is not current" $
+          showsCurrent
+            (rendered [yesterdaysRevelation []] (Just todaysPuzzle))
+            (upsert (rendered [yesterdaysRevelation []] Nothing) freshReflection)
+            @?= False
+      , testCase "a section missing a reveal is not current" $
+          showsCurrent
+            (rendered [yesterdaysRevelation []] (Just todaysPuzzle))
+            (upsert (rendered [] (Just todaysPuzzle)) freshReflection)
+            @?= False
+      , testCase "corrected winners make the section stale" $
+          showsCurrent
+            (rendered [yesterdaysRevelation [Login "alice", Login "bob"]] (Just todaysPuzzle))
+            (upsert (rendered [yesterdaysRevelation [Login "alice"]] (Just todaysPuzzle)) freshReflection)
+            @?= False
+      , testCase "a wikilink added to the revealed title by internal linking keeps the section current" $
+          let section = rendered [yesterdaysRevelation []] (Just todaysPuzzle)
+              linked = T.replace "📚 Moby-Dick by" "📚 [[books/moby-dick|🐋 Moby-Dick]] by" (upsert section freshReflection)
+          in (T.isInfixOf "[[books/moby-dick|" linked, showsCurrent section linked) @?= (True, True)
+      , testCase "the same story text elsewhere on the page does not count" $
+          showsCurrent
+            (rendered [] (Just todaysPuzzle))
+            (freshReflection <> "\n> Orphan governess finds love, secrets, independence.\n")
+            @?= False
+      , testProperty "whatever upsert writes is current" $
+          QC.forAll genSectionAndPage $ \(section, page) -> showsCurrent section (upsert section page)
+      ]
+
   , testGroup "remove"
       [ testCase "removes the section and keeps its neighbours" $
           let removed = remove (upsert (rendered [yesterdaysRevelation []] (Just todaysPuzzle)) freshReflection)

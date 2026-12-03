@@ -204,11 +204,10 @@ publishSection logLine vaultDirectory today entries = do
     Just section -> do
       _ <- ensureDailyReflection reflectionsDirectory today
       content <- TIO.readFile reflectionPath
-      let updated = Section.upsert section content
-      if updated == content
+      if Section.showsCurrent section content
         then logLine $ "  ⏭️  Reflection " <> formatDay today <> " already shows the current section"
         else do
-          TIO.writeFile reflectionPath updated
+          TIO.writeFile reflectionPath (Section.upsert section content)
           logLine $ "  📖 Updated reflection " <> formatDay today <> " — "
             <> T.pack (show (length revelations)) <> " reveal(s), "
             <> maybe "no story yet" (const "today's story") puzzle

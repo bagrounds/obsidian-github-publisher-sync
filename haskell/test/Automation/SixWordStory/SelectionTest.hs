@@ -72,6 +72,14 @@ tests = testGroup "SixWordStory.Selection"
           drawnInNewCycle = fmap (Classic.identifier . Selection.classic . draw (shelfOf 40) entries) [0 .. 99]
       in filter (`Set.member` recent) drawnInNewCycle @?= []
 
+  , testCase "later draws in a new cycle keep avoiding the classics told most recently" $
+      let shelf = shelfOf 40
+          firstCycleEntries = history firstCycle (fmap numbered [1 .. 40])
+          secondCycleEntries = firstCycleEntries <> [toldOn 40 (Cycle 2) (numbered 1)]
+          recent = Set.fromList (fmap (Classic.identifier . numbered) (1 : [12 .. 40]))
+          drawnNext = fmap (Classic.identifier . Selection.classic . draw shelf secondCycleEntries) [0 .. 99]
+      in filter (`Set.member` recent) drawnNext @?= []
+
   , testCase "a catalog smaller than the recent window still yields a draw" $
       let drawn = draw (shelfOf 2) (history firstCycle [numbered 1, numbered 2]) 5
       in Selection.storyCycle drawn @?= Cycle 2

@@ -90,6 +90,7 @@ tags:
 | `buildPostLink(seriesId, filenameNoExt, title)` | 🔗 Creates `- [[series/file\|title]]` link (uses shared `formatWikilink`) |
 | `addForwardLink(content, targetDate)` | ⏭️ Adds forward navigation link to previous day (uses shared `formatWikilink`) |
 | `insertPostLink(content, series, filename, title)` | 📎 Inserts post link, creating section if needed |
+| `insertBeforeTrailingSections(content, sectionBlock)` | 📍 Inserts any section block before the trailing Updates, Changes, and embed sections |
 
 ### 💾 I/O Functions
 

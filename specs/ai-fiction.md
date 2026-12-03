@@ -89,6 +89,7 @@ eligibleReflectionDays :: LocalTime -> (Day -> LocalTime) -> [Day]
 - 📋 YAML frontmatter (between `---` delimiters)
 - 🐦 Embed sections: `## 🐦 Tweet`, `## 🦋 Bluesky`, `## 🐘 Mastodon`
 - 🔄 Updates section: `## 🔄 Updates`
+- 📖 Six word story section: `## 📖 Six Word Story`, so the fiction can never hint at the day's unrevealed answer
 
 🎯 This focuses the model on meaningful content — readings, notes, and links — rather than metadata or social media embeds.
 

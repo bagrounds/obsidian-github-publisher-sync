@@ -3,6 +3,7 @@ module Automation.SixWordStory.Section
   , Puzzle (..)
   , heading
   , render
+  , showsCurrent
   , upsert
   , remove
   ) where
@@ -33,6 +34,9 @@ data Puzzle = Puzzle
 heading :: Text
 heading = "## 📖 Six Word Story"
 
+bookLineMarker :: Text
+bookLineMarker = "📚 "
+
 quoted :: Story -> Text
 quoted told = "> " <> unStory told
 
@@ -50,7 +54,7 @@ renderRevelation :: Day -> Revelation -> [Text]
 renderRevelation pageDay revelation =
   [ revelationHeading pageDay (storyDay revelation)
   , quoted (story revelation)
-  , "📚 " <> Classic.unTitle (Classic.title (classic revelation))
+  , bookLineMarker <> Classic.unTitle (Classic.title (classic revelation))
       <> " by " <> Classic.unAuthor (Classic.author (classic revelation))
   , renderWinners (winners revelation)
   ]
@@ -75,19 +79,40 @@ isHeadingLine line = T.stripEnd line == heading
 startsNextSection :: Text -> Bool
 startsNextSection = T.isPrefixOf "## "
 
-splitAroundSection :: Text -> Maybe ([Text], [Text])
-splitAroundSection content =
+data Located = Located
+  { linesBefore  :: [Text]
+  , sectionLines :: [Text]
+  , linesAfter   :: [Text]
+  }
+
+locate :: Text -> Maybe Located
+locate content =
   case break isHeadingLine (T.splitOn "\n" content) of
     (_, []) -> Nothing
-    (before, _ : fromSection) -> Just (before, dropWhile (not . startsNextSection) fromSection)
+    (before, headingLine : fromSection) ->
+      let (body, after) = break startsNextSection fromSection
+      in Just (Located before (headingLine : body) after)
+
+-- | Internal linking may turn the revealed title into a wikilink, so the
+-- book line is the one line allowed to differ from what was rendered.
+linesThatMustMatch :: Text -> [Text]
+linesThatMustMatch =
+  filter (\line -> not (T.null line) && not (T.isPrefixOf bookLineMarker line)) . fmap T.stripEnd . T.lines
+
+showsCurrent :: Text -> Text -> Bool
+showsCurrent section content =
+  maybe
+    False
+    (\located -> all (`elem` fmap T.stripEnd (sectionLines located)) (linesThatMustMatch section))
+    (locate content)
 
 upsert :: Text -> Text -> Text
 upsert section content =
   maybe
     (insertBeforeTrailingSections content section)
-    (\(before, after) -> T.intercalate "\n" (before <> T.splitOn "\n" section <> [""] <> after))
-    (splitAroundSection content)
+    (\located -> T.intercalate "\n" (linesBefore located <> T.splitOn "\n" section <> [""] <> linesAfter located))
+    (locate content)
 
 remove :: Text -> Text
 remove content =
-  maybe content (\(before, after) -> T.intercalate "\n" (before <> after)) (splitAroundSection content)
+  maybe content (\located -> T.intercalate "\n" (linesBefore located <> linesAfter located)) (locate content)

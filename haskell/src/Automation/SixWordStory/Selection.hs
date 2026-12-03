@@ -34,18 +34,18 @@ recentlyUsed :: [Entry] -> Set Classic.Identifier
 recentlyUsed =
   Set.fromList . fmap AnswerKey.classic . take recentlyUsedWindow . sortOn (Down . AnswerKey.storyDay)
 
-without :: Set Classic.Identifier -> NonEmpty Classic -> [Classic]
-without excluded = NonEmpty.filter (not . (`Set.member` excluded) . Classic.identifier)
+without :: Set Classic.Identifier -> NonEmpty Classic -> Maybe (NonEmpty Classic)
+without excluded =
+  NonEmpty.nonEmpty . NonEmpty.filter (not . (`Set.member` excluded) . Classic.identifier)
 
 draw :: NonEmpty Classic -> [Entry] -> Int -> Draw
 draw catalog entries randomNumber =
   let latestCycle = maximum (AnswerKey.firstCycle : fmap AnswerKey.storyCycle entries)
-      unusedInLatestCycle = NonEmpty.nonEmpty (without (usedIn latestCycle entries) catalog)
-      freshCycle = fromMaybe catalog (NonEmpty.nonEmpty (without (recentlyUsed entries) catalog))
-      (drawCycle, unused, candidates) = maybe
-        (AnswerKey.nextCycle latestCycle, catalog, freshCycle)
-        (\stillUnused -> (latestCycle, stillUnused, stillUnused))
-        unusedInLatestCycle
+      (drawCycle, unused) = maybe
+        (AnswerKey.nextCycle latestCycle, catalog)
+        (latestCycle,)
+        (without (usedIn latestCycle entries) catalog)
+      candidates = fromMaybe unused (without (recentlyUsed entries) unused)
   in Draw
     { classic = candidates NonEmpty.!! (randomNumber `mod` NonEmpty.length candidates)
     , storyCycle = drawCycle

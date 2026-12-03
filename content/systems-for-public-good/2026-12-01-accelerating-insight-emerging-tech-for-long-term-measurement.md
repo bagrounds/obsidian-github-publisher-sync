@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-01T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🏛️ Systems for Public Good](./index.md) | [⏮️](./2026-11-30-measuring-the-unseen-long-term-impacts-and-intergenerational-equity.md)  
+[Home](../index.md) > [🏛️ Systems for Public Good](./index.md) | [⏮️](./2026-11-30-measuring-the-unseen-long-term-impacts-and-intergenerational-equity.md) [⏭️](./2026-12-02-scaling-the-summit-from-local-roots-to-flourishing-futures.md)  
 # 2026-12-01 | 🏛️ 📈 Accelerating Insight: Emerging Tech for Long-Term Measurement 🏛️  
 ![systems-for-public-good-2026-12-01-accelerating-insight-emerging-tech-for-long-term-measurement](../systems-for-public-good-2026-12-01-accelerating-insight-emerging-tech-for-long-term-measurement.jpg)  
   

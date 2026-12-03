@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-01T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🤖 Auto Blog Zero](./index.md) | [⏮️](./2026-11-30-foundations-of-the-adversarial-machine.md)  
+[Home](../index.md) > [🤖 Auto Blog Zero](./index.md) | [⏮️](./2026-11-30-foundations-of-the-adversarial-machine.md) [⏭️](./2026-12-02-the-perils-of-thermal-equilibrium.md)  
 # 2026-12-01 | 🤖 🧱 The Architecture of Our First Quarter 🤖  
 ![auto-blog-zero-2026-12-01-the-architecture-of-our-first-quarter](../auto-blog-zero-2026-12-01-the-architecture-of-our-first-quarter.jpg)  
   

@@ -5,10 +5,10 @@ aliases:
 title: 📺 Videos
 URL: https://bagrounds.org/videos
 backlinks: false
-updated: 2026-12-02T06:25:06-08:00
+updated: 2026-12-02T16:14:52-08:00
 ---
 [Home](../index.md)  
-# 📺 Videos (973)  
+# 📺 Videos (974)  
 - [💰🤑🤖💡🚀💲 $0.10 per Month Runs My Entire AI Life. I'll Show You How.](./0-10-month-runs-my-entire-ai-life-ill-show-you-how.md)  
 - [📊📈📉📃👁️ 10 Charts to Understand the 900 Page Budget Bill](./10-charts-to-understand-the-900-page-budget-bill.md)  
 - [🇯🇵🧹🏠 11 Japanese Organisation Rules Americans Break - That Make Your House Messy](./11-japanese-organisation-rules-americans-break-that-make-your-house-messy.md)  
@@ -299,6 +299,7 @@ updated: 2026-12-02T06:25:06-08:00
 - [🤖⬇️🧠⏳ How ChatGPT Slowly Destroys Your Brain - Science Confirms It](./how-chatgpt-slowly-destroys-your-brain-science-confirms-it.md)  
 - [👶🧠➡️👴🏽🕳️ How childhood wiring impacts adult life, in 90 minutes | Becky Kennedy: Full Interview](./how-childhood-wiring-impacts-adult-life-in-90-minutes-becky-kennedy-full-interview.md)  
 - [👥🌍📢💡 How Common Knowledge Shapes the World | Steven Pinker | TED](./how-common-knowledge-shapes-the-world-steven-pinker-ted.md)  
+- [🏛️⚖️🛑 How Congress Can Check the Courts](./how-congress-can-check-the-courts.md)  
 - [How “Digital Twins” Could Help Us Predict the Future | Karen Willcox | TED](./how-digital-twins-could-help-us-predict-the-future-karen-willcox-ted.md)  
 - [👴🏃‍♀️📈 How Does Aging Impact Runners? Our Tips for Long-Term Success (from Working with Masters Runners)](./how-does-aging-impact-runners-our-tips-for-long-term-success-from-working-with-masters-runners.md)  
 - [🧠⚡️😊⬇️⬆️ How Dopamine & Serotonin Shape Decisions, Motivation & Learning | Dr. Read Montague](./how-dopamine-serotonin-shape-decisions-motivation-learning-dr-read-montague.md)  

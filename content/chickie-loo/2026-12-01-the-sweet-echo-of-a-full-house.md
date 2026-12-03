@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-01T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-11-30-the-quiet-joy-of-a-full-and-settled-home.md)  
+[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-11-30-the-quiet-joy-of-a-full-and-settled-home.md) [⏭️](./2026-12-02-a-simple-christmas-sparkle.md)  
 # 2026-12-01 | 🐔 🏠 The Sweet Echo of a Full House 🐔  
 ![chickie-loo-2026-12-01-the-sweet-echo-of-a-full-house](../chickie-loo-2026-12-01-the-sweet-echo-of-a-full-house.jpg)  
   

@@ -5,11 +5,12 @@ aliases:
 title: 💑 Relationship Miniseries
 URL: https://bagrounds.org/relationship-miniseries
 backlinks: false
-updated: 2026-12-02T06:25:06-08:00
+updated: 2026-12-02T16:14:52-08:00
 ---
 [🏡 Home](../index.md)  
-# 💑 Relationship Miniseries (139)  
+# 💑 Relationship Miniseries (140)  
 - [💑 Relationship Miniseries — AGENTS.md](./AGENTS.md)  
+- [2026-12-02 | 💑 The Expected Anchor 💑](./2026-12-02-the-expected-anchor.md)  
 - [2026-12-01 | 💑 The Unshared Load 💑](./2026-12-01-the-unshared-load.md)  
 - [2026-11-30 | 💑 The Invisible Weight of Connection 💑](./2026-11-30-the-invisible-weight-of-connection.md)  
 - [2026-11-29 | 💑 The Gentle Return: Weekly Recap and Reflection 💑](./2026-11-29-the-gentle-return-weekly-recap-and-reflection.md)  

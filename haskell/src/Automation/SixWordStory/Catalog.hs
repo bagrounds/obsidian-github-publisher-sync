@@ -142,7 +142,7 @@ britishAndIrishNovels =
   , classic "lady-chatterleys-lover" "Lady Chatterley's Lover" "D.H. Lawrence" []
   , classic "the-scarlet-pimpernel" "The Scarlet Pimpernel" "Baroness Orczy" []
   , classic "the-once-and-future-king" "The Once and Future King" "T.H. White" []
-  , classic "the-curious-incident-of-the-dog-in-the-night-time" "The Curious Incident of the Dog in the Night-Time" "Mark Haddon" ["The Curious Incident"]
+  , classic "the-curious-incident-of-the-dog-in-the-night-time" "The Curious Incident of the Dog in the Night-Time" "Mark Haddon" []
   ]
 
 worldLiterature :: [Classic]
@@ -405,7 +405,7 @@ pictureBooks =
   , classic "if-you-give-a-mouse-a-cookie" "If You Give a Mouse a Cookie" "Laura Numeroff" []
   , classic "alexander-and-the-terrible-horrible-no-good-very-bad-day" "Alexander and the Terrible, Horrible, No Good, Very Bad Day" "Judith Viorst" []
   , classic "cloudy-with-a-chance-of-meatballs" "Cloudy with a Chance of Meatballs" "Judi Barrett" []
-  , classic "love-you-forever" "Love You Forever" "Robert Munsch" []
+  , classic "chicka-chicka-boom-boom" "Chicka Chicka Boom Boom" "Bill Martin Jr. and John Archambault" []
   , classic "strega-nona" "Strega Nona" "Tomie dePaola" []
   , classic "sylvester-and-the-magic-pebble" "Sylvester and the Magic Pebble" "William Steig" []
   , classic "mike-mulligan-and-his-steam-shovel" "Mike Mulligan and His Steam Shovel" "Virginia Lee Burton" []

@@ -31,7 +31,7 @@ data GqlComment = GqlComment
   { body      :: Text
   , author    :: Maybe GqlAuthor
   , createdAt :: Text
-  , replies   :: [GqlComment]
+  , replies   :: Maybe GqlCommentsNode
   } deriving (Show, Eq)
 
 instance FromValue GqlComment where
@@ -40,15 +40,18 @@ instance FromValue GqlComment where
       <$> value .: "body"
       <*> value .:? "author"
       <*> value .: "createdAt"
-      <*> (maybe [] nodes <$> value .:? "replies")
+      <*> value .:? "replies"
 
-newtype GqlCommentsNode = GqlCommentsNode
-  { nodes :: [GqlComment]
+data GqlCommentsNode = GqlCommentsNode
+  { nodes      :: [GqlComment]
+  , totalCount :: Maybe Int
   } deriving (Show, Eq)
 
 instance FromValue GqlCommentsNode where
   fromValue = withObject "GqlCommentsNode" $ \value ->
-    GqlCommentsNode <$> value .: "nodes"
+    GqlCommentsNode
+      <$> value .: "nodes"
+      <*> value .:? "totalCount"
 
 data GqlDiscussion = GqlDiscussion
   { title    :: Text

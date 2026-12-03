@@ -10,12 +10,15 @@ module Automation.SixWordStory.Classic
   , guessPhrases
   , tellingWords
   , authorSurname
-  , wordStem
+  , wordForms
+  , isLatinLetter
   ) where
 
-import Data.Char (isAlphaNum, isAsciiLower, isDigit)
+import Data.Char (isAlphaNum, isAsciiLower, isDigit, toLower)
 import Data.List (nub)
-import Data.Maybe (listToMaybe)
+import Data.Map.Strict (Map)
+import qualified Data.Map.Strict as Map
+import Data.Maybe (catMaybes, listToMaybe)
 import Data.Set (Set)
 import qualified Data.Set as Set
 import Data.Text (Text)
@@ -67,6 +70,9 @@ foldDiacritic character
   | character `elem` ("ýÿ" :: String) = 'y'
   | otherwise = character
 
+isLatinLetter :: Char -> Bool
+isLatinLetter = isAsciiLower . foldDiacritic . toLower
+
 wordSeparatorToSpace :: Char -> Char
 wordSeparatorToSpace character
   | isAlphaNum character = character
@@ -102,13 +108,33 @@ fillerWords = Set.fromList
   , "is", "are", "was", "were", "be", "as", "or", "but", "not", "no", "so", "do", "you"
   , "it", "its", "his", "her", "their", "my", "me", "i", "we", "who", "why", "how"
   , "where", "that", "this", "there", "then", "also", "all", "over", "under", "into"
+  , "they", "them", "he", "she", "him", "us", "our", "your", "if", "when", "what", "than"
+  , "about", "very", "much", "go", "one"
   , "de", "la", "le", "les", "du", "van", "von"
   ]
 
-wordStem :: Text -> Text
-wordStem word
-  | T.length word > 3 && T.isSuffixOf "s" word = T.dropEnd 1 word
-  | otherwise = word
+irregularSingulars :: Map Text Text
+irregularSingulars = Map.fromList
+  [ ("men", "man"), ("women", "woman"), ("children", "child"), ("mice", "mouse")
+  , ("wolves", "wolf"), ("lives", "life"), ("wives", "wife"), ("knives", "knife")
+  , ("leaves", "leaf"), ("thieves", "thief"), ("feet", "foot"), ("teeth", "tooth")
+  , ("geese", "goose"), ("people", "person")
+  ]
+
+withoutEnding :: Text -> Int -> Text -> Maybe Text
+withoutEnding ending shortestStem word =
+  T.stripSuffix ending word >>= \stem -> if T.length stem >= shortestStem then Just stem else Nothing
+
+-- | The word together with its likely singulars, so that two words name the
+-- same thing exactly when their forms overlap.
+wordForms :: Text -> Set Text
+wordForms word = Set.fromList $
+  word : catMaybes
+    [ withoutEnding "s" 3 word
+    , withoutEnding "es" 3 word
+    , (<> "y") <$> withoutEnding "ies" 2 word
+    , Map.lookup word irregularSingulars
+    ]
 
 authorSurname :: Classic -> Maybe Text
 authorSurname = listToMaybe . reverse . normalizedWords . unAuthor . author
@@ -116,7 +142,6 @@ authorSurname = listToMaybe . reverse . normalizedWords . unAuthor . author
 tellingWords :: Classic -> Set Text
 tellingWords classic =
   Set.fromList
-    . fmap wordStem
     . filter (not . (`Set.member` fillerWords))
     . concatMap (normalizedWords . unTitle)
     $ allTitles classic

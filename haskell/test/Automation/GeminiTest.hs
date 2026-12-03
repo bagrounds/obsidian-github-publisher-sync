@@ -21,6 +21,20 @@ describePayloadTests = testGroup "describePayload"
       Gemini.describePayload Gemini.LogPayloads "{\"prompt\":\"Book: Moby-Dick\"}" @?= "{\"prompt\":\"Book: Moby-Dick\"}"
   , testCase "withheld payloads show only their size" $
       Gemini.describePayload Gemini.WithholdPayloads "{\"prompt\":\"Book: Moby-Dick\"}" @?= "[withheld — 28 bytes]"
+  , testCase "a failure is described without the API's free-text message" $
+      fmap Gemini.describeFailureWithoutPayload
+        [ Gemini.HttpError 400 Gemini.InvalidArgument "Invalid value: Book: Moby-Dick by Herman Melville"
+        , Gemini.HttpError 500 (Gemini.UnknownStatus "raw body quoting Moby-Dick") "raw body quoting Moby-Dick"
+        , Gemini.JsonParseError
+        , Gemini.ExtractionError "no candidates in response"
+        , Gemini.AllModelsFailed Gemini.Gemini25Flash (Gemini.HttpError 429 Gemini.ResourceExhausted "quota for Moby-Dick")
+        ]
+        @?= [ "HTTP 400 InvalidArgument"
+            , "HTTP 500 UnknownStatus"
+            , "the response was not JSON"
+            , "no text could be extracted: no candidates in response"
+            , "gemini-2.5-flash: HTTP 429 ResourceExhausted"
+            ]
   , testProperty "a withheld payload never leaks its content" $
       QC.forAll (QC.listOf1 (QC.elements ['A' .. 'Z'])) $ \secret ->
         not (T.isInfixOf (T.pack secret) (Gemini.describePayload Gemini.WithholdPayloads (LBS.fromStrict (TE.encodeUtf8 (T.pack secret)))))

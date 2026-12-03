@@ -37,6 +37,9 @@ heading = "## 📖 Six Word Story"
 bookLineMarker :: Text
 bookLineMarker = "📚 "
 
+authorSeparator :: Text
+authorSeparator = " by "
+
 quoted :: Story -> Text
 quoted told = "> " <> unStory told
 
@@ -55,7 +58,7 @@ renderRevelation pageDay revelation =
   [ revelationHeading pageDay (storyDay revelation)
   , quoted (story revelation)
   , bookLineMarker <> Classic.unTitle (Classic.title (classic revelation))
-      <> " by " <> Classic.unAuthor (Classic.author (classic revelation))
+      <> authorSeparator <> Classic.unAuthor (Classic.author (classic revelation))
   , renderWinners (winners revelation)
   ]
 
@@ -93,17 +96,32 @@ locate content =
       let (body, after) = break startsNextSection fromSection
       in Just (Located before (headingLine : body) after)
 
--- | Internal linking may turn the revealed title into a wikilink, so the
--- book line is the one line allowed to differ from what was rendered.
-linesThatMustMatch :: Text -> [Text]
-linesThatMustMatch =
-  filter (\line -> not (T.null line) && not (T.isPrefixOf bookLineMarker line)) . fmap T.stripEnd . T.lines
+writtenLines :: [Text] -> [Text]
+writtenLines = filter (not . T.null) . fmap T.stripEnd
+
+attribution :: Text -> Text
+attribution bookLine = authorSeparator <> snd (T.breakOnEnd authorSeparator bookLine)
+
+-- | Internal linking may turn the revealed title into a wikilink to the
+-- site's own book note, so a book line still counts as current when only
+-- its title became a link.
+isLinkedBookLine :: Text -> Text -> Bool
+isLinkedBookLine rendered existing =
+  T.isPrefixOf bookLineMarker rendered
+    && T.isPrefixOf (bookLineMarker <> "[[") existing
+    && T.isSuffixOf ("]]" <> attribution rendered) existing
+
+showsSameLine :: Text -> Text -> Bool
+showsSameLine rendered existing = rendered == existing || isLinkedBookLine rendered existing
 
 showsCurrent :: Text -> Text -> Bool
 showsCurrent section content =
   maybe
     False
-    (\located -> all (`elem` fmap T.stripEnd (sectionLines located)) (linesThatMustMatch section))
+    (\located ->
+      let rendered = writtenLines (T.lines section)
+          existing = writtenLines (sectionLines located)
+      in length rendered == length existing && and (zipWith showsSameLine rendered existing))
     (locate content)
 
 upsert :: Text -> Text -> Text

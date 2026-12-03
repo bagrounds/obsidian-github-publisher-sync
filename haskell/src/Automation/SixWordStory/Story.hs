@@ -11,7 +11,7 @@ module Automation.SixWordStory.Story
   , buildPrompt
   ) where
 
-import Data.Char (isAlpha, isAlphaNum, isDigit)
+import Data.Char (isAlphaNum, isDigit)
 import Data.Maybe (fromMaybe, listToMaybe, maybeToList)
 import qualified Data.Set as Set
 import Data.Text (Text)
@@ -57,10 +57,18 @@ allowedPunctuation = " .,;:!?'-\x2019\x2013\x2014\x2026"
 
 isAllowedCharacter :: Char -> Bool
 isAllowedCharacter character =
-  isAlpha character || isDigit character || character `elem` allowedPunctuation
+  Classic.isLatinLetter character || isDigit character || character `elem` allowedPunctuation
+
+joinsOneWord :: Char -> Bool
+joinsOneWord character =
+  isAlphaNum character || character `elem` ("'-\x2019" :: String)
 
 wordCount :: Text -> Int
-wordCount = length . filter (T.any isAlphaNum) . T.words
+wordCount =
+  length
+    . filter (T.any isAlphaNum)
+    . T.words
+    . T.map (\character -> if joinsOneWord character then character else ' ')
 
 parse :: Text -> Either Rejection Story
 parse candidate
@@ -75,12 +83,17 @@ parse candidate
 accept :: Classic -> Text -> Either Rejection Story
 accept classic candidate = parse candidate >>= keepsTheSecret
   where
-    storyStems = fmap Classic.wordStem (Classic.normalizedWords candidate)
-    tellingWords = Classic.tellingWords classic
-    surnameStem = Classic.wordStem <$> Classic.authorSurname classic
+    storyWordForms = fmap Classic.wordForms (Classic.normalizedWords candidate)
+    formsOf = Set.unions . fmap Classic.wordForms
+    tellingForms = formsOf (Set.toList (Classic.tellingWords classic))
+    surnameForms = formsOf (maybeToList (Classic.authorSurname classic))
+    uses forbiddenForms = not (all (Set.disjoint forbiddenForms) storyWordForms)
+    joinedTitles = fmap T.concat (filter ((> 1) . length) (Classic.guessPhrases classic))
+    joinedStoryWords = fmap (T.concat . Classic.normalizedWords) (T.words candidate)
+    spellsJoinedTitle = any (\joinedWord -> any (`T.isInfixOf` joinedWord) joinedTitles) joinedStoryWords
     keepsTheSecret story
-      | any (`Set.member` tellingWords) storyStems = Left RevealsTitleWord
-      | any ((== surnameStem) . Just) storyStems = Left RevealsAuthor
+      | uses tellingForms || spellsJoinedTitle = Left RevealsTitleWord
+      | uses surnameForms = Left RevealsAuthor
       | otherwise = Right story
 
 isWrapping :: Char -> Bool

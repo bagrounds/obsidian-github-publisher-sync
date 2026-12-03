@@ -63,9 +63,13 @@ tests = testGroup "SixWordStory.Classic"
       [ testCase "keeps meaningful title words and drops filler" $
           tellingWords (sample "The Old Man and the Sea" "Ernest Hemingway" [])
             @?= Set.fromList ["old", "man", "sea"]
-      , testCase "includes words from alternate titles, stemmed" $
+      , testCase "pronouns and other function words give nothing away" $
+          fmap (\bookTitle -> tellingWords (sample bookTitle "Some Author" []))
+            ["The Things They Carried", "If You Give a Mouse a Cookie", "One Flew Over the Cuckoo's Nest", "As You Like It"]
+            @?= fmap Set.fromList [["things", "carried"], ["give", "mouse", "cookie"], ["flew", "cuckoos", "nest"], ["like"]]
+      , testCase "includes words from alternate titles" $
           tellingWords (sample "Alice's Adventures in Wonderland" "Lewis Carroll" ["Alice in Wonderland"])
-            @?= Set.fromList ["alice", "adventure", "wonderland"]
+            @?= Set.fromList ["alices", "alice", "adventures", "wonderland"]
       ]
 
   , testGroup "authorSurname"
@@ -75,8 +79,23 @@ tests = testGroup "SixWordStory.Classic"
           authorSurname (sample "The Little Prince" "Antoine de Saint-Exupéry" []) @?= Just "exupery"
       ]
 
-  , testGroup "wordStem"
-      [ testCase "drops a plural s from longer words" $
-          fmap wordStem ["whales", "whale", "gas", "is"] @?= ["whale", "whale", "gas", "is"]
+  , testGroup "wordForms"
+      [ testCase "a plural shares a form with its singular" $
+          fmap (\(plural, singular) -> not (Set.disjoint (wordForms plural) (wordForms singular)))
+            [("whales", "whale"), ("witches", "witch"), ("cities", "city"), ("men", "man"), ("women", "woman"), ("mice", "mouse"), ("wolves", "wolf")]
+            @?= replicate 7 True
+      , testCase "unrelated words share no form" $
+          fmap (\(left, right) -> Set.disjoint (wordForms left) (wordForms right))
+            [("whale", "while"), ("man", "main"), ("sea", "seal"), ("gas", "ga"), ("is", "i")]
+            @?= replicate 5 True
+      , testProperty "every word is one of its own forms" $
+          QC.forAll (T.pack <$> QC.listOf1 (QC.elements ['a' .. 'z'])) $ \word -> Set.member word (wordForms word)
+      ]
+
+  , testGroup "isLatinLetter"
+      [ testCase "accepts plain and accented Latin letters, in either case" $
+          all isLatinLetter ("aZéÈñö" :: String) @?= True
+      , testCase "rejects digits, punctuation, and other alphabets" $
+          any isLatinLetter ("7-\x0430\x03b1\x4e2d" :: String) @?= False
       ]
   ]

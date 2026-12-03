@@ -21,6 +21,7 @@ module Automation.Gemini
   , supportsSystemInstruction
   , PayloadLogging (..)
   , describePayload
+  , describeFailureWithoutPayload
   , generateContent
   , generateContentWith
   , generateContentWithFallback
@@ -445,6 +446,25 @@ describePayload LogPayloads payload = TE.decodeUtf8 (LBS.toStrict payload)
 describePayload WithholdPayloads payload =
   "[withheld — " <> T.pack (show (LBS.length payload)) <> " bytes]"
 
+describeErrorMessage :: PayloadLogging -> Text -> Text
+describeErrorMessage LogPayloads message = message
+describeErrorMessage WithholdPayloads message =
+  "[withheld — " <> T.pack (show (T.length message)) <> " characters]"
+
+describeApiStatusWithoutPayload :: ApiStatus -> Text
+describeApiStatusWithoutPayload = \case
+  UnknownStatus _ -> "UnknownStatus"
+  known -> T.pack (show known)
+
+-- | Names what went wrong without the API's free-text message, which may
+-- quote the request.
+describeFailureWithoutPayload :: Error -> Text
+describeFailureWithoutPayload = \case
+  JsonParseError -> "the response was not JSON"
+  ExtractionError reason -> "no text could be extracted: " <> reason
+  HttpError code apiStatus _ -> "HTTP " <> T.pack (show code) <> " " <> describeApiStatusWithoutPayload apiStatus
+  AllModelsFailed model failure -> modelToText model <> ": " <> describeFailureWithoutPayload failure
+
 generateContent :: Manager -> Request -> IO (Either Error Response)
 generateContent = generateContentWith LogPayloads
 
@@ -492,7 +512,7 @@ generateContentWith payloadLogging manager request = do
     code ->
       let (apiStatus, message) = parseErrorBody (responseBody response)
       in do
-        logModelHealth model code apiStatus message
+        logModelHealth model code apiStatus (describeErrorMessage payloadLogging message)
         pure $ Left $ HttpError code apiStatus message
 
 generateContentWithFallback :: Manager -> NonEmpty Model -> Maybe Text -> Text -> Secret -> GenerationConfig -> IO (Either Error Response)

@@ -18,6 +18,7 @@ module Automation.SixWordStory.AnswerKey
   ) where
 
 import Data.Bifunctor (first)
+import Data.Char (isAlphaNum, isAscii)
 import Data.List (find, sortOn)
 import Data.Maybe (mapMaybe)
 import qualified Data.Set as Set
@@ -168,15 +169,22 @@ parseWriter field
   | T.null field = Nothing
   | otherwise = Just field
 
+isGitHubLogin :: Text -> Bool
+isGitHubLogin candidate =
+  not (T.null candidate)
+    && T.all (\character -> isAscii character && (isAlphaNum character || character == '-')) candidate
+
+parseLogin :: Text -> Maybe Login
+parseLogin candidate
+  | isGitHubLogin candidate = Just (Login candidate)
+  | otherwise = Nothing
+
 parseWinners :: Text -> Maybe [Login]
 parseWinners field
   | field == noWinnersLabel = Just []
-  | otherwise = T.stripPrefix (T.strip winnersLabel) field >>= nonEmptyLogins
-  where
-    nonEmptyLogins listed =
-      case filter (not . T.null) (fmap T.strip (T.splitOn "," listed)) of
-        [] -> Nothing
-        logins -> Just (fmap Login logins)
+  | otherwise =
+      T.stripPrefix (T.strip winnersLabel) field
+        >>= traverse (parseLogin . T.strip) . T.splitOn ","
 
 parseReveal :: [Text] -> Either Flaw Reveal
 parseReveal = \case

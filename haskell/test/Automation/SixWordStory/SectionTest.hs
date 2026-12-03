@@ -134,6 +134,26 @@ tests = testGroup "SixWordStory.Section"
             (rendered [yesterdaysRevelation [Login "alice", Login "bob"]] (Just todaysPuzzle))
             (upsert (rendered [yesterdaysRevelation [Login "alice"]] (Just todaysPuzzle)) freshReflection)
             @?= False
+      , testCase "a corrected classic makes the section stale" $
+          let janeEyre = (yesterdaysRevelation []) { classic = testClassic "jane-eyre" "Jane Eyre" "Charlotte Brontë" [] }
+          in showsCurrent
+               (rendered [janeEyre] (Just todaysPuzzle))
+               (upsert (rendered [yesterdaysRevelation []] (Just todaysPuzzle)) freshReflection)
+               @?= False
+      , testCase "a leftover line from an earlier rendering makes the section stale" $
+          let section = rendered [] (Just todaysPuzzle)
+              withLeftover = T.replace "### ✍️ Today's Story" "🤷 Nobody guessed this one.\n\n### ✍️ Today's Story" (upsert section freshReflection)
+          in showsCurrent section withLeftover @?= False
+      , testCase "lines in the wrong order make the section stale" $
+          let section = rendered [] (Just todaysPuzzle)
+              storyLine = "> Orphan governess finds love, secrets, independence."
+              signatureLine = "✍️ Written by gemini-2.5-flash"
+              reordered = T.replace "\0" signatureLine (T.replace signatureLine storyLine (T.replace storyLine "\0" (upsert section freshReflection)))
+          in (T.count storyLine reordered, showsCurrent section reordered) @?= (1, False)
+      , testCase "a corrected author is noticed even after the title became a wikilink" $
+          let linked = T.replace "📚 Moby-Dick by" "📚 [[books/moby-dick|🐋 Moby-Dick]] by" (upsert (rendered [yesterdaysRevelation []] (Just todaysPuzzle)) freshReflection)
+              corrected = (yesterdaysRevelation []) { classic = testClassic "jane-eyre" "Jane Eyre" "Charlotte Brontë" [] }
+          in showsCurrent (rendered [corrected] (Just todaysPuzzle)) linked @?= False
       , testCase "a wikilink added to the revealed title by internal linking keeps the section current" $
           let section = rendered [yesterdaysRevelation []] (Just todaysPuzzle)
               linked = T.replace "📚 Moby-Dick by" "📚 [[books/moby-dick|🐋 Moby-Dick]] by" (upsert section freshReflection)

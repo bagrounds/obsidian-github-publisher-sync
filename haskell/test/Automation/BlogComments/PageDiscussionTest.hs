@@ -10,16 +10,19 @@ import Automation.BlogComments.PageDiscussion
 import qualified Automation.BlogComments.Search as Search
 import Automation.TestGenerators (testRelativePath)
 
+fullyFetched :: [GqlComment] -> GqlCommentsNode
+fullyFetched fetched = GqlCommentsNode { nodes = fetched, totalCount = Just (length fetched) }
+
 gqlComment :: Maybe Text -> Text -> Text -> [GqlComment] -> GqlComment
 gqlComment login said timestamp repliesToIt = GqlComment
   { body = said
   , author = GqlAuthor <$> login
   , createdAt = timestamp
-  , replies = repliesToIt
+  , replies = Just (fullyFetched repliesToIt)
   }
 
 discussion :: Text -> [GqlComment] -> GqlDiscussion
-discussion titled topLevel = GqlDiscussion { title = titled, comments = GqlCommentsNode topLevel }
+discussion titled topLevel = GqlDiscussion { title = titled, comments = fullyFetched topLevel }
 
 hour :: Integer -> UTCTime
 hour hours = UTCTime (fromGregorian 2026 12 3) (secondsToDiffTime (hours * 3600))
@@ -70,6 +73,36 @@ tests = testGroup "BlogComments.PageDiscussion"
   , testCase "a deleted account leaves the comment without an author" $
       select [discussion "reflections/2026-12-03" [gqlComment Nothing "orphaned" "2026-12-03T15:00:00Z" []]]
         @?= Right (Discussion [Comment Nothing "orphaned" (hour 15)])
+
+  , testCase "more comments than were fetched is a failure, not a partial list" $
+      select
+        [ GqlDiscussion
+            { title = "reflections/2026-12-03"
+            , comments = GqlCommentsNode { nodes = [gqlComment (Just "alice") "hi" "2026-12-03T15:00:00Z" []], totalCount = Just 150 }
+            }
+        ]
+        @?= Left MoreCommentsThanFetched
+
+  , testCase "more replies than were fetched is a failure, not a partial list" $
+      select
+        [ discussion "reflections/2026-12-03"
+            [ (gqlComment (Just "alice") "hi" "2026-12-03T15:00:00Z" [])
+                { replies = Just GqlCommentsNode { nodes = [], totalCount = Just 60 } }
+            ]
+        ]
+        @?= Left MoreCommentsThanFetched
+
+  , testCase "comments without counts or replies are taken as complete" $
+      select
+        [ GqlDiscussion
+            { title = "reflections/2026-12-03"
+            , comments = GqlCommentsNode
+                { nodes = [(gqlComment (Just "alice") "hi" "2026-12-03T15:00:00Z" []) { replies = Nothing }]
+                , totalCount = Nothing
+                }
+            }
+        ]
+        @?= Right (Discussion [Comment (Just "alice") "hi" (hour 15)])
 
   , testCase "a malformed timestamp is a failure, not an empty discussion" $
       select [discussion "reflections/2026-12-03" [gqlComment (Just "alice") "hi" "yesterday" []]]

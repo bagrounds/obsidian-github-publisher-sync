@@ -111,11 +111,15 @@ revealOne
   -> IO ([Entry], [Text])
 revealOne logLine fetchDiscussion today (entries, problems) entry = do
   let storyDate = formatDay (storyDay entry)
-  fetched <- fetchDiscussion (storyDay entry)
+      postpone reason = do
+        logLine $ "  ⏸️  Reveal for " <> storyDate <> " postponed — " <> reason
+        pure (entries, problems <> ["reveal for " <> storyDate <> " postponed: " <> reason])
+  fetched <- maybe
+    (pure (Left "the answer key names a classic missing from the catalog"))
+    (const (fetchDiscussion (storyDay entry)))
+    (Catalog.lookupClassic (classic entry))
   case fetched of
-    Left failure -> do
-      logLine $ "  ⏸️  Reveal for " <> storyDate <> " postponed — guesses could not be fetched: " <> failure
-      pure (entries, problems <> ["reveal for " <> storyDate <> " postponed: " <> failure])
+    Left failure -> postpone failure
     Right discussion -> do
       let guesses = guessesIn discussion
           champions = Guess.winners Catalog.catalog (classic entry) ineligibleGuessers guesses
@@ -257,7 +261,7 @@ askGemini context model prompt = do
     }
   pure $ case answered of
     Left transportFailure -> Left (describeHttpException transportFailure)
-    Right (Left failure) -> Left (T.pack (show failure))
+    Right (Left failure) -> Left (Gemini.describeFailureWithoutPayload failure)
     Right (Right response) -> Right (Gemini.responseText response)
 
 run :: Context.AppContext -> IO ()

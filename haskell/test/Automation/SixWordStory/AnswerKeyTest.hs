@@ -85,6 +85,10 @@ tests = testGroup "SixWordStory.AnswerKey"
           flawOf "- 2026-12-03 | cycle 1 | moby-dick | One two three four five six. | model | revealed soon | no winners" @?= Left MalformedReveal
       , testCase "rejects malformed winners" $
           flawOf "- 2026-12-03 | cycle 1 | moby-dick | One two three four five six. | model | revealed 2026-12-04 | alice" @?= Left MalformedWinners
+      , testCase "rejects an empty name among the winners" $
+          flawOf "- 2026-12-03 | cycle 1 | moby-dick | One two three four five six. | model | revealed 2026-12-04 | winners: alice, , bob" @?= Left MalformedWinners
+      , testCase "rejects a winner that is not a GitHub login" $
+          flawOf "- 2026-12-03 | cycle 1 | moby-dick | One two three four five six. | model | revealed 2026-12-04 | winners: al ice" @?= Left MalformedWinners
       , testCase "rejects a second entry for the same day" $
           flawOf (T.unlines (entryLines [dayOne] <> entryLines [dayOne])) @?= Left RepeatedStoryDay
       , testCase "failure descriptions never echo the entry" $

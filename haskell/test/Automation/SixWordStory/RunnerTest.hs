@@ -244,6 +244,15 @@ tests = testGroup "SixWordStory.Runner"
       assertBool "corrected winner shown" $ T.isInfixOf "🏆 Winners: 🥇 erin" page
       assertBool "old line gone" $ not (T.isInfixOf "Nobody guessed" page)
 
+  , testCase "an entry naming a classic missing from the catalog is never revealed as having no winners" $ inVault $ \vault -> do
+      _ <- advance quietly noDiscussion (alwaysWrites usableStory) (pure 0) vault dayOne
+      key <- TIO.readFile (answerKeyPath vault)
+      TIO.writeFile (answerKeyPath vault) (T.replace "| cycle 1 | the-great-gatsby |" "| cycle 1 | the-grate-gatsby |" key)
+      outcome <- advance quietly noDiscussion (alwaysWrites anotherUsableStory) (pure 1) vault dayTwo
+      assertBool "incomplete" $ outcome /= Completed
+      entries <- readEntries vault
+      fmap AnswerKey.reveal entries @?= [AnswerKey.Unrevealed, AnswerKey.Unrevealed]
+
   , testCase "guesses are read from the discussion named after the story's reflection" $
       fmap show (discussionPathname dayOne) @?= Right "RelativePath \"reflections/2026-12-03\""
 

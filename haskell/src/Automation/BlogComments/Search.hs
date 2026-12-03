@@ -60,13 +60,14 @@ buildQuery maxDiscussions maxComments replies =
     <> T.pack (show maxDiscussions)
     <> ") { nodes { ... on Discussion { title, comments(first: "
     <> T.pack (show maxComments)
-    <> ") { nodes { " <> commentFields <> repliesSelection replies <> " } } } } } }"
+    <> ") { " <> commentsSelection replies <> " } } } } }"
 
-repliesSelection :: Replies -> Text
-repliesSelection = \case
-  WithoutReplies -> ""
+commentsSelection :: Replies -> Text
+commentsSelection = \case
+  WithoutReplies -> "nodes { " <> commentFields <> " }"
   WithReplies maxReplies ->
-    ", replies(first: " <> T.pack (show maxReplies) <> ") { nodes { " <> commentFields <> " } }"
+    "totalCount, nodes { " <> commentFields
+      <> ", replies(first: " <> T.pack (show maxReplies) <> ") { totalCount, nodes { " <> commentFields <> " } } }"
 
 decodeResponse :: Int -> LBS.ByteString -> Either Failure [GqlDiscussion]
 decodeResponse 200 payload =

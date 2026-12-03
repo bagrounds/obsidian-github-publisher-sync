@@ -13,6 +13,9 @@ import Automation.SixWordStory.Story
 mobyDick :: Classic
 mobyDick = testClassic "moby-dick" "Moby-Dick" "Herman Melville" []
 
+littleWomen :: Classic
+littleWomen = testClassic "little-women" "Little Women" "Louisa May Alcott" []
+
 oldManAndTheSea :: Classic
 oldManAndTheSea = testClassic "the-old-man-and-the-sea" "The Old Man and the Sea" "Ernest Hemingway" []
 
@@ -42,6 +45,14 @@ tests = testGroup "SixWordStory.Story"
           rejection (parse "🐋 One two three four five six") @?= Just (DisallowedCharacter '🐋')
       , testCase "rejects quotation marks" $
           rejection (parse "One \"two\" three four five six") @?= Just (DisallowedCharacter '"')
+      , testCase "counts words joined by punctuation separately" $
+          rejection (parse "One,two three four five six seven.") @?= Just (WrongWordCount 7)
+      , testCase "counts words on either side of an unspaced dash separately" $
+          rejection (parse "Boy survives island\x2014innocence does not.") @?= Nothing
+      , testCase "rejects look-alike letters from other alphabets" $
+          rejection (parse "\x0421\x0430ptain chases white whale; crew drowns.") @?= Just (DisallowedCharacter '\x0421')
+      , testCase "accepts accented Latin letters" $
+          rejection (parse "Fianc\xe9 flees; na\xefve bride waits forever.") @?= Nothing
       , testCase "rejects the answer key field separator" $
           rejection (parse "One two three | four five six") @?= Just (DisallowedCharacter '|')
       , testProperty "every generated story parses back to itself" $
@@ -59,6 +70,15 @@ tests = testGroup "SixWordStory.Story"
           rejection (accept oldManAndTheSea "Fisherman's luck: the sea's cruel joke.") @?= Just RevealsTitleWord
       , testCase "rejects the author's surname" $
           rejection (accept mobyDick "Melville sends captain after pale leviathan.") @?= Just RevealsAuthor
+      , testCase "rejects the title written as one joined word" $
+          rejection (accept mobyDick "MobyDick dooms obsessed captain, vessel, crew.") @?= Just RevealsTitleWord
+      , testCase "rejects an irregular plural of a title word" $
+          rejection (accept oldManAndTheSea "Men against marlin; sharks take everything.") @?= Just RevealsTitleWord
+      , testCase "rejects an irregular singular of a title word" $
+          rejection (accept littleWomen "Woman raises four daughters through wartime.") @?= Just RevealsTitleWord
+      , testCase "rejects a plural ending in ies" $
+          rejection (accept (testClassic "a-tale-of-two-cities" "A Tale of Two Cities" "Charles Dickens" []) "Lookalike dies so rival's city rejoices.")
+            @?= Just RevealsTitleWord
       , testCase "structure is checked before secrecy" $
           rejection (accept mobyDick "Moby wins.") @?= Just (WrongWordCount 2)
       , testCase "filler words from the title are allowed" $

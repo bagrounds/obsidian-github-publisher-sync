@@ -17,7 +17,7 @@ import Data.Time (UTCTime)
 import Data.Time.Format.ISO8601 (iso8601ParseM)
 import Network.HTTP.Client (Manager)
 
-import Automation.BlogComments.GraphQL (GqlComment, GqlDiscussion)
+import Automation.BlogComments.GraphQL (GqlComment, GqlCommentsNode, GqlDiscussion)
 import Automation.HttpFailure (describeHttpException)
 import qualified Automation.BlogComments.GraphQL as Gql
 import qualified Automation.BlogComments.Search as Search
@@ -39,6 +39,7 @@ data Failure
   = Unreachable Text
   | SearchFailed Search.Failure
   | MalformedTimestamp Text
+  | MoreCommentsThanFetched
   deriving (Show, Eq)
 
 describeFailure :: Failure -> Text
@@ -46,6 +47,9 @@ describeFailure = \case
   Unreachable reason -> "GitHub could not be reached: " <> reason
   SearchFailed failure -> Search.describeFailure failure
   MalformedTimestamp timestamp -> "comment timestamp is not ISO 8601: " <> timestamp
+  MoreCommentsThanFetched ->
+    "the discussion holds more comments or replies than one request fetches ("
+      <> T.pack (show maxComments) <> " comments, " <> T.pack (show maxRepliesPerComment) <> " replies each)"
 
 maxCandidateDiscussions :: Int
 maxCandidateDiscussions = 10
@@ -67,8 +71,26 @@ isDiscussionFor :: RelativePath -> GqlDiscussion -> Bool
 isDiscussionFor pathname discussion =
   withoutSurroundingSlashes (Gql.title discussion) == withoutSurroundingSlashes (unRelativePath pathname)
 
+repliesTo :: GqlComment -> [GqlComment]
+repliesTo = maybe [] Gql.nodes . Gql.replies
+
 withReplies :: GqlComment -> [GqlComment]
-withReplies comment = comment : Gql.replies comment
+withReplies comment = comment : repliesTo comment
+
+holdsMoreThanFetched :: GqlCommentsNode -> Bool
+holdsMoreThanFetched connection =
+  maybe False (> length (Gql.nodes connection)) (Gql.totalCount connection)
+
+isCutShort :: GqlCommentsNode -> Bool
+isCutShort topLevel =
+  holdsMoreThanFetched topLevel
+    || any (maybe False holdsMoreThanFetched . Gql.replies) (Gql.nodes topLevel)
+
+commentsOf :: GqlDiscussion -> Either Failure [Comment]
+commentsOf discussion
+  | isCutShort (Gql.comments discussion) = Left MoreCommentsThanFetched
+  | otherwise =
+      fmap (sortOn createdAt) . traverse toComment . concatMap withReplies . Gql.nodes $ Gql.comments discussion
 
 toComment :: GqlComment -> Either Failure Comment
 toComment comment =
@@ -85,7 +107,7 @@ selectPageDiscussion :: RelativePath -> [GqlDiscussion] -> Either Failure PageDi
 selectPageDiscussion pathname discussions =
   maybe
     (Right NoDiscussionYet)
-    (fmap (Discussion . sortOn createdAt) . traverse toComment . concatMap withReplies . Gql.nodes . Gql.comments)
+    (fmap Discussion . commentsOf)
     (find (isDiscussionFor pathname) discussions)
 
 fetch :: Manager -> Secret -> RelativePath -> IO (Either Failure PageDiscussion)

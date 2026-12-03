@@ -58,6 +58,17 @@ import qualified Automation.BlogImage.ProviderTest
 import qualified Automation.GoogleAnalyticsTest
 import qualified Automation.GcpAuthTest
 
+import qualified Automation.SixWordStory.CatalogTest
+import qualified Automation.SixWordStory.ClassicTest
+import qualified Automation.SixWordStory.StoryTest
+import qualified Automation.SixWordStory.GuessTest
+import qualified Automation.SixWordStory.AnswerKeyTest
+import qualified Automation.SixWordStory.SelectionTest
+import qualified Automation.SixWordStory.SectionTest
+import qualified Automation.SixWordStory.RunnerTest
+import qualified Automation.BlogComments.SearchTest
+import qualified Automation.BlogComments.PageDiscussionTest
+
 import qualified Automation.InternalLinking.MaskingTest
 import qualified Automation.InternalLinking.LinkExtractionTest
 import qualified Automation.InternalLinking.CandidateDiscoveryTest
@@ -123,4 +134,14 @@ main = defaultMain $ testGroup "Automation"
   , Automation.InternalLinking.LinkExtractionTest.tests
   , Automation.InternalLinking.CandidateDiscoveryTest.tests
   , Automation.InternalLinking.GeminiTest.tests
+  , Automation.SixWordStory.CatalogTest.tests
+  , Automation.SixWordStory.ClassicTest.tests
+  , Automation.SixWordStory.StoryTest.tests
+  , Automation.SixWordStory.GuessTest.tests
+  , Automation.SixWordStory.AnswerKeyTest.tests
+  , Automation.SixWordStory.SelectionTest.tests
+  , Automation.SixWordStory.SectionTest.tests
+  , Automation.SixWordStory.RunnerTest.tests
+  , Automation.BlogComments.SearchTest.tests
+  , Automation.BlogComments.PageDiscussionTest.tests
   ]

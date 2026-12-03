@@ -6,6 +6,7 @@ module Automation.DailyReflection
   , buildPostLink
   , addForwardLink
   , insertPostLink
+  , insertBeforeTrailingSections
   , findPreviousReflectionDate
   , ensureDailyReflection
   , updateDailyReflection
@@ -167,15 +168,18 @@ appendLinkToExistingSection content sectionHeading postLink =
       (listItems, rest) = span (T.isPrefixOf "- ") after
   in T.intercalate "\n" (before <> listItems <> [postLink] <> rest)
 
-insertNewSection :: Text -> Text -> Text -> Text
-insertNewSection content sectionHeading postLink =
-  let sectionBlock = sectionHeading <> "\n" <> postLink
-  in case findFirstSectionIndex trailingSectionHeaders content of
+insertBeforeTrailingSections :: Text -> Text -> Text
+insertBeforeTrailingSections content sectionBlock =
+  case findFirstSectionIndex trailingSectionHeaders content of
     Just index ->
       let (before, after) = T.splitAt index content
       in T.stripEnd before <> "\n\n" <> sectionBlock <> "\n\n" <> after
     Nothing ->
       T.stripEnd content <> "\n\n" <> sectionBlock <> "\n"
+
+insertNewSection :: Text -> Text -> Text -> Text
+insertNewSection content sectionHeading postLink =
+  insertBeforeTrailingSections content (sectionHeading <> "\n" <> postLink)
 
 insertPostLink :: Text -> BlogSeriesConfig -> Text -> Title -> Maybe Text -> Text
 insertPostLink content series filenameNoExt displayTitle replacingFilenameNoExt =

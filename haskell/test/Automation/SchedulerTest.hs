@@ -61,6 +61,24 @@ tests = testGroup "Scheduler"
       assertBool "reflection-title at 23 (at-or-after 22)" $
         ReflectionTitle `elem` getScheduledTasks testSchedule 23
 
+  , testCase "six-word-story is not eligible before 6 AM" $
+      assertBool "six-word-story not at 5" $
+        SixWordStory `notElem` getScheduledTasks testSchedule 5
+
+  , testCase "six-word-story is eligible from 6 AM for the rest of the day" $
+      assertBool "six-word-story at 6 through 23" $
+        all (\hour -> SixWordStory `elem` getScheduledTasks testSchedule hour) [6 .. 23]
+
+  , testCase "six-word-story runs before ai-fiction so the fiction prompt can exclude it" $
+      assertBool "six-word-story ahead of ai-fiction" $
+        SixWordStory `elem` takeWhile (/= AiFiction) (getScheduledTasks testSchedule 22)
+
+  , testCase "six-word-story task id round-trips" $
+      taskIdFromText [] (taskIdToText SixWordStory) @?= Just SixWordStory
+
+  , testCase "isValidTaskId accepts the six-word-story task" $
+      isValidTaskId testSchedule "six-word-story" @?= True
+
   , testCase "isValidTaskId accepts known IDs" $
       isValidTaskId testSchedule "backfill-blog-images" @?= True
 

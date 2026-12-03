@@ -31,6 +31,7 @@ data GqlComment = GqlComment
   { body      :: Text
   , author    :: Maybe GqlAuthor
   , createdAt :: Text
+  , replies   :: [GqlComment]
   } deriving (Show, Eq)
 
 instance FromValue GqlComment where
@@ -39,6 +40,7 @@ instance FromValue GqlComment where
       <$> value .: "body"
       <*> value .:? "author"
       <*> value .: "createdAt"
+      <*> (maybe [] nodes <$> value .:? "replies")
 
 newtype GqlCommentsNode = GqlCommentsNode
   { nodes :: [GqlComment]

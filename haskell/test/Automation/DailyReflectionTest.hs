@@ -21,6 +21,7 @@ tests = testGroup "DailyReflection"
   , buildPostLinkTests
   , addForwardLinkTests
   , insertPostLinkTests
+  , insertBeforeTrailingSectionsTests
   , aiBlogSectionTests
   , changesStatsPreviewTests
   , propertyTests
@@ -188,6 +189,20 @@ insertPostLinkTests = testGroup "insertPostLink"
           let sIdx = T.length $ fst $ T.breakOn (buildSeriesSectionHeading sampleSeries) result
               cIdx = T.length $ fst $ T.breakOn "## [[changes/" result
           in sIdx < cIdx
+  ]
+
+insertBeforeTrailingSectionsTests :: TestTree
+insertBeforeTrailingSectionsTests = testGroup "insertBeforeTrailingSections"
+  [ testCase "inserts before the changes section" $
+      insertBeforeTrailingSections ("# Day\n\n" <> changesLink <> "\nstats\n") "## New\nbody"
+        @?= "# Day\n\n## New\nbody\n\n" <> changesLink <> "\nstats\n"
+  , testCase "inserts before the earliest trailing section" $
+      let content = "# Day\n\n## 🔄 Updates\n- update\n\n## 🐦 Tweet\nembed\n"
+          result = insertBeforeTrailingSections content "## New\nbody"
+      in assertBool "new section first" $
+           T.length (fst (T.breakOn "## New" result)) < T.length (fst (T.breakOn "## 🔄 Updates" result))
+  , testCase "appends when there is no trailing section" $
+      insertBeforeTrailingSections "# Day\n\nBody\n" "## New\nbody" @?= "# Day\n\nBody\n\n## New\nbody\n"
   ]
 
 aiBlogSectionTests :: TestTree

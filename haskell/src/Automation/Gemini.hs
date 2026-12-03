@@ -19,7 +19,10 @@ module Automation.Gemini
   , modelFallback
   , overrideModelChain
   , supportsSystemInstruction
+  , PayloadLogging (..)
+  , describePayload
   , generateContent
+  , generateContentWith
   , generateContentWithFallback
   , defaultGenerationConfig
   , isRateLimitError
@@ -429,8 +432,24 @@ formatSourceItem :: GroundingSource -> Text
 formatSourceItem source =
   "- 🌐 [" <> groundingSourceTitle source <> "](" <> unUrl (groundingSourceUrl source) <> ")"
 
+-- | Whether the raw request and response bodies may be written to the logs.
+-- Scheduled-job logs are public, so a caller whose prompt or model reasoning
+-- contains something readers must not see yet withholds them.
+data PayloadLogging
+  = LogPayloads
+  | WithholdPayloads
+  deriving (Show, Eq)
+
+describePayload :: PayloadLogging -> LBS.ByteString -> Text
+describePayload LogPayloads payload = TE.decodeUtf8 (LBS.toStrict payload)
+describePayload WithholdPayloads payload =
+  "[withheld — " <> T.pack (show (LBS.length payload)) <> " bytes]"
+
 generateContent :: Manager -> Request -> IO (Either Error Response)
-generateContent manager request = do
+generateContent = generateContentWith LogPayloads
+
+generateContentWith :: PayloadLogging -> Manager -> Request -> IO (Either Error Response)
+generateContentWith payloadLogging manager request = do
   let model = requestModel request
       modelSupport = supportsSystemInstruction model
       effectiveSystemInstruction = if modelSupport then requestSystemInstruction request else Nothing
@@ -441,7 +460,7 @@ generateContent manager request = do
   parsedRequest <- parseRequest url
   let body = encode $ buildRequestBody effectiveSystemInstruction effectivePrompt (requestGenerationConfig request)
   putStrLn $ "📤 Gemini request (" <> T.unpack (modelToText model) <> "): "
-    <> T.unpack (TE.decodeUtf8 (LBS.toStrict body))
+    <> T.unpack (describePayload payloadLogging body)
   let httpRequest = parsedRequest
         { HTTP.method = "POST"
         , HTTP.requestBody = RequestBodyLBS body
@@ -453,7 +472,7 @@ generateContent manager request = do
   response <- httpLbs httpRequest manager
   let status = statusCode $ responseStatus response
   putStrLn $ "📥 Gemini response (" <> T.unpack (modelToText model) <> ", status " <> show status <> "): "
-    <> T.unpack (TE.decodeUtf8 (LBS.toStrict (responseBody response)))
+    <> T.unpack (describePayload payloadLogging (responseBody response))
   case status of
     200 ->
       case (parseResponseText (responseBody response), Json.decode (responseBody response)) of

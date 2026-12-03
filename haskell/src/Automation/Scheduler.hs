@@ -43,6 +43,7 @@ data TaskId
   | AiFiction
   | ReflectionTitle
   | DailyAnalytics
+  | SixWordStory
   deriving (Show, Eq, Ord)
 
 data ScheduleEntry = ScheduleEntry
@@ -73,6 +74,7 @@ taskIdToText = \case
   AiFiction           -> "ai-fiction"
   ReflectionTitle     -> "reflection-title"
   DailyAnalytics      -> "daily-analytics"
+  SixWordStory        -> "six-word-story"
 
 staticTaskIds :: [TaskId]
 staticTaskIds =
@@ -82,6 +84,7 @@ staticTaskIds =
   , AiFiction
   , ReflectionTitle
   , DailyAnalytics
+  , SixWordStory
   ]
 
 taskIdFromText :: [TaskId] -> Text -> Maybe TaskId
@@ -96,7 +99,8 @@ everyHour = [0 .. 23]
 
 staticSchedule :: [ScheduleEntry]
 staticSchedule =
-  [ ScheduleEntry AiFiction [22] True
+  [ ScheduleEntry SixWordStory [6] True
+  , ScheduleEntry AiFiction [22] True
   , ScheduleEntry ReflectionTitle [22] True
   , ScheduleEntry DailyAnalytics [1] True
   , ScheduleEntry BackfillBlogImages everyHour False

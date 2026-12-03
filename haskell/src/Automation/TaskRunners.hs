@@ -88,6 +88,7 @@ import Automation.Scheduler
   , findPostToRegenerate
   )
 import qualified Automation.Scheduler as Scheduler
+import qualified Automation.SixWordStory.Runner as SixWordStoryRunner
 import Automation.SocialPosting (autoPost)
 import Automation.TaskRunner (logMessage, failTask)
 import Automation.Text (stripCodeFences)
@@ -647,5 +648,6 @@ taskRunners context seriesMap runConfigs contentDirectories discovered =
         , (AiFiction, runAiFiction context)
         , (ReflectionTitle, runReflectionTitle context)
         , (DailyAnalytics, runDailyAnalytics context)
+        , (SixWordStory, SixWordStoryRunner.run context)
         ]
   in Map.union blogSeriesRunners staticRunners

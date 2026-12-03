@@ -15,9 +15,21 @@ import Automation.Json (Value (Object, Array, String, Number, Bool), encode)
 import qualified Automation.Gemini as Gemini
 import Automation.Url (mkUrl)
 
+describePayloadTests :: TestTree
+describePayloadTests = testGroup "describePayload"
+  [ testCase "logged payloads are shown in full" $
+      Gemini.describePayload Gemini.LogPayloads "{\"prompt\":\"Book: Moby-Dick\"}" @?= "{\"prompt\":\"Book: Moby-Dick\"}"
+  , testCase "withheld payloads show only their size" $
+      Gemini.describePayload Gemini.WithholdPayloads "{\"prompt\":\"Book: Moby-Dick\"}" @?= "[withheld — 28 bytes]"
+  , testProperty "a withheld payload never leaks its content" $
+      QC.forAll (QC.listOf1 (QC.elements ['A' .. 'Z'])) $ \secret ->
+        not (T.isInfixOf (T.pack secret) (Gemini.describePayload Gemini.WithholdPayloads (LBS.fromStrict (TE.encodeUtf8 (T.pack secret)))))
+  ]
+
 tests :: TestTree
 tests = testGroup "Gemini"
   [ modelTests
+  , describePayloadTests
   , apiStatusTests
   , errorConstructorTests
   , showErrorTests

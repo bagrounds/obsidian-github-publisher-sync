@@ -50,6 +50,10 @@ library
     Automation.AiFiction
     Automation.BlogComments
     Automation.BlogComments.GraphQL
+    Automation.BlogComments.Search
+    Automation.BlogComments.PageDiscussion
+    Automation.BlogComments.Pagination
+    Automation.HttpFailure
     Automation.GcpAuth
     Automation.ObsidianSync
     Automation.ObsidianSync.Retry
@@ -98,6 +102,14 @@ library
     Automation.Series.VitalSignals
     Automation.Wikilink
     Automation.GoogleAnalytics
+    Automation.SixWordStory.AnswerKey
+    Automation.SixWordStory.Catalog
+    Automation.SixWordStory.Classic
+    Automation.SixWordStory.Guess
+    Automation.SixWordStory.Runner
+    Automation.SixWordStory.Section
+    Automation.SixWordStory.Selection
+    Automation.SixWordStory.Story
   build-depends:
     base                 >= 4.18 && < 5,
     text                 >= 2.0,
@@ -227,6 +239,18 @@ test-suite automation-tests
     Automation.GoogleAnalyticsTest
     Automation.GcpAuthTest
     Automation.TestGenerators
+    Automation.SixWordStory.CatalogTest
+    Automation.SixWordStory.ClassicTest
+    Automation.SixWordStory.Generators
+    Automation.SixWordStory.StoryTest
+    Automation.SixWordStory.GuessTest
+    Automation.SixWordStory.AnswerKeyTest
+    Automation.SixWordStory.SelectionTest
+    Automation.SixWordStory.SectionTest
+    Automation.SixWordStory.RunnerTest
+    Automation.BlogComments.SearchTest
+    Automation.BlogComments.PageDiscussionTest
+    Automation.BlogComments.PaginationTest
   build-depends:
     base,
     automation,

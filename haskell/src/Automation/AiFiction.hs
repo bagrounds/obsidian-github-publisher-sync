@@ -32,6 +32,7 @@ import qualified Automation.Gemini as Gemini
 import qualified Automation.Platforms.Bluesky as Bluesky
 import qualified Automation.Platforms.Mastodon as Mastodon
 import qualified Automation.Platforms.Twitter as Twitter
+import qualified Automation.SixWordStory.Section as SixWordStorySection
 
 fictionSectionHeader :: Text
 fictionSectionHeader = "## 🤖🐲 AI Fiction"
@@ -91,7 +92,7 @@ stripForPrompt content =
       bodyLines = case fmEnd of
         Just index -> drop (index + 1) contentLines
         Nothing  -> contentLines
-      body = T.unlines bodyLines
+      body = SixWordStorySection.remove (T.unlines bodyLines)
       firstEmbedIdx = findFirstIndex embedHeaders body
       fictionIdx = indexOfHeader fictionSectionHeader body
       updatesIdx = indexOfHeader updatesSectionHeader body

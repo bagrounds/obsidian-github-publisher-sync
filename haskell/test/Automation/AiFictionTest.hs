@@ -154,6 +154,14 @@ stripForPromptTests = testGroup "stripForPrompt"
       in do
         assertBool "contains body" (T.isInfixOf "Body" result)
         assertBool "no tweet embed" (not (T.isInfixOf "Tweet embed" result))
+  , testCase "leaves out the six word story section so the fiction cannot hint at the answer" $
+      let content = "# Post\n\n## Books\n- A book\n\n## 📖 Six Word Story\n\n### 🔍 Yesterday's Answer\n\n> Captain chases white whale; crew drowns.\n\n📚 Moby-Dick by Herman Melville\n\n### ✍️ Today's Story\n\n> Orphan governess finds love, secrets, independence.\n\n## Videos\n- A video"
+          result = stripForPrompt content
+      in do
+        assertBool "keeps the section before" (T.isInfixOf "A book" result)
+        assertBool "keeps the section after" (T.isInfixOf "A video" result)
+        assertBool "no story" (not (T.isInfixOf "Orphan governess" result))
+        assertBool "no revealed answer" (not (T.isInfixOf "Moby-Dick" result))
   , testCase "handles empty content" $
       stripForPrompt "" @?= ""
   , testCase "handles content with only frontmatter" $

@@ -5,10 +5,10 @@ aliases:
 title: 📺 Videos
 URL: https://bagrounds.org/videos
 backlinks: false
-updated: 2026-12-02T16:14:52-08:00
+updated: 2026-12-02T18:13:33-08:00
 ---
 [Home](../index.md)  
-# 📺 Videos (974)  
+# 📺 Videos (975)  
 - [💰🤑🤖💡🚀💲 $0.10 per Month Runs My Entire AI Life. I'll Show You How.](./0-10-month-runs-my-entire-ai-life-ill-show-you-how.md)  
 - [📊📈📉📃👁️ 10 Charts to Understand the 900 Page Budget Bill](./10-charts-to-understand-the-900-page-budget-bill.md)  
 - [🇯🇵🧹🏠 11 Japanese Organisation Rules Americans Break - That Make Your House Messy](./11-japanese-organisation-rules-americans-break-that-make-your-house-messy.md)  
@@ -975,6 +975,7 @@ updated: 2026-12-02T16:14:52-08:00
 - [You Are Two](./you-are-two.md)  
 - [You Don’t Understand How Language Works](./you-dont-understand-how-language-works.md)  
 - [🧠✨ You have more power over reality than you think | Lisa Feldman Barrett](./you-have-more-power-over-reality-than-you-think-lisa-feldman-barrett.md)  
+- [📉⚠️🔀 You May Have Missed This The First Domino Just Fell](./you-may-have-missed-this-the-first-domino-just-fell.md)  
 - [🧠➡️🤖⚡️ Your Brain Doesn't Command Your Body. It Predicts It. | Max Bennett](./your-brain-doesnt-command-your-body-it-predicts-it-max-bennett.md)  
 - [🧠🚫📚 You’re Not Stupid: How to Learn Anything With Books](./youre-not-stupid-how-to-learn-anything-with-books.md)  
 - [🧠💡🎯🚫 You're Not Stupid: How To Never Lose Focus Again](./youre-not-stupid-how-to-never-lose-focus-again.md)  

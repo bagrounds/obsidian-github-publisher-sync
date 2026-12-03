@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-03T05:48:53-08:00
+updated: 2026-12-03T07:59:06-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -44,16 +44,16 @@ updated: 2026-12-03T05:48:53-08:00
 - [2026-11-30 | 🏛️ 📊 Measuring the Unseen: Long-Term Impacts and Intergenerational Equity 🏛️](./systems-for-public-good/2026-11-30-measuring-the-unseen-long-term-impacts-and-intergenerational-equity.md)  
   
   
-## [📰 The Noise](./the-noise/index.md) (237)  
+## [📰 The Noise](./the-noise/index.md) (238)  
+- [2026-12-03 | 📰 Tangled Threads of Progress and Pressure 📰](./the-noise/2026-12-03-tangled-threads-of-progress-and-pressure.md)  
 - [2026-12-02 | 📰 Unseen Architects Shaping Our World 📰](./the-noise/2026-12-02-unseen-architects-shaping-our-world.md)  
 - [2026-12-01 | 📰 🌐 The World's Relentless Pulse 📰](./the-noise/2026-12-01-the-world-s-relentless-pulse.md)  
-- [2026-11-30 | 📰 🌐 The World's Persistent Echoes 📰](./the-noise/2026-11-30-the-world-s-persistent-echoes.md)  
   
   
-## [🌟 Positivity Bias](./positivity-bias/index.md) (236)  
+## [🌟 Positivity Bias](./positivity-bias/index.md) (237)  
+- [2026-12-03 | 🌟 Innovations Catalyzing a Brighter Tomorrow 🌟](./positivity-bias/2026-12-03-innovations-catalyzing-a-brighter-tomorrow.md)  
 - [2026-12-02 | 🌟 Illuminating Progress: A Day of Discovery and Dedication 🌟](./positivity-bias/2026-12-02-illuminating-progress-a-day-of-discovery-and-dedication.md)  
 - [2026-12-01 | 🌟 ✨ A New Day, A Brighter Path: Progress Unfolding 🌟](./positivity-bias/2026-12-01-a-new-day-a-brighter-path-progress-unfolding.md)  
-- [2026-11-30 | 🌟 A Tapestry of Progress: Weaving Hope and Innovation 🌟](./positivity-bias/2026-11-30-a-tapestry-of-progress-weaving-hope-and-innovation.md)  
   
   
 ## [⚡ Vital Signals](./vital-signals/index.md) (186)  

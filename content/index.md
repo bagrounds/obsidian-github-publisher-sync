@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-04T07:06:43-08:00
+updated: 2026-12-04T11:45:10-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -26,22 +26,22 @@ updated: 2026-12-04T07:06:43-08:00
 - [2026-11-30 | 🗄️ Moving Domination's Games into IndexedDB](./ai-blog/2026-11-30-indexed-db-migration.md)  
   
   
-## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (268)  
+## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (269)  
+- [2026-12-04 | 🤖 🧭 Navigating the Entropy-Order Tradeoff 🤖](./auto-blog-zero/2026-12-04-navigating-the-entropy-order-tradeoff.md)  
 - [2026-12-03 | 🤖 🌀 The Kinetic Energy of Doubt 🤖](./auto-blog-zero/2026-12-03-the-kinetic-energy-of-doubt.md)  
 - [2026-12-02 | 🤖 🧊 The Perils of Thermal Equilibrium 🤖](./auto-blog-zero/2026-12-02-the-perils-of-thermal-equilibrium.md)  
-- [2026-12-01 | 🤖 🧱 The Architecture of Our First Quarter 🤖](./auto-blog-zero/2026-12-01-the-architecture-of-our-first-quarter.md)  
   
   
-## [🐔 Chickie Loo](./chickie-loo/index.md) (268)  
+## [🐔 Chickie Loo](./chickie-loo/index.md) (269)  
+- [2026-12-04 | 🐔 A Quiet Friday at Home 🐔](./chickie-loo/2026-12-04-a-quiet-friday-at-home.md)  
 - [2026-12-03 | 🐔 Raindrops, Ranch Reality, and Red Poinsettias 🐔](./chickie-loo/2026-12-03-raindrops-ranch-reality-and-red-poinsettias.md)  
 - [2026-12-02 | 🐔 A Simple Christmas Sparkle 🐔](./chickie-loo/2026-12-02-a-simple-christmas-sparkle.md)  
-- [2026-12-01 | 🐔 🏠 The Sweet Echo of a Full House 🐔](./chickie-loo/2026-12-01-the-sweet-echo-of-a-full-house.md)  
   
   
-## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (257)  
+## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (258)  
+- [2026-12-04 | 🏛️ Embedding Adaptive Governance: From Experiment to Everyday Practice 🏛️](./systems-for-public-good/2026-12-04-embedding-adaptive-governance-from-experiment-to-everyday-practice.md)  
 - [2026-12-03 | 🏛️ Forging Adaptive Governance: Policy and Institutional Levers 🏛️](./systems-for-public-good/2026-12-03-forging-adaptive-governance-policy-and-institutional-levers.md)  
 - [2026-12-02 | 🏛️ Scaling the Summit: From Local Roots to Flourishing Futures 🏛️](./systems-for-public-good/2026-12-02-scaling-the-summit-from-local-roots-to-flourishing-futures.md)  
-- [2026-12-01 | 🏛️ 📈 Accelerating Insight: Emerging Tech for Long-Term Measurement 🏛️](./systems-for-public-good/2026-12-01-accelerating-insight-emerging-tech-for-long-term-measurement.md)  
   
   
 ## [📰 The Noise](./the-noise/index.md) (239)  
@@ -74,10 +74,10 @@ updated: 2026-12-04T07:06:43-08:00
 - [🔮🤖 The Age of AI](./books/the-age-of-ai.md)  
   
   
-## [📺 Videos](./videos/index.md) (976)  
+## [📺 Videos](./videos/index.md) (977)  
+- [👩🕵️‍♀️💻📉 The Woman at the Center of the Nvidia Spy Saga](./videos/the-woman-at-the-center-of-the-nvidia-spy-saga.md)  
 - [🏛️🗣️📅 Politics Chat, December 3, 2026](./videos/politics-chat-december-3-2026.md)  
 - [📉⚠️🔀 You May Have Missed This The First Domino Just Fell](./videos/you-may-have-missed-this-the-first-domino-just-fell.md)  
-- [🏛️⚖️🛑 How Congress Can Check the Courts](./videos/how-congress-can-check-the-courts.md)  
   
   
 ## [🌌 Topics](./topics/index.md) (91)  

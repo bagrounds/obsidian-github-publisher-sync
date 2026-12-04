@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-03T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-02-a-simple-christmas-sparkle.md)  
+[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-02-a-simple-christmas-sparkle.md) [⏭️](./2026-12-04-a-quiet-friday-at-home.md)  
 # 2026-12-03 | 🐔 Raindrops, Ranch Reality, and Red Poinsettias 🐔  
 ![chickie-loo-2026-12-03-raindrops-ranch-reality-and-red-poinsettias](../chickie-loo-2026-12-03-raindrops-ranch-reality-and-red-poinsettias.jpg)  
   

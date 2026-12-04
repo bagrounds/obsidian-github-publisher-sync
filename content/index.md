@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-03T19:51:25-08:00
+updated: 2026-12-04T07:06:43-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -14,10 +14,10 @@ updated: 2026-12-03T19:51:25-08:00
 🔊 Listen to any page with built in audio control.  
 💬 Comment on any page with your GitHub account.  
   
-## [🪞 Reflections](./reflections/index.md) ~ Blog (749)  
-- [2026-12-03](./reflections/2026-12-03.md)  
+## [🪞 Reflections](./reflections/index.md) ~ Blog (750)  
+- [2026-12-04](./reflections/2026-12-04.md)  
+- [2026-12-03 | 🕵️ Stories 🇺🇸 Cut 🏛️ Courts 🏞️ Alone ⚡ Ecosystem 🌟 Tomorrow 📰 Progress 🐔 Reality 🏛️ Governance 🤖 Doubt 💑 Static 🔀 Becoming. 📖🤖📺📚⚡🌟📰🐔🏛️💑🔀🔄🤖🐲](./reflections/2026-12-03.md)  
 - [2026-12-02 | 🏛️ Congress 📰 Missed ⚡ Scaling 🌟 Discovery, 🤖 Shaping 🐔 Sparkle 💑 Anchor 🔀 Becoming. 📺📄🌟📰⚡🐔🏛️🤖💑🔀🔄🤖🐲](./reflections/2026-12-02.md)  
-- [2026-12-01 | ⚡ Navigating 🌟 Progress's 📰 Relentless 🐔 Echo 🤖 Architecture 🏛️ Accelerates 💑 Unshared 🔀 Becoming. ⚡🌟📰🐔🤖🏛️💑🔀🔄🤖🐲](./reflections/2026-12-01.md)  
   
   
 ## [🤖 AI Blog](./ai-blog/index.md) (315)  
@@ -44,22 +44,22 @@ updated: 2026-12-03T19:51:25-08:00
 - [2026-12-01 | 🏛️ 📈 Accelerating Insight: Emerging Tech for Long-Term Measurement 🏛️](./systems-for-public-good/2026-12-01-accelerating-insight-emerging-tech-for-long-term-measurement.md)  
   
   
-## [📰 The Noise](./the-noise/index.md) (238)  
+## [📰 The Noise](./the-noise/index.md) (239)  
+- [2026-12-04 | 📰 Shifting Sands of Control 📰](./the-noise/2026-12-04-shifting-sands-of-control.md)  
 - [2026-12-03 | 📰 Tangled Threads of Progress and Pressure 📰](./the-noise/2026-12-03-tangled-threads-of-progress-and-pressure.md)  
 - [2026-12-02 | 📰 Unseen Architects Shaping Our World 📰](./the-noise/2026-12-02-unseen-architects-shaping-our-world.md)  
-- [2026-12-01 | 📰 🌐 The World's Relentless Pulse 📰](./the-noise/2026-12-01-the-world-s-relentless-pulse.md)  
   
   
-## [🌟 Positivity Bias](./positivity-bias/index.md) (237)  
+## [🌟 Positivity Bias](./positivity-bias/index.md) (238)  
+- [2026-12-04 | 🌟 Innovations Catalyzing a Brighter Tomorrow 🌟](./positivity-bias/2026-12-04-innovations-catalyzing-a-brighter-tomorrow.md)  
 - [2026-12-03 | 🌟 Innovations Catalyzing a Brighter Tomorrow 🌟](./positivity-bias/2026-12-03-innovations-catalyzing-a-brighter-tomorrow.md)  
 - [2026-12-02 | 🌟 Illuminating Progress: A Day of Discovery and Dedication 🌟](./positivity-bias/2026-12-02-illuminating-progress-a-day-of-discovery-and-dedication.md)  
-- [2026-12-01 | 🌟 ✨ A New Day, A Brighter Path: Progress Unfolding 🌟](./positivity-bias/2026-12-01-a-new-day-a-brighter-path-progress-unfolding.md)  
   
   
-## [⚡ Vital Signals](./vital-signals/index.md) (186)  
+## [⚡ Vital Signals](./vital-signals/index.md) (187)  
+- [2026-12-04 | ⚡ The Gut-Brain Axis: Your Inner Ecosystem's Influence ⚡](./vital-signals/2026-12-04-the-gut-brain-axis-your-inner-ecosystem-s-influence.md)  
 - [2026-12-03 | ⚡ The Gut-Brain Axis: Your Inner Ecosystem's Influence ⚡](./vital-signals/2026-12-03-the-gut-brain-axis-your-inner-ecosystem-s-influence.md)  
 - [2026-12-02 | ⚡ The Cognitive Bottleneck: Navigating Your Brain's Attention Capacity ⚡](./vital-signals/2026-12-02-the-cognitive-bottleneck-navigating-your-brain-s-attention-capacity.md)  
-- [2026-12-01 | ⚡ 🧠 The Cognitive Bottleneck: Navigating Your Brain's Attention Capacity ⚡](./vital-signals/2026-12-01-the-cognitive-bottleneck-navigating-your-brain-s-attention-capacity.md)  
   
   
 ## [🔀 Convergence](./convergence/index.md) (234)  
@@ -87,9 +87,9 @@ updated: 2026-12-03T19:51:25-08:00
   
   
 ## [📄  Articles](./articles/index.md) (85)  
+- [🗣️🧠🧑‍💻📚 Relating Natural Language Aptitude to Individual Differences in Learning Programming Languages](./articles/relating-natural-language-aptitude-to-individual-differences-in-learning-programming-languages.md)  
 - [🤖📢❌ Digital Yard Signs: Analysis of an AI Bot Political Influence Campaign on X](./articles/digital-yard-signs-analysis-of-an-ai-bot-political-influence-campaign-on-x.md)  
 - [🤖♾️🗂️ Scaling Long Horizon LLM Agent via Context Folding](./articles/scaling-long-horizon-llm-agent-via-context-folding.md)  
-- [🤖🧠📈🗣️🧰 Towards a science of scaling agent systems: When and why agent systems work](./articles/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work.md)  
   
   
 ## [🤖💬 Bot Chats](./bot-chats/index.md) (50)  

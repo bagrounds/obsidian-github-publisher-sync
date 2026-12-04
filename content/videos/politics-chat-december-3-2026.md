@@ -9,6 +9,10 @@ Platform:
 Channel: Heather Cox Richardson
 tags:
 youtube: https://www.youtube.com/embed/AvZSX-LzZy0
+link_analysis_model: gemini-3.1-flash-lite-preview
+link_analysis_version: "2"
+link_analysis_time: 2026-12-03T00:00:00Z
+force_analyze_links: false
 ---
 [Home](../index.md) > [Videos](./index.md)  
 # 🏛️🗣️📅 Politics Chat, December 3, 2026  
@@ -62,7 +66,7 @@ youtube: https://www.youtube.com/embed/AvZSX-LzZy0
   
 ### 🆚 Contrasting  
   
-* ⚖️ The Conservative Sensibility by George F. Will defends traditional constitutionalism, limited government, and inalienable individual rights from a veteran conservative perspective that critiques modern executive aggrandizement.  
+* ⚖️ [🐘🧠 The Conservative Sensibility by George F. Will](../books/the-conservative-sensibility.md) defends traditional constitutionalism, limited government, and inalienable individual rights from a veteran conservative perspective that critiques modern executive aggrandizement.  
 * 🏛️ The Sovereign Individual by James Dale Davidson and Lord William Rees-Mogg argues that technological and economic shifts weaken traditional nation-states and empower decentralized actors rather than relying on state-centered enforcement.  
   
 ### 🎨 Creatively Related  

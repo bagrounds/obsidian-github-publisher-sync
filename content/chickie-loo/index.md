@@ -5,11 +5,12 @@ aliases:
 title: 🐔 Chickie Loo
 URL: https://bagrounds.org/chickie-loo
 backlinks: false
-updated: 2026-12-03T07:59:06-08:00
+updated: 2026-12-03T14:47:03-08:00
 ---
 [Home](../index.md)  
-# 🐔 Chickie Loo (267)  
+# 🐔 Chickie Loo (268)  
 - [🐔 Chickie Loo — AGENTS.md](./AGENTS.md)  
+- [2026-12-03 | 🐔 Raindrops, Ranch Reality, and Red Poinsettias 🐔](./2026-12-03-raindrops-ranch-reality-and-red-poinsettias.md)  
 - [2026-12-02 | 🐔 A Simple Christmas Sparkle 🐔](./2026-12-02-a-simple-christmas-sparkle.md)  
 - [2026-12-01 | 🐔 🏠 The Sweet Echo of a Full House 🐔](./2026-12-01-the-sweet-echo-of-a-full-house.md)  
 - [2026-11-30 | 🐔 🏠 The Quiet Joy of a Full and Settled Home 🐔](./2026-11-30-the-quiet-joy-of-a-full-and-settled-home.md)  

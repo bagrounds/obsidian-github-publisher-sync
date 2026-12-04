@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-02T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [💑 Relationship Miniseries](./index.md) | [⏮️](./2026-12-01-the-unshared-load.md)  
+[Home](../index.md) > [💑 Relationship Miniseries](./index.md) | [⏮️](./2026-12-01-the-unshared-load.md) [⏭️](./2026-12-03-the-compounding-static.md)  
 # 2026-12-02 | 💑 The Expected Anchor 💑  
 ![relationship-miniseries-2026-12-02-the-expected-anchor](../relationship-miniseries-2026-12-02-the-expected-anchor.jpg)  
   

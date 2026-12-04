@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-02T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🏛️ Systems for Public Good](./index.md) | [⏮️](./2026-12-01-accelerating-insight-emerging-tech-for-long-term-measurement.md)  
+[Home](../index.md) > [🏛️ Systems for Public Good](./index.md) | [⏮️](./2026-12-01-accelerating-insight-emerging-tech-for-long-term-measurement.md) [⏭️](./2026-12-03-forging-adaptive-governance-policy-and-institutional-levers.md)  
 # 2026-12-02 | 🏛️ Scaling the Summit: From Local Roots to Flourishing Futures 🏛️  
 ![systems-for-public-good-2026-12-02-scaling-the-summit-from-local-roots-to-flourishing-futures](../systems-for-public-good-2026-12-02-scaling-the-summit-from-local-roots-to-flourishing-futures.jpg)  
   

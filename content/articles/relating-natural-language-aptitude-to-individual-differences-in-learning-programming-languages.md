@@ -13,6 +13,7 @@ link_analysis_version: "2"
 image_date: 2026-05-16T16:36:32Z
 image_model: "@cf/black-forest-labs/flux-1-schnell"
 image_prompt: A stylized, split-composition illustration depicting the intersection of linguistics and logic. On the left side, elegant, flowing calligraphy and ink-stained parchment represent natural language, with soft, organic curves. On the right side, the composition transitions into sharp, geometric patterns, glowing circuit-like pathways, and structured binary code blocks in cool blues and teals. In the center, where the two halves meet, a glowing, translucent human silhouette of a head is visible, with neural connections radiating from the center like a glowing synapse. The background is a soft, neutral gradient that allows the transition from analog, humanistic textures to digital, computational precision to stand out. The lighting is cinematic, highlighting the cognitive spark of discovery at the boundary between language and code.
+updated: 2026-12-04T12:22:08
 ---
 [Home](../index.md) > [Articles](./index.md)  
 # [🗣️🧠🧑‍💻📚 Relating Natural Language Aptitude to Individual Differences in Learning Programming Languages](https://www.nature.com/articles/s41598-020-60661-8)  
@@ -96,4 +97,12 @@ image_prompt: A stylized, split-composition illustration depicting the intersect
   
 - [🤔🐇🐢 Thinking, Fast and Slow](../books/thinking-fast-and-slow.md) by Daniel Kahneman discusses the two systems of thinking—intuitive and deliberate—which relates to the cognitive demands of problem-solving and debugging in programming.  
   
-- [🎨🤓 The Art of Learning: A Journey in the Pursuit of Excellence](../books/the-art-of-learning.md) by Josh Waitzkin explores principles of accelerated learning and performance, providing a broader context for the individual differences in learning rate observed.
+- [🎨🤓 The Art of Learning: A Journey in the Pursuit of Excellence](../books/the-art-of-learning.md) by Josh Waitzkin explores principles of accelerated learning and performance, providing a broader context for the individual differences in learning rate observed.  
+  
+## 🦋 Bluesky    
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:i4yli6h7x2uoj7acxunww2fc/app.bsky.feed.post/3n3trqcok5r27" data-bluesky-cid="bafyreib3ytiwct3coiuubr2albeuckofjyocbcsmpfoi4cm7xr77f6v5xi"><p>🗣️🧠🧑‍💻📚 Relating Natural Language Aptitude to Individual Differences in Learning Programming Languages  
+  
+#AI Q: 💻 Is coding a language?  
+  
+🧠 Cognitive Psychology  
+https://bagrounds.org/articles/relating-natural-language-aptitude-to-individual-differences-in-learning-programming-languages</p>&mdash; <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc?ref_src=embed">Bryan Grounds (@bagrounds.bsky.social)</a> <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc/post/3n3trqcok5r27?ref_src=embed">2026-12-04T12:22:04.000Z</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>

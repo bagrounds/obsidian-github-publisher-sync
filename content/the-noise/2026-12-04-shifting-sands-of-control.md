@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-04T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-12-03-tangled-threads-of-progress-and-pressure.md)  
+[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-12-03-tangled-threads-of-progress-and-pressure.md) [⏭️](./2026-12-05-unseen-architects-shaping-our-world.md)  
 # 2026-12-04 | 📰 Shifting Sands of Control 📰  
 ![the-noise-2026-12-04-shifting-sands-of-control](../the-noise-2026-12-04-shifting-sands-of-control.jpg)  
   

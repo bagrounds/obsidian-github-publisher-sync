@@ -9,6 +9,10 @@ Platform:
 Channel: New York Times Podcasts
 tags:
 youtube: https://youtu.be/Ub7dHQ8aCPM
+link_analysis_model: gemini-3.1-flash-lite-preview
+link_analysis_version: "2"
+link_analysis_time: 2026-12-04T00:00:00Z
+force_analyze_links: false
 ---
 [Home](../index.md) > [Videos](./index.md)  
 # 👩🕵️‍♀️💻📉 The Woman at the Center of the Nvidia Spy Saga  
@@ -55,7 +59,7 @@ youtube: https://youtu.be/Ub7dHQ8aCPM
   
 ### 🆚 Contrasting  
   
-* 📈 The Thinking Machine by Stephen Witt explores Jensen Huang and Nvidia's rise from the perspective of semiconductor engineering, corporate strategy, and silicon valley ambition.  
+* 📈 [🧠🔌 The Thinking Machine: Jensen Huang, Nvidia, and the World's Most Coveted Microchip](../books/the-thinking-machine-jensen-huang-nvidia-and-the-worlds-most-coveted-microchip.md) by Stephen Witt explores Jensen Huang and Nvidia's rise from the perspective of semiconductor engineering, corporate strategy, and silicon valley ambition.  
 * ⚖️ Red-Handed by Peter Schweizer analyzes financial and political entanglements between global elites and Chinese state interests from an investigative policy angle.  
   
 ### 🎨 Creatively Related  

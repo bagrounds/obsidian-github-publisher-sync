@@ -5,10 +5,10 @@ aliases:
 title: 📺 Videos
 URL: https://bagrounds.org/videos
 backlinks: false
-updated: 2026-12-05T07:37:53-08:00
+updated: 2026-12-05T07:46:30-08:00
 ---
 [Home](../index.md)  
-# 📺 Videos (978)  
+# 📺 Videos (979)  
 - [💰🤑🤖💡🚀💲 $0.10 per Month Runs My Entire AI Life. I'll Show You How.](./0-10-month-runs-my-entire-ai-life-ill-show-you-how.md)  
 - [📊📈📉📃👁️ 10 Charts to Understand the 900 Page Budget Bill](./10-charts-to-understand-the-900-page-budget-bill.md)  
 - [🇯🇵🧹🏠 11 Japanese Organisation Rules Americans Break - That Make Your House Messy](./11-japanese-organisation-rules-americans-break-that-make-your-house-messy.md)  
@@ -141,6 +141,7 @@ updated: 2026-12-05T07:37:53-08:00
 - [🏛️🗳️⚔️ Brooks and Capehart on the fight for Senate control in battleground states](./brooks-and-capehart-on-the-fight-for-senate-control-in-battleground-states.md)  
 - [🎙️🇺🇸🛥️💥 Brooks and Capehart on the political fallout over Trump's boat strikes](./brooks-and-capehart-on-the-political-fallout-over-trumps-boat-strikes.md)  
 - [👨‍💼🛑💰🗣️ Brooks and Capehart on the political reaction to Trump's tariffs](./brooks-and-capehart-on-the-political-reaction-to-trumps-tariffs.md)  
+- [🏛️🗣️📺 Brooks and Capehart on the reaction to Huang’s Capitol Hill testimony](./brooks-and-capehart-on-the-reaction-to-huangs-capitol-hill-testimony.md)  
 - [🚨🔫🪦 Brooks and Capehart on the response to the Minnesota ICE shooting](./brooks-and-capehart-on-the-response-to-the-minnesota-ice-shooting.md)  
 - [🏛️🗳️🗣️ Brooks and Capehart on the Senate primaries in Texas](./brooks-and-capehart-on-the-senate-primaries-in-texas.md)  
 - [🇺🇸🤝🤔 Brooks and Capehart on Trump forcing allies to reevaluate ties with U.S.](./brooks-and-capehart-on-trump-forcing-allies-to-reevaluate-ties-with-us.md)  

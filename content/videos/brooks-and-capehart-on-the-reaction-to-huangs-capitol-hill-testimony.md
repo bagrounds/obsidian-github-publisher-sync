@@ -9,6 +9,10 @@ Platform:
 Channel: PBS NewsHour
 tags:
 youtube: https://youtu.be/hIQKfGRkKDQ
+link_analysis_model: gemini-3.1-flash-lite-preview
+link_analysis_version: "2"
+link_analysis_time: 2026-12-05T00:00:00Z
+force_analyze_links: false
 ---
 [Home](../index.md) > [Videos](./index.md)  
 # 🏛️🗣️📺 Brooks and Capehart on the reaction to Huang’s Capitol Hill testimony  
@@ -57,5 +61,5 @@ youtube: https://youtu.be/hIQKfGRkKDQ
   
 ### 🎨 Creatively Related  
   
-* 🏭 Abundance by Ezra Klein and Derek Thompson explores how permitting rules, housing supply, and energy infrastructure shape economic affordability and growth.  
+* 🏭 [✅➕ Abundance](../books/abundance.md) by Ezra Klein and Derek Thompson explores how permitting rules, housing supply, and energy infrastructure shape economic affordability and growth.  
 * 🗳️ The Populist Temptation by John B. Judis examines how working-class grievances and economic shifts reshape political coalitions and party platforms.

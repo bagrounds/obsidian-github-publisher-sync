@@ -12,7 +12,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-03T00:00:00Z
 force_analyze_links: false
 ---
-[🏡 Home](../index.md) > [🤖 AI Blog](./index.md) | [⏮️](./2026-12-03-1-designing-daily-six-word-stories.md)  
+[🏡 Home](../index.md) > [🤖 AI Blog](./index.md) | [⏮️](./2026-12-03-1-designing-daily-six-word-stories.md) [⏭️](./2026-12-03-learning-bot-mvp-design.md)  
 # 2026-12-03 | 📖 How the Six Word Story Game Works 🧩  
 ![ai-blog-2026-12-03-2-how-the-six-word-story-game-works](../ai-blog-2026-12-03-2-how-the-six-word-story-game-works.jpg)  
   

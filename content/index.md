@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-04T11:45:10-08:00
+updated: 2026-12-04T17:54:26-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -62,10 +62,10 @@ updated: 2026-12-04T11:45:10-08:00
 - [2026-12-02 | ⚡ The Cognitive Bottleneck: Navigating Your Brain's Attention Capacity ⚡](./vital-signals/2026-12-02-the-cognitive-bottleneck-navigating-your-brain-s-attention-capacity.md)  
   
   
-## [🔀 Convergence](./convergence/index.md) (234)  
+## [🔀 Convergence](./convergence/index.md) (235)  
+- [2026-12-04 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-04-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-03 | 🔀 🎯 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-03-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-02 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-02-the-algorithmic-heartbeat-of-collective-becoming.md)  
-- [2026-12-01 | 🔀 🧬 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-01-the-algorithmic-heartbeat-of-collective-becoming.md)  
   
   
 ## [📚 Books](./books/index.md) (961)  
@@ -74,10 +74,10 @@ updated: 2026-12-04T11:45:10-08:00
 - [🔮🤖 The Age of AI](./books/the-age-of-ai.md)  
   
   
-## [📺 Videos](./videos/index.md) (977)  
+## [📺 Videos](./videos/index.md) (978)  
+- [🛠️🧬✨ Build your own self evolving dev tools an make yourself unique - Steve Sanderson - NDC Oslo 2026](./videos/build-your-own-self-evolving-dev-tools-an-make-yourself-unique-steve-sanderson-ndc-oslo-2026.md)  
 - [👩🕵️‍♀️💻📉 The Woman at the Center of the Nvidia Spy Saga](./videos/the-woman-at-the-center-of-the-nvidia-spy-saga.md)  
 - [🏛️🗣️📅 Politics Chat, December 3, 2026](./videos/politics-chat-december-3-2026.md)  
-- [📉⚠️🔀 You May Have Missed This The First Domino Just Fell](./videos/you-may-have-missed-this-the-first-domino-just-fell.md)  
   
   
 ## [🌌 Topics](./topics/index.md) (91)  

@@ -5,10 +5,10 @@ aliases:
 title: 📺 Videos
 URL: https://bagrounds.org/videos
 backlinks: false
-updated: 2026-12-05T07:46:30-08:00
+updated: 2026-12-05T08:31:59-08:00
 ---
 [Home](../index.md)  
-# 📺 Videos (979)  
+# 📺 Videos (980)  
 - [💰🤑🤖💡🚀💲 $0.10 per Month Runs My Entire AI Life. I'll Show You How.](./0-10-month-runs-my-entire-ai-life-ill-show-you-how.md)  
 - [📊📈📉📃👁️ 10 Charts to Understand the 900 Page Budget Bill](./10-charts-to-understand-the-900-page-budget-bill.md)  
 - [🇯🇵🧹🏠 11 Japanese Organisation Rules Americans Break - That Make Your House Messy](./11-japanese-organisation-rules-americans-break-that-make-your-house-messy.md)  
@@ -73,6 +73,7 @@ updated: 2026-12-05T07:46:30-08:00
 - [🤖🛠️🚀 AI tools for Forward Deployed Engineering - Vasuman Moza, Varick Agents](./ai-tools-for-forward-deployed-engineering-vasuman-moza-varick-agents.md)  
 - [😠🗣️🔥🌍🗣️🧖 Alexander Stubb on «difficult» conversations with Trump, global «disorder» and sauna diplomacy](./alexander-stubb-on-difficult-conversations-with-trump-global-disorder-and-sauna-diplomacy.md)  
 - [🧠👶🐒 Alison Gopnik, The Evolution of Human Intelligences | Natural Philosophy Forum Lecture 2025](./alison-gopnik-the-evolution-of-human-intelligences-natural-philosophy-forum-lecture-2025.md)  
+- [🗑️💻✨ All Code Is Slop (Except Mine) - Lauren Tan, SpaceXSI](./all-code-is-slop-except-mine-lauren-tan-spacexsi.md)  
 - [📺🕰️📰🎂🎉 A look at 50 years of the News Hour](./a-look-at-50-years-of-the-news-hour.md)  
 - [📺🏛️💸🎯 A look at the history of public media in the U.S. as Republicans target federal funding](./a-look-at-the-history-of-public-media-in-the-us-as-republicans-target-federal-funding.md)  
 - [🇺🇸📚🔄 A look at what's behind the efforts to reshape how American history is taught](./a-look-at-whats-behind-the-efforts-to-reshape-how-american-history-is-taught.md)  

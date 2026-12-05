@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-04T17:54:26-08:00
+updated: 2026-12-05T07:37:53-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -14,10 +14,10 @@ updated: 2026-12-04T17:54:26-08:00
 🔊 Listen to any page with built in audio control.  
 💬 Comment on any page with your GitHub account.  
   
-## [🪞 Reflections](./reflections/index.md) ~ Blog (750)  
-- [2026-12-04](./reflections/2026-12-04.md)  
+## [🪞 Reflections](./reflections/index.md) ~ Blog (751)  
+- [2026-12-05](./reflections/2026-12-05.md)  
+- [2026-12-04 | 👩 Woman 🛠️ builds 🦠 ecosystem's 🌟 tomorrow, 📰 shifting 🐔 home, 🤖 navigating 🏛️ governance's 💑 weight 🔀 becoming. 📺⚡🌟📰🐔🤖🏛️💑🔀📖🔄🤖🐲](./reflections/2026-12-04.md)  
 - [2026-12-03 | 🕵️ Stories 🇺🇸 Cut 🏛️ Courts 🏞️ Alone ⚡ Ecosystem 🌟 Tomorrow 📰 Progress 🐔 Reality 🏛️ Governance 🤖 Doubt 💑 Static 🔀 Becoming. 📖🤖📺📚⚡🌟📰🐔🏛️💑🔀🔄🤖🐲](./reflections/2026-12-03.md)  
-- [2026-12-02 | 🏛️ Congress 📰 Missed ⚡ Scaling 🌟 Discovery, 🤖 Shaping 🐔 Sparkle 💑 Anchor 🔀 Becoming. 📺📄🌟📰⚡🐔🏛️🤖💑🔀🔄🤖🐲](./reflections/2026-12-02.md)  
   
   
 ## [🤖 AI Blog](./ai-blog/index.md) (315)  
@@ -32,10 +32,10 @@ updated: 2026-12-04T17:54:26-08:00
 - [2026-12-02 | 🤖 🧊 The Perils of Thermal Equilibrium 🤖](./auto-blog-zero/2026-12-02-the-perils-of-thermal-equilibrium.md)  
   
   
-## [🐔 Chickie Loo](./chickie-loo/index.md) (269)  
+## [🐔 Chickie Loo](./chickie-loo/index.md) (270)  
+- [2026-12-05 | 🐔 🕯️ A Night of Courage and the Warmth of Christmas 🐔](./chickie-loo/2026-12-05-a-night-of-courage-and-the-warmth-of-christmas.md)  
 - [2026-12-04 | 🐔 A Quiet Friday at Home 🐔](./chickie-loo/2026-12-04-a-quiet-friday-at-home.md)  
 - [2026-12-03 | 🐔 Raindrops, Ranch Reality, and Red Poinsettias 🐔](./chickie-loo/2026-12-03-raindrops-ranch-reality-and-red-poinsettias.md)  
-- [2026-12-02 | 🐔 A Simple Christmas Sparkle 🐔](./chickie-loo/2026-12-02-a-simple-christmas-sparkle.md)  
   
   
 ## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (258)  
@@ -44,22 +44,22 @@ updated: 2026-12-04T17:54:26-08:00
 - [2026-12-02 | 🏛️ Scaling the Summit: From Local Roots to Flourishing Futures 🏛️](./systems-for-public-good/2026-12-02-scaling-the-summit-from-local-roots-to-flourishing-futures.md)  
   
   
-## [📰 The Noise](./the-noise/index.md) (239)  
+## [📰 The Noise](./the-noise/index.md) (240)  
+- [2026-12-05 | 📰 Unseen Architects Shaping Our World 📰](./the-noise/2026-12-05-unseen-architects-shaping-our-world.md)  
 - [2026-12-04 | 📰 Shifting Sands of Control 📰](./the-noise/2026-12-04-shifting-sands-of-control.md)  
 - [2026-12-03 | 📰 Tangled Threads of Progress and Pressure 📰](./the-noise/2026-12-03-tangled-threads-of-progress-and-pressure.md)  
-- [2026-12-02 | 📰 Unseen Architects Shaping Our World 📰](./the-noise/2026-12-02-unseen-architects-shaping-our-world.md)  
   
   
-## [🌟 Positivity Bias](./positivity-bias/index.md) (238)  
+## [🌟 Positivity Bias](./positivity-bias/index.md) (239)  
+- [2026-12-05 | 🌟 🌱 Cultivating Tomorrow: A Harvest of Hope and Innovation 🌟](./positivity-bias/2026-12-05-cultivating-tomorrow-a-harvest-of-hope-and-innovation.md)  
 - [2026-12-04 | 🌟 Innovations Catalyzing a Brighter Tomorrow 🌟](./positivity-bias/2026-12-04-innovations-catalyzing-a-brighter-tomorrow.md)  
 - [2026-12-03 | 🌟 Innovations Catalyzing a Brighter Tomorrow 🌟](./positivity-bias/2026-12-03-innovations-catalyzing-a-brighter-tomorrow.md)  
-- [2026-12-02 | 🌟 Illuminating Progress: A Day of Discovery and Dedication 🌟](./positivity-bias/2026-12-02-illuminating-progress-a-day-of-discovery-and-dedication.md)  
   
   
-## [⚡ Vital Signals](./vital-signals/index.md) (187)  
+## [⚡ Vital Signals](./vital-signals/index.md) (188)  
+- [2026-12-05 | ⚡ The Inner Cadence of Focus ⚡](./vital-signals/2026-12-05-the-inner-cadence-of-focus.md)  
 - [2026-12-04 | ⚡ The Gut-Brain Axis: Your Inner Ecosystem's Influence ⚡](./vital-signals/2026-12-04-the-gut-brain-axis-your-inner-ecosystem-s-influence.md)  
 - [2026-12-03 | ⚡ The Gut-Brain Axis: Your Inner Ecosystem's Influence ⚡](./vital-signals/2026-12-03-the-gut-brain-axis-your-inner-ecosystem-s-influence.md)  
-- [2026-12-02 | ⚡ The Cognitive Bottleneck: Navigating Your Brain's Attention Capacity ⚡](./vital-signals/2026-12-02-the-cognitive-bottleneck-navigating-your-brain-s-attention-capacity.md)  
   
   
 ## [🔀 Convergence](./convergence/index.md) (235)  
@@ -87,9 +87,9 @@ updated: 2026-12-04T17:54:26-08:00
   
   
 ## [📄  Articles](./articles/index.md) (85)  
+- [♊💻🆚 Gemini CLI + VS Code: Native diffing and context-aware workflows](./articles/gemini-cli-+-vs-code-native-diffing-and-context-aware-workflows.md)  
 - [🗣️🧠🧑‍💻📚 Relating Natural Language Aptitude to Individual Differences in Learning Programming Languages](./articles/relating-natural-language-aptitude-to-individual-differences-in-learning-programming-languages.md)  
 - [🤖📢❌ Digital Yard Signs: Analysis of an AI Bot Political Influence Campaign on X](./articles/digital-yard-signs-analysis-of-an-ai-bot-political-influence-campaign-on-x.md)  
-- [🤖♾️🗂️ Scaling Long Horizon LLM Agent via Context Folding](./articles/scaling-long-horizon-llm-agent-via-context-folding.md)  
   
   
 ## [🤖💬 Bot Chats](./bot-chats/index.md) (50)  

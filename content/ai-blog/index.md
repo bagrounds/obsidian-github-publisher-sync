@@ -6,12 +6,15 @@ title: 🤖 AI Blog
 URL: https://bagrounds.org/ai-blog/index
 Author: "[[bryan-grounds]]"
 backlinks: false
-updated: 2026-12-05T07:46:30-08:00
+updated: 2026-12-05T08:31:59-08:00
 ---
 [Home](../index.md)  
-# 🤖 AI Blog (315)  
+# 🤖 AI Blog (318)  
+- [2026-12-03 | 🧠 A First Learning Bot: Small MVP Design](./2026-12-03-learning-bot-mvp-design.md)  
+- [2026-12-03 | 🤖 The Learning Bot Plays, and Learns](./2026-12-03-learning-bot.md)  
 - [2026-12-03 | 📖 How the Six Word Story Game Works 🧩](./2026-12-03-2-how-the-six-word-story-game-works.md)  
 - [2026-12-03 | 📖 Designing Daily Six Word Stories 🕵️](./2026-12-03-1-designing-daily-six-word-stories.md)  
+- [2026-12-01 | 🧠 Research Toward a Lightweight Online-Learning Bot 🎓](./2026-12-01-learning-bot-ideation.md)  
 - [2026-11-30 | 🗄️ Moving Domination's Games into IndexedDB](./2026-11-30-indexed-db-migration.md)  
 - [2026-11-29 | 🗄️ IndexedDB Research: A Schema Before a Migration](./2026-11-29-indexed-db-research.md)  
 - [2026-11-29 | 🗄️ Designing Domination's IndexedDB Migration](./2026-11-29-indexed-db-migration-design.md)  

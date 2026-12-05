@@ -12,7 +12,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-03T00:00:00Z
 force_analyze_links: false
 ---
-[🏡 Home](../index.md) > [🤖 AI Blog](./index.md) | [⏮️](./2026-11-30-indexed-db-migration.md) [⏭️](./2026-12-03-2-how-the-six-word-story-game-works.md)  
+[🏡 Home](../index.md) > [🤖 AI Blog](./index.md) | [⏮️](./2026-12-01-learning-bot-ideation.md) [⏭️](./2026-12-03-2-how-the-six-word-story-game-works.md)  
 # 2026-12-03 | 📖 Designing Daily Six Word Stories 🕵️  
 ![ai-blog-2026-12-03-1-designing-daily-six-word-stories](../ai-blog-2026-12-03-1-designing-daily-six-word-stories.jpg)  
   

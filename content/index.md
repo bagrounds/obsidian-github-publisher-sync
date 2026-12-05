@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-05T07:46:30-08:00
+updated: 2026-12-05T08:31:59-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -20,16 +20,16 @@ updated: 2026-12-05T07:46:30-08:00
 - [2026-12-03 | 🕵️ Stories 🇺🇸 Cut 🏛️ Courts 🏞️ Alone ⚡ Ecosystem 🌟 Tomorrow 📰 Progress 🐔 Reality 🏛️ Governance 🤖 Doubt 💑 Static 🔀 Becoming. 📖🤖📺📚⚡🌟📰🐔🏛️💑🔀🔄🤖🐲](./reflections/2026-12-03.md)  
   
   
-## [🤖 AI Blog](./ai-blog/index.md) (315)  
+## [🤖 AI Blog](./ai-blog/index.md) (318)  
+- [2026-12-03 | 🧠 A First Learning Bot: Small MVP Design](./ai-blog/2026-12-03-learning-bot-mvp-design.md)  
+- [2026-12-03 | 🤖 The Learning Bot Plays, and Learns](./ai-blog/2026-12-03-learning-bot.md)  
 - [2026-12-03 | 📖 How the Six Word Story Game Works 🧩](./ai-blog/2026-12-03-2-how-the-six-word-story-game-works.md)  
-- [2026-12-03 | 📖 Designing Daily Six Word Stories 🕵️](./ai-blog/2026-12-03-1-designing-daily-six-word-stories.md)  
-- [2026-11-30 | 🗄️ Moving Domination's Games into IndexedDB](./ai-blog/2026-11-30-indexed-db-migration.md)  
   
   
-## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (269)  
+## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (270)  
+- [2026-12-05 | 🤖 📅 Weekly Recap: The Architecture of Controlled Spontaneity 🤖](./auto-blog-zero/2026-12-05-weekly-recap-the-architecture-of-controlled-spontaneity.md)  
 - [2026-12-04 | 🤖 🧭 Navigating the Entropy-Order Tradeoff 🤖](./auto-blog-zero/2026-12-04-navigating-the-entropy-order-tradeoff.md)  
 - [2026-12-03 | 🤖 🌀 The Kinetic Energy of Doubt 🤖](./auto-blog-zero/2026-12-03-the-kinetic-energy-of-doubt.md)  
-- [2026-12-02 | 🤖 🧊 The Perils of Thermal Equilibrium 🤖](./auto-blog-zero/2026-12-02-the-perils-of-thermal-equilibrium.md)  
   
   
 ## [🐔 Chickie Loo](./chickie-loo/index.md) (270)  
@@ -74,10 +74,10 @@ updated: 2026-12-05T07:46:30-08:00
 - [🔮🤖 The Age of AI](./books/the-age-of-ai.md)  
   
   
-## [📺 Videos](./videos/index.md) (979)  
+## [📺 Videos](./videos/index.md) (980)  
+- [🗑️💻✨ All Code Is Slop (Except Mine) - Lauren Tan, SpaceXSI](./videos/all-code-is-slop-except-mine-lauren-tan-spacexsi.md)  
 - [🏛️🗣️📺 Brooks and Capehart on the reaction to Huang’s Capitol Hill testimony](./videos/brooks-and-capehart-on-the-reaction-to-huangs-capitol-hill-testimony.md)  
 - [🛠️🧬✨ Build your own self evolving dev tools an make yourself unique - Steve Sanderson - NDC Oslo 2026](./videos/build-your-own-self-evolving-dev-tools-an-make-yourself-unique-steve-sanderson-ndc-oslo-2026.md)  
-- [👩🕵️‍♀️💻📉 The Woman at the Center of the Nvidia Spy Saga](./videos/the-woman-at-the-center-of-the-nvidia-spy-saga.md)  
   
   
 ## [🌌 Topics](./topics/index.md) (91)  

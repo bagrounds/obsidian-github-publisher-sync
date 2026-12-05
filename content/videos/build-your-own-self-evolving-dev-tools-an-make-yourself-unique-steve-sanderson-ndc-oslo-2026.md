@@ -9,6 +9,10 @@ Platform:
 Channel: NDC Conferences
 tags:
 youtube: https://youtu.be/yDLnn9OAHbE
+link_analysis_model: gemini-3.1-flash-lite-preview
+link_analysis_version: "2"
+link_analysis_time: 2026-12-04T00:00:00Z
+force_analyze_links: false
 ---
 [Home](../index.md) > [Videos](./index.md)  
 # 🛠️🧬✨ Build your own self evolving dev tools an make yourself unique - Steve Sanderson - NDC Oslo 2026  
@@ -64,4 +68,4 @@ youtube: https://youtu.be/yDLnn9OAHbE
 ### 🎨 Creatively Related  
   
 * 📓 Tools for Thought by Howard Rheingold explores the history of computing pioneers who envisioned computers as personal, malleable instruments designed to augment individual human intellect.  
-* 📔 The Design of Everyday Things by Don Norman examines how affordances, feedback loops, and conceptual models govern human interaction with complex systems, offering foundational principles for designing novel AI interfaces.
+* 📔 [💺🚪💡🤔 The Design of Everyday Things](../books/the-design-of-everyday-things.md) by Don Norman examines how affordances, feedback loops, and conceptual models govern human interaction with complex systems, offering foundational principles for designing novel AI interfaces.

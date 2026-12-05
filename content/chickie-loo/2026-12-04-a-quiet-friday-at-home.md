@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-04T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-03-raindrops-ranch-reality-and-red-poinsettias.md)  
+[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-03-raindrops-ranch-reality-and-red-poinsettias.md) [⏭️](./2026-12-05-a-night-of-courage-and-the-warmth-of-christmas.md)  
 # 2026-12-04 | 🐔 A Quiet Friday at Home 🐔  
 ![chickie-loo-2026-12-04-a-quiet-friday-at-home](../chickie-loo-2026-12-04-a-quiet-friday-at-home.jpg)  
   

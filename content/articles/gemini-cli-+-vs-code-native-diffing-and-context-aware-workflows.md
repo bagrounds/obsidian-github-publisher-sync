@@ -13,6 +13,7 @@ link_analysis_version: "2"
 image_date: 2026-05-15T19:46:11Z
 image_model: "@cf/black-forest-labs/flux-1-schnell"
 image_prompt: A stylized, high-contrast digital illustration featuring a sleek, glowing terminal interface seamlessly merging into a VS Code editor window. On the left, a vibrant, ethereal Gemini star-cluster icon emits soft pulses of light, representing AI intelligence. On the right, a clean, modern code editor displays a split-screen diff view with highlighted syntax in shades of neon blue and soft amber. A subtle, interconnected web of thin, glowing data lines flows from the terminal lines into the editors workspace, symbolizing context-aware data transfer. The background is a deep, matte charcoal, providing a professional and focused atmosphere that emphasizes the harmony between command-line power and graphical interface precision.
+updated: 2026-12-05T10:23:23
 ---
 [Home](../index.md) > [Articles](./index.md)  
 # ♊💻🆚 Gemini CLI + VS Code: Native diffing and context-aware workflows  
@@ -33,4 +34,12 @@ This integration 🤝 significantly differs from a standalone CLI by moving the 
 - [🤖💻 AI-Powered Developer: Build great software with ChatGPT and Copilot](../books/ai-powered-developer-build-great-software-with-chatgpt-and-copilot.md) by Nathan B. Crocker: A relevant book that explores how developers can harness AI to boost productivity and handle various tasks.  
 - The Linux Command Line by William Shotts: A contrasting recommendation that focuses on the foundational skills of using the terminal, highlighting that a deep understanding of the command line is still crucial, even with AI tools.  
 - Context-Aware Pervasive Systems by Seng Loke: A creatively related book that delves into the architectures and principles of context-aware systems, providing a theoretical foundation for the technology powering the Gemini CLI's new features.  
-- [🤖🧩 Patterns of Application Development Using AI](../books/patterns-of-application-development-using-ai.md) by Obie Fernandez: Offers a pragmatic approach to integrating AI components into application architectures, with real-world examples and lessons learned.
+- [🤖🧩 Patterns of Application Development Using AI](../books/patterns-of-application-development-using-ai.md) by Obie Fernandez: Offers a pragmatic approach to integrating AI components into application architectures, with real-world examples and lessons learned.  
+  
+## 🦋 Bluesky    
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:i4yli6h7x2uoj7acxunww2fc/app.bsky.feed.post/3n3w3kvcswa2k" data-bluesky-cid="bafyreif467g4feexiwcxdqzyj5fpf6jls2z5k4xwtd6wzolduyaeztvuku"><p>♊💻🆚 Gemini CLI &#43; VS Code: Native diffing and context-aware workflows  
+  
+#AI Q: 🤖 Should AI suggest code edits?  
+  
+🛠️ Developer Productivity | 🧼 Software Craftsmanship | ⌨️ Terminal Tools | 🤖  
+https://bagrounds.org/articles/gemini-cli-&#43;-vs-code-native-diffing-and-context-aware-workflows</p>&mdash; <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc?ref_src=embed">Bryan Grounds (@bagrounds.bsky.social)</a> <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc/post/3n3w3kvcswa2k?ref_src=embed">2026-12-05T10:23:19.000Z</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>

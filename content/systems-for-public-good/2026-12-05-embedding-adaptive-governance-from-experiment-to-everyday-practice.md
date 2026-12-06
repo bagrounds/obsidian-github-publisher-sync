@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-05T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🏛️ Systems for Public Good](./index.md) | [⏮️](./2026-12-04-embedding-adaptive-governance-from-experiment-to-everyday-practice.md)  
+[Home](../index.md) > [🏛️ Systems for Public Good](./index.md) | [⏮️](./2026-12-04-embedding-adaptive-governance-from-experiment-to-everyday-practice.md) [⏭️](./2026-12-06-anchoring-the-future-legal-frameworks-for-enduring-governance.md)  
 # 2026-12-05 | 🏛️ Embedding Adaptive Governance: From Experiment to Everyday Practice 🏛️  
 ![systems-for-public-good-2026-12-05-embedding-adaptive-governance-from-experiment-to-everyday-practice](../systems-for-public-good-2026-12-05-embedding-adaptive-governance-from-experiment-to-everyday-practice.jpg)  
   

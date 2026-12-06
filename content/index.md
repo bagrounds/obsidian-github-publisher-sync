@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-05T08:31:59-08:00
+updated: 2026-12-05T20:52:03-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -20,10 +20,10 @@ updated: 2026-12-05T08:31:59-08:00
 - [2026-12-03 | 🕵️ Stories 🇺🇸 Cut 🏛️ Courts 🏞️ Alone ⚡ Ecosystem 🌟 Tomorrow 📰 Progress 🐔 Reality 🏛️ Governance 🤖 Doubt 💑 Static 🔀 Becoming. 📖🤖📺📚⚡🌟📰🐔🏛️💑🔀🔄🤖🐲](./reflections/2026-12-03.md)  
   
   
-## [🤖 AI Blog](./ai-blog/index.md) (318)  
+## [🤖 AI Blog](./ai-blog/index.md) (319)  
+- [2026-12-05 | 🔄 The Learning Bot Keeps Its Game Through a Reload](./ai-blog/2026-12-05-learning-bot-keeps-learning-across-reload.md)  
 - [2026-12-03 | 🧠 A First Learning Bot: Small MVP Design](./ai-blog/2026-12-03-learning-bot-mvp-design.md)  
 - [2026-12-03 | 🤖 The Learning Bot Plays, and Learns](./ai-blog/2026-12-03-learning-bot.md)  
-- [2026-12-03 | 📖 How the Six Word Story Game Works 🧩](./ai-blog/2026-12-03-2-how-the-six-word-story-game-works.md)  
   
   
 ## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (270)  
@@ -38,10 +38,10 @@ updated: 2026-12-05T08:31:59-08:00
 - [2026-12-03 | 🐔 Raindrops, Ranch Reality, and Red Poinsettias 🐔](./chickie-loo/2026-12-03-raindrops-ranch-reality-and-red-poinsettias.md)  
   
   
-## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (258)  
+## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (259)  
+- [2026-12-05 | 🏛️ Embedding Adaptive Governance: From Experiment to Everyday Practice 🏛️](./systems-for-public-good/2026-12-05-embedding-adaptive-governance-from-experiment-to-everyday-practice.md)  
 - [2026-12-04 | 🏛️ Embedding Adaptive Governance: From Experiment to Everyday Practice 🏛️](./systems-for-public-good/2026-12-04-embedding-adaptive-governance-from-experiment-to-everyday-practice.md)  
 - [2026-12-03 | 🏛️ Forging Adaptive Governance: Policy and Institutional Levers 🏛️](./systems-for-public-good/2026-12-03-forging-adaptive-governance-policy-and-institutional-levers.md)  
-- [2026-12-02 | 🏛️ Scaling the Summit: From Local Roots to Flourishing Futures 🏛️](./systems-for-public-good/2026-12-02-scaling-the-summit-from-local-roots-to-flourishing-futures.md)  
   
   
 ## [📰 The Noise](./the-noise/index.md) (240)  
@@ -62,10 +62,10 @@ updated: 2026-12-05T08:31:59-08:00
 - [2026-12-03 | ⚡ The Gut-Brain Axis: Your Inner Ecosystem's Influence ⚡](./vital-signals/2026-12-03-the-gut-brain-axis-your-inner-ecosystem-s-influence.md)  
   
   
-## [🔀 Convergence](./convergence/index.md) (235)  
+## [🔀 Convergence](./convergence/index.md) (236)  
+- [2026-12-05 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-05-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-04 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-04-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-03 | 🔀 🎯 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-03-the-algorithmic-heartbeat-of-collective-becoming.md)  
-- [2026-12-02 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-02-the-algorithmic-heartbeat-of-collective-becoming.md)  
   
   
 ## [📚 Books](./books/index.md) (961)  

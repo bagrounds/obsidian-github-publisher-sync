@@ -10,10 +10,14 @@ link_analysis_model: gemini-3.1-flash-lite-preview
 link_analysis_version: "2"
 link_analysis_time: 2026-12-05T00:00:00Z
 force_analyze_links: false
+image_date: 2026-12-05T17:19:07Z
+image_model: "@cf/black-forest-labs/flux-1-schnell"
+image_prompt: A clean, minimalist illustration featuring a stylized, translucent glass brain floating above a stack of digital playing cards. The cards are semi-transparent, showing glowing, abstract geometric symbols rather than specific text or images. A thin, vibrant data stream, represented by glowing golden particles, flows from the cards into the brain, highlighting the concept of online learning and feature extraction. The background is a soft, deep gradient—shifting from dark charcoal to a subtle, tech-inspired navy—to emphasize the lightweight and on-device nature of the bot. The overall aesthetic is modern, academic, and clean, utilizing thin, precise lines and a soft, ethereal glow to represent the algorithmic process.
 ---
 [🏡 Home](../index.md) > [🤖 AI Blog](./index.md) | [⏮️](./2026-11-30-indexed-db-migration.md) [⏭️](./2026-12-03-1-designing-daily-six-word-stories.md)  
   
 # 🧠 2026-12-01 | Research Toward a Lightweight Online-Learning Bot 🎓  
+![ai-blog-2026-12-01-learning-bot-ideation](../ai-blog-2026-12-01-learning-bot-ideation.jpg)  
   
 ## 🧑‍💻 Author's Note  
   

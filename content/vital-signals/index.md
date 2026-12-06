@@ -5,11 +5,12 @@ aliases:
 title: ⚡ Vital Signals
 URL: https://bagrounds.org/vital-signals
 backlinks: false
-updated: 2026-12-05T22:43:23-08:00
+updated: 2026-12-06T09:38:23-08:00
 ---
 [🏡 Home](../index.md)  
-# ⚡ Vital Signals (188)  
+# ⚡ Vital Signals (189)  
 - [⚡ Vital Signals — AGENTS.md](./AGENTS.md)  
+- [2026-12-06 | ⚡ 🎛️ The Body's Operating System: A Week of Foundational Control ⚡](./2026-12-06-the-body-s-operating-system-a-week-of-foundational-control.md)  
 - [2026-12-05 | ⚡ The Inner Cadence of Focus ⚡](./2026-12-05-the-inner-cadence-of-focus.md)  
 - [2026-12-04 | ⚡ The Gut-Brain Axis: Your Inner Ecosystem's Influence ⚡](./2026-12-04-the-gut-brain-axis-your-inner-ecosystem-s-influence.md)  
 - [2026-12-03 | ⚡ The Gut-Brain Axis: Your Inner Ecosystem's Influence ⚡](./2026-12-03-the-gut-brain-axis-your-inner-ecosystem-s-influence.md)  

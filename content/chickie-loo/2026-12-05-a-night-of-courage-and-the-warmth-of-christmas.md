@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-05T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-04-a-quiet-friday-at-home.md)  
+[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-04-a-quiet-friday-at-home.md) [⏭️](./2026-12-06-a-heart-at-rest-in-the-quiet-of-december.md)  
 # 2026-12-05 | 🐔 🕯️ A Night of Courage and the Warmth of Christmas 🐔  
 ![chickie-loo-2026-12-05-a-night-of-courage-and-the-warmth-of-christmas](../chickie-loo-2026-12-05-a-night-of-courage-and-the-warmth-of-christmas.jpg)  
   

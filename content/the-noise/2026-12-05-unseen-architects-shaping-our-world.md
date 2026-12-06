@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-05T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-12-04-shifting-sands-of-control.md)  
+[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-12-04-shifting-sands-of-control.md) [⏭️](./2026-12-06-the-shifting-sands-of-control.md)  
 # 2026-12-05 | 📰 Unseen Architects Shaping Our World 📰  
 ![the-noise-2026-12-05-unseen-architects-shaping-our-world](../the-noise-2026-12-05-unseen-architects-shaping-our-world.jpg)  
   

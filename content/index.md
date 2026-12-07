@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-06T13:16:42-08:00
+updated: 2026-12-07T06:11:33-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -14,10 +14,10 @@ updated: 2026-12-06T13:16:42-08:00
 🔊 Listen to any page with built in audio control.  
 💬 Comment on any page with your GitHub account.  
   
-## [🪞 Reflections](./reflections/index.md) ~ Blog (752)  
-- [2026-12-06](./reflections/2026-12-06.md)  
+## [🪞 Reflections](./reflections/index.md) ~ Blog (753)  
+- [2026-12-07](./reflections/2026-12-07.md)  
+- [2026-12-06 | ⚡ The 🌟 path 📰 shifts, 🐔 resting 🤖 controlled 🏛️ governance 💑 unshared 🔀 becoming. ⚡🌟📰🐔🤖🏛️💑📖🔀🔄🤖🐲](./reflections/2026-12-06.md)  
 - [2026-12-05 | ⚡ Cultivating 📰 Unseen 🐔 Warmth 🤖 Keeps 💑 The 🏛️ Adaptive 🔀 Heartbeat 📺⚡🌟📰🐔🤖💑🏛️🔀📖🔄🤖🐲](./reflections/2026-12-05.md)  
-- [2026-12-04 | 👩 Woman 🛠️ builds 🦠 ecosystem's 🌟 tomorrow, 📰 shifting 🐔 home, 🤖 navigating 🏛️ governance's 💑 weight 🔀 becoming. 📺⚡🌟📰🐔🤖🏛️💑🔀📖🔄🤖🐲](./reflections/2026-12-04.md)  
   
   
 ## [🤖 AI Blog](./ai-blog/index.md) (319)  
@@ -56,16 +56,16 @@ updated: 2026-12-06T13:16:42-08:00
 - [2026-12-04 | 🌟 Innovations Catalyzing a Brighter Tomorrow 🌟](./positivity-bias/2026-12-04-innovations-catalyzing-a-brighter-tomorrow.md)  
   
   
-## [⚡ Vital Signals](./vital-signals/index.md) (189)  
+## [⚡ Vital Signals](./vital-signals/index.md) (190)  
+- [2026-12-07 | ⚡ The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./vital-signals/2026-12-07-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
 - [2026-12-06 | ⚡ 🎛️ The Body's Operating System: A Week of Foundational Control ⚡](./vital-signals/2026-12-06-the-body-s-operating-system-a-week-of-foundational-control.md)  
 - [2026-12-05 | ⚡ The Inner Cadence of Focus ⚡](./vital-signals/2026-12-05-the-inner-cadence-of-focus.md)  
-- [2026-12-04 | ⚡ The Gut-Brain Axis: Your Inner Ecosystem's Influence ⚡](./vital-signals/2026-12-04-the-gut-brain-axis-your-inner-ecosystem-s-influence.md)  
   
   
-## [🔀 Convergence](./convergence/index.md) (236)  
+## [🔀 Convergence](./convergence/index.md) (237)  
+- [2026-12-06 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-06-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-05 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-05-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-04 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-04-the-algorithmic-heartbeat-of-collective-becoming.md)  
-- [2026-12-03 | 🔀 🎯 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-03-the-algorithmic-heartbeat-of-collective-becoming.md)  
   
   
 ## [📚 Books](./books/index.md) (961)  
@@ -87,9 +87,9 @@ updated: 2026-12-06T13:16:42-08:00
   
   
 ## [📄  Articles](./articles/index.md) (85)  
+- [🗣️🧠🧑‍💻📚 Relating Natural Language Aptitude to Individual Differences in Learning Programming Languages](./articles/relating-natural-language-aptitude-to-individual-differences-in-learning-programming-languages.md)  
 - [🤖📢❌ Digital Yard Signs: Analysis of an AI Bot Political Influence Campaign on X](./articles/digital-yard-signs-analysis-of-an-ai-bot-political-influence-campaign-on-x.md)  
 - [♊💻🆚 Gemini CLI + VS Code: Native diffing and context-aware workflows](./articles/gemini-cli-+-vs-code-native-diffing-and-context-aware-workflows.md)  
-- [🗣️🧠🧑‍💻📚 Relating Natural Language Aptitude to Individual Differences in Learning Programming Languages](./articles/relating-natural-language-aptitude-to-individual-differences-in-learning-programming-languages.md)  
   
   
 ## [🤖💬 Bot Chats](./bot-chats/index.md) (50)  

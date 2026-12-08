@@ -5,11 +5,12 @@ aliases:
 title: 🐔 Chickie Loo
 URL: https://bagrounds.org/chickie-loo
 backlinks: false
-updated: 2026-12-07T06:11:33-08:00
+updated: 2026-12-07T19:31:43-08:00
 ---
 [Home](../index.md)  
-# 🐔 Chickie Loo (271)  
+# 🐔 Chickie Loo (272)  
 - [🐔 Chickie Loo — AGENTS.md](./AGENTS.md)  
+- [2026-12-07 | 🐔 ❄️ Embracing the Frost and the Feast 🐔](./2026-12-07-embracing-the-frost-and-the-feast.md)  
 - [2026-12-06 | 🐔 A Heart at Rest in the Quiet of December 🐔](./2026-12-06-a-heart-at-rest-in-the-quiet-of-december.md)  
 - [2026-12-05 | 🐔 🕯️ A Night of Courage and the Warmth of Christmas 🐔](./2026-12-05-a-night-of-courage-and-the-warmth-of-christmas.md)  
 - [2026-12-04 | 🐔 A Quiet Friday at Home 🐔](./2026-12-04-a-quiet-friday-at-home.md)  

@@ -5,11 +5,12 @@ aliases:
 title: 🏛️ Systems for Public Good
 URL: https://bagrounds.org/systems-for-public-good
 backlinks: false
-updated: 2026-12-07T06:11:33-08:00
+updated: 2026-12-07T19:31:43-08:00
 ---
 [🏡 Home](../index.md)  
-# 🏛️ Systems for Public Good (260)  
+# 🏛️ Systems for Public Good (261)  
 - [🏛️ Systems for Public Good — AGENTS.md](./AGENTS.md)  
+- [2026-12-07 | 🏛️ Anchoring the Future: Legal Frameworks for Enduring Governance 🏛️](./2026-12-07-anchoring-the-future-legal-frameworks-for-enduring-governance.md)  
 - [2026-12-06 | 🏛️ Anchoring the Future: Legal Frameworks for Enduring Governance 🏛️](./2026-12-06-anchoring-the-future-legal-frameworks-for-enduring-governance.md)  
 - [2026-12-05 | 🏛️ Embedding Adaptive Governance: From Experiment to Everyday Practice 🏛️](./2026-12-05-embedding-adaptive-governance-from-experiment-to-everyday-practice.md)  
 - [2026-12-04 | 🏛️ Embedding Adaptive Governance: From Experiment to Everyday Practice 🏛️](./2026-12-04-embedding-adaptive-governance-from-experiment-to-everyday-practice.md)  

@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-08T06:44:18-08:00
+updated: 2026-12-08T07:09:14-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -74,10 +74,10 @@ updated: 2026-12-08T06:44:18-08:00
 - [🔮🤖 The Age of AI](./books/the-age-of-ai.md)  
   
   
-## [📺 Videos](./videos/index.md) (980)  
+## [📺 Videos](./videos/index.md) (981)  
+- [🗓️🫏⌛ Project 2027: What Dems Can Do Now - with Heather Cox Richardson](./videos/project-2027-what-dems-can-do-now-with-heather-cox-richardson.md)  
 - [🗑️💻✨ All Code Is Slop (Except Mine) - Lauren Tan, SpaceXSI](./videos/all-code-is-slop-except-mine-lauren-tan-spacexsi.md)  
 - [🏛️🗣️📺 Brooks and Capehart on the reaction to Huang’s Capitol Hill testimony](./videos/brooks-and-capehart-on-the-reaction-to-huangs-capitol-hill-testimony.md)  
-- [🛠️🧬✨ Build your own self evolving dev tools an make yourself unique - Steve Sanderson - NDC Oslo 2026](./videos/build-your-own-self-evolving-dev-tools-an-make-yourself-unique-steve-sanderson-ndc-oslo-2026.md)  
   
   
 ## [🌌 Topics](./topics/index.md) (91)  

@@ -5,10 +5,10 @@ aliases:
 title: 📺 Videos
 URL: https://bagrounds.org/videos
 backlinks: false
-updated: 2026-12-08T06:44:18-08:00
+updated: 2026-12-08T07:09:14-08:00
 ---
 [Home](../index.md)  
-# 📺 Videos (980)  
+# 📺 Videos (981)  
 - [💰🤑🤖💡🚀💲 $0.10 per Month Runs My Entire AI Life. I'll Show You How.](./0-10-month-runs-my-entire-ai-life-ill-show-you-how.md)  
 - [📊📈📉📃👁️ 10 Charts to Understand the 900 Page Budget Bill](./10-charts-to-understand-the-900-page-budget-bill.md)  
 - [🇯🇵🧹🏠 11 Japanese Organisation Rules Americans Break - That Make Your House Messy](./11-japanese-organisation-rules-americans-break-that-make-your-house-messy.md)  
@@ -575,6 +575,7 @@ updated: 2026-12-08T06:44:18-08:00
 - [👨‍🏫⚖️💻 Professor on Regulating Tech for Kids](./professor-on-regulating-tech-for-kids.md)  
 - [📈✊✨ Progressives are making real gains](./progressives-are-making-real-gains.md)  
 - [🇺🇸📅👎 Project 2025 Is Here and Americans Hate It | Explainer](./project-2025-is-here-and-americans-hate-it-explainer.md)  
+- [🗓️🫏⌛ Project 2027: What Dems Can Do Now - with Heather Cox Richardson](./project-2027-what-dems-can-do-now-with-heather-cox-richardson.md)  
 - [🏛️➡️🚪⚠️ Prominent conservative judge resigns, calling Trump 'uniquely dangerous'](./prominent-conservative-judge-resigns-calling-trump-uniquely-dangerous.md)  
 - [🤖🥀➡️❓🚀 Prompt Engineering Is Dead. Context Engineering Is Dying. What Comes Next Changes Everything.](./prompt-engineering-is-dead-context-engineering-is-dying-what-comes-next-changes-everything.md)  
 - [🕵️‍♀️📰🗳️👑 ProPublica Goes Inside Trump’s Effort to “Take Over” the Midterm Elections | Amanpour and Company](./propublica-goes-inside-trumps-effort-to-take-over-the-midterm-elections-amanpour-and-company.md)  

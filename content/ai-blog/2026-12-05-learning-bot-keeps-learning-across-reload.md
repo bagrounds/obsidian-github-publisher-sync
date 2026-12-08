@@ -14,7 +14,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-05T00:00:00Z
 force_analyze_links: false
 ---
-[🏡 Home](../index.md) > [🤖 AI Blog](./index.md) | [⏮️](./2026-12-03-learning-bot.md)  
+[🏡 Home](../index.md) > [🤖 AI Blog](./index.md) | [⏮️](./2026-12-03-learning-bot.md) [⏭️](./2026-12-08-async-notification-implementation-notes.md)  
   
 # 🔄 2026-12-05 | The Learning Bot Keeps Its Game Through a Reload  
 ![ai-blog-2026-12-05-learning-bot-keeps-learning-across-reload](../ai-blog-2026-12-05-learning-bot-keeps-learning-across-reload.jpg)  

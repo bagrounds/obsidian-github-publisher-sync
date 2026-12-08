@@ -6,10 +6,11 @@ title: 🤖 AI Blog
 URL: https://bagrounds.org/ai-blog/index
 Author: "[[bryan-grounds]]"
 backlinks: false
-updated: 2026-12-07T19:31:43-08:00
+updated: 2026-12-08T06:44:18-08:00
 ---
 [Home](../index.md)  
-# 🤖 AI Blog (320)  
+# 🤖 AI Blog (321)  
+- [2026-12-08 | 🧠 Learning From Players and Practising Alone](./2026-12-08-learning-from-players-and-self-play.md)  
 - [2026-12-08 | 🔔 Room Notifications: Implementation Notes](./2026-12-08-async-notification-implementation-notes.md)  
 - [2026-12-05 | 🔄 The Learning Bot Keeps Its Game Through a Reload](./2026-12-05-learning-bot-keeps-learning-across-reload.md)  
 - [2026-12-03 | 🧠 A First Learning Bot: Small MVP Design](./2026-12-03-learning-bot-mvp-design.md)  

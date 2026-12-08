@@ -14,7 +14,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-07T00:00:00Z
 force_analyze_links: false
 ---
-[🏡 Home](../index.md) > [🤖 AI Blog](./index.md) | [⏮️](./2026-12-05-learning-bot-keeps-learning-across-reload.md)  
+[🏡 Home](../index.md) > [🤖 AI Blog](./index.md) | [⏮️](./2026-12-05-learning-bot-keeps-learning-across-reload.md) [⏭️](./2026-12-08-learning-from-players-and-self-play.md)  
   
 # 🔔 2026-12-08 | Room Notifications: Implementation Notes  
 ![ai-blog-2026-12-08-async-notification-implementation-notes](../ai-blog-2026-12-08-async-notification-implementation-notes.jpg)  

@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-07T19:31:43-08:00
+updated: 2026-12-08T06:44:18-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -14,16 +14,16 @@ updated: 2026-12-07T19:31:43-08:00
 🔊 Listen to any page with built in audio control.  
 💬 Comment on any page with your GitHub account.  
   
-## [🪞 Reflections](./reflections/index.md) ~ Blog (753)  
-- [2026-12-07](./reflections/2026-12-07.md)  
+## [🪞 Reflections](./reflections/index.md) ~ Blog (754)  
+- [2026-12-08](./reflections/2026-12-08.md)  
+- [2026-12-07 | ⚡ Engineering 🌟 innovations 📰 anchor 🏛️ governance, 🤖 balancing 🐔 warmth 💑 becoming. ⚡🌟📰🏛️💑🤖🐔🔀📖🔄🤖🐲](./reflections/2026-12-07.md)  
 - [2026-12-06 | ⚡ The 🌟 path 📰 shifts, 🐔 resting 🤖 controlled 🏛️ governance 💑 unshared 🔀 becoming. ⚡🌟📰🐔🤖🏛️💑📖🔀🔄🤖🐲](./reflections/2026-12-06.md)  
-- [2026-12-05 | ⚡ Cultivating 📰 Unseen 🐔 Warmth 🤖 Keeps 💑 The 🏛️ Adaptive 🔀 Heartbeat 📺⚡🌟📰🐔🤖💑🏛️🔀📖🔄🤖🐲](./reflections/2026-12-05.md)  
   
   
-## [🤖 AI Blog](./ai-blog/index.md) (320)  
+## [🤖 AI Blog](./ai-blog/index.md) (321)  
+- [2026-12-08 | 🧠 Learning From Players and Practising Alone](./ai-blog/2026-12-08-learning-from-players-and-self-play.md)  
 - [2026-12-08 | 🔔 Room Notifications: Implementation Notes](./ai-blog/2026-12-08-async-notification-implementation-notes.md)  
 - [2026-12-05 | 🔄 The Learning Bot Keeps Its Game Through a Reload](./ai-blog/2026-12-05-learning-bot-keeps-learning-across-reload.md)  
-- [2026-12-03 | 🧠 A First Learning Bot: Small MVP Design](./ai-blog/2026-12-03-learning-bot-mvp-design.md)  
   
   
 ## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (272)  
@@ -44,22 +44,22 @@ updated: 2026-12-07T19:31:43-08:00
 - [2026-12-05 | 🏛️ Embedding Adaptive Governance: From Experiment to Everyday Practice 🏛️](./systems-for-public-good/2026-12-05-embedding-adaptive-governance-from-experiment-to-everyday-practice.md)  
   
   
-## [📰 The Noise](./the-noise/index.md) (242)  
+## [📰 The Noise](./the-noise/index.md) (243)  
+- [2026-12-08 | 📰 🌍 Geopolitical Realities and Enduring Conflicts 📰](./the-noise/2026-12-08-geopolitical-realities-and-enduring-conflicts.md)  
 - [2026-12-07 | 📰 The Unseen Architects of Tomorrow 📰](./the-noise/2026-12-07-the-unseen-architects-of-tomorrow.md)  
 - [2026-12-06 | 📰 The Shifting Sands of Control 📰](./the-noise/2026-12-06-the-shifting-sands-of-control.md)  
-- [2026-12-05 | 📰 Unseen Architects Shaping Our World 📰](./the-noise/2026-12-05-unseen-architects-shaping-our-world.md)  
   
   
-## [🌟 Positivity Bias](./positivity-bias/index.md) (241)  
+## [🌟 Positivity Bias](./positivity-bias/index.md) (242)  
+- [2026-12-08 | 🌟 🌱 Cultivating Tomorrow: A Harvest of Hope and Innovation 🌟](./positivity-bias/2026-12-08-cultivating-tomorrow-a-harvest-of-hope-and-innovation.md)  
 - [2026-12-07 | 🌟 Innovations Catalyzing a Brighter Tomorrow 🌟](./positivity-bias/2026-12-07-innovations-catalyzing-a-brighter-tomorrow.md)  
 - [2026-12-06 | 🌟 ✨ A New Day, A Brighter Path: Progress Unfolding 🌟](./positivity-bias/2026-12-06-a-new-day-a-brighter-path-progress-unfolding.md)  
-- [2026-12-05 | 🌟 🌱 Cultivating Tomorrow: A Harvest of Hope and Innovation 🌟](./positivity-bias/2026-12-05-cultivating-tomorrow-a-harvest-of-hope-and-innovation.md)  
   
   
-## [⚡ Vital Signals](./vital-signals/index.md) (190)  
+## [⚡ Vital Signals](./vital-signals/index.md) (191)  
+- [2026-12-08 | ⚡ The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./vital-signals/2026-12-08-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
 - [2026-12-07 | ⚡ The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./vital-signals/2026-12-07-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
 - [2026-12-06 | ⚡ 🎛️ The Body's Operating System: A Week of Foundational Control ⚡](./vital-signals/2026-12-06-the-body-s-operating-system-a-week-of-foundational-control.md)  
-- [2026-12-05 | ⚡ The Inner Cadence of Focus ⚡](./vital-signals/2026-12-05-the-inner-cadence-of-focus.md)  
   
   
 ## [🔀 Convergence](./convergence/index.md) (238)  

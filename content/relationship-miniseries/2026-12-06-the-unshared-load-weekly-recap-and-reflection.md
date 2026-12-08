@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-06T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [💑 Relationship Miniseries](./index.md) | [⏮️](./2026-12-05-the-new-calculus.md)  
+[Home](../index.md) > [💑 Relationship Miniseries](./index.md) | [⏮️](./2026-12-05-the-new-calculus.md) [⏭️](./2026-12-07-the-architecture-of-intimacy.md)  
 # 2026-12-06 | 💑 The Unshared Load: Weekly Recap and Reflection 💑  
 ![relationship-miniseries-2026-12-06-the-unshared-load-weekly-recap-and-reflection](../relationship-miniseries-2026-12-06-the-unshared-load-weekly-recap-and-reflection.jpg)  
   

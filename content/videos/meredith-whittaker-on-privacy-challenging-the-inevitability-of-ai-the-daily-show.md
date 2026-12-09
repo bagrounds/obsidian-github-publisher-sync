@@ -9,6 +9,10 @@ Platform:
 Channel: The Daily Show
 tags:
 youtube: https://youtu.be/YUJCuBx9g94
+link_analysis_model: gemini-3.1-flash-lite-preview
+link_analysis_version: "2"
+link_analysis_time: 2026-12-08T00:00:00Z
+force_analyze_links: false
 ---
 [Home](../index.md) > [Videos](./index.md)  
 # 👁️🤖🚫 Meredith Whittaker on Privacy & Challenging the Inevitability of AI | The Daily Show  
@@ -57,7 +61,7 @@ youtube: https://youtu.be/YUJCuBx9g94
   
 ### 🆚 Contrasting  
   
-* 🚀 The Coming Wave by Mustafa Suleyman argues from the perspective of an artificial intelligence co-founder that rapid technological proliferation is largely unstoppable and must be managed through containment rather than halting development.  
+* 🚀 [🌊🤖🤔 The Coming Wave: Technology, Power, and the 21st Century's Greatest Dilemma](../books/the-coming-wave-technology-power-and-the-21st-centurys-greatest-dilemma.md) by Mustafa Suleyman argues from the perspective of an artificial intelligence co-founder that rapid technological proliferation is largely unstoppable and must be managed through containment rather than halting development.  
 * ⚡ Effective Accelerationism or The Techno-Optimist Manifesto by Marc Andreessen champions unbridled technological growth, market forces, and artificial intelligence development as the primary drivers of human progress and abundance.  
   
 ### 🎨 Creatively Related  

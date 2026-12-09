@@ -13,6 +13,7 @@ link_analysis_version: "2"
 image_date: 2026-05-15T01:50:09Z
 image_model: "@cf/black-forest-labs/flux-1-schnell"
 image_prompt: A minimalist, artistic illustration featuring a stylized outline of the Portuguese coastline rendered in soft, warm terracotta tones. In the center, a balanced scale sits on a weathered wooden surface. One side of the scale holds a medical cross symbol, representing public health, while the other holds a pair of open, empty handcuffs, symbolizing the shift away from incarceration. A gentle, stylized dove takes flight from the center of the scale, bridging the two concepts. The background is a clean, off-white gradient, evoking a sense of clarity and hope. The overall aesthetic is professional, modern, and clinical yet empathetic, using a muted color palette of sage green, slate blue, and earthy clay to reflect the nuance and longevity of the policy.
+updated: 2026-12-09T12:26:02
 ---
 [Home](../index.md) > [Articles](./index.md)  
 # [🗓️🇵🇹💉✅🕊️ 20 years of Portuguese drug policy - developments, challenges and the quest for human rights](https://pmc.ncbi.nlm.nih.gov/articles/PMC8285857)  
@@ -58,4 +59,12 @@ image_prompt: A minimalist, artistic illustration featuring a stylized outline o
   
 ### 🎨 Creatively Related  
 * [🧑🏿⛓️🙈 The New Jim Crow: Mass Incarceration in the Age of Colorblindness](../books/the-new-jim-crow-mass-incarceration-in-the-age-of-colorblindness.md) by Michelle Alexander. It provides a ⛓️ powerful legal and social analysis of how the War on Drugs has fueled mass incarceration, which offers a stark contrast to Portugal's approach of reducing the criminal justice burden.  
-* [🏚️💰 Evicted: Poverty and Profit in the American City](../books/evicted-poverty-and-profit-in-the-american-city.md) by Matthew Desmond. This book explores 🏡 housing instability and poverty, illustrating the critical social determinants of health that contribute to addiction, which directly relates to the broad social and reintegration support that was part of the Portuguese policy.
+* [🏚️💰 Evicted: Poverty and Profit in the American City](../books/evicted-poverty-and-profit-in-the-american-city.md) by Matthew Desmond. This book explores 🏡 housing instability and poverty, illustrating the critical social determinants of health that contribute to addiction, which directly relates to the broad social and reintegration support that was part of the Portuguese policy.  
+  
+## 🦋 Bluesky    
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:i4yli6h7x2uoj7acxunww2fc/app.bsky.feed.post/3n4aebv5hwe2k" data-bluesky-cid="bafyreibyqxn5gkki2mlil6qjj6i77mhh7vx6ubmqc7tejamtby7n7uvafi"><p>🗓️🇵🇹💉✅🕊️ 20 years of Portuguese drug policy - developments, challenges and the quest for human rights  
+  
+#AI Q: 💊 Medicalize drugs?  
+  
+⚖️ Decriminalization | 🩹 Harm Reduction  
+https://bagrounds.org/articles/20-years-of-portuguese-drug-policy-developments-challenges-and-the-quest-for-human-rights</p>&mdash; <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc?ref_src=embed">Bryan Grounds (@bagrounds.bsky.social)</a> <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc/post/3n4aebv5hwe2k?ref_src=embed">2026-12-09T12:25:58.000Z</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>

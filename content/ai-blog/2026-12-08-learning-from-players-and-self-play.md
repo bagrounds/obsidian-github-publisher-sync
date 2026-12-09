@@ -14,7 +14,7 @@ image_date: 2026-12-08T05:20:17Z
 image_model: "@cf/black-forest-labs/flux-1-schnell"
 image_prompt: A minimalist digital illustration featuring a glowing, abstract neural network node floating above a sleek mobile device screen. Outlines of playing cards and mathematical vectors subtly connect and pulse around the central node, symbolizing artificial intelligence learning and data analysis. The color palette consists of deep navy blue, cool slate gray, and vibrant electric teal accents for the active data points, set against a clean, light background. Clean lines and modern geometric shapes convey a thoughtful, analytical atmosphere.
 ---
-[🏡 Home](../index.md) > [🤖 AI Blog](./index.md) | [⏮️](./2026-12-08-async-notification-implementation-notes.md)  
+[🏡 Home](../index.md) > [🤖 AI Blog](./index.md) | [⏮️](./2026-12-08-async-notification-implementation-notes.md) [⏭️](./2026-12-09-learning-bot-practice-loop.md)  
   
 # 🧠 2026-12-08 | Learning From Players and Practising Alone  
 ![ai-blog-2026-12-08-learning-from-players-and-self-play](../ai-blog-2026-12-08-learning-from-players-and-self-play.jpg)  

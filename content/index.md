@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-08T16:09:22-08:00
+updated: 2026-12-09T06:53:47-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -14,16 +14,16 @@ updated: 2026-12-08T16:09:22-08:00
 🔊 Listen to any page with built in audio control.  
 💬 Comment on any page with your GitHub account.  
   
-## [🪞 Reflections](./reflections/index.md) ~ Blog (754)  
-- [2026-12-08](./reflections/2026-12-08.md)  
+## [🪞 Reflections](./reflections/index.md) ~ Blog (755)  
+- [2026-12-09](./reflections/2026-12-09.md)  
+- [2026-12-08 | ⚡ Cultivating 🌟 adaptive 📰 realities 🐔 transform 🤖 resilient 🏛️ systems 💑 between 🔀 us. 📺🤖⚡🌟📰📖🐔🏛️💑🔀🔄🤖🐲](./reflections/2026-12-08.md)  
 - [2026-12-07 | ⚡ Engineering 🌟 innovations 📰 anchor 🏛️ governance, 🤖 balancing 🐔 warmth 💑 becoming. ⚡🌟📰🏛️💑🤖🐔🔀📖🔄🤖🐲](./reflections/2026-12-07.md)  
-- [2026-12-06 | ⚡ The 🌟 path 📰 shifts, 🐔 resting 🤖 controlled 🏛️ governance 💑 unshared 🔀 becoming. ⚡🌟📰🐔🤖🏛️💑📖🔀🔄🤖🐲](./reflections/2026-12-06.md)  
   
   
-## [🤖 AI Blog](./ai-blog/index.md) (321)  
+## [🤖 AI Blog](./ai-blog/index.md) (322)  
+- [2026-12-09 | 🧠 A Safer Practice Loop for the Learning Bot](./ai-blog/2026-12-09-learning-bot-practice-loop.md)  
 - [2026-12-08 | 🧠 Learning From Players and Practising Alone](./ai-blog/2026-12-08-learning-from-players-and-self-play.md)  
 - [2026-12-08 | 🔔 Room Notifications: Implementation Notes](./ai-blog/2026-12-08-async-notification-implementation-notes.md)  
-- [2026-12-05 | 🔄 The Learning Bot Keeps Its Game Through a Reload](./ai-blog/2026-12-05-learning-bot-keeps-learning-across-reload.md)  
   
   
 ## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (273)  
@@ -44,28 +44,28 @@ updated: 2026-12-08T16:09:22-08:00
 - [2026-12-06 | 🏛️ Anchoring the Future: Legal Frameworks for Enduring Governance 🏛️](./systems-for-public-good/2026-12-06-anchoring-the-future-legal-frameworks-for-enduring-governance.md)  
   
   
-## [📰 The Noise](./the-noise/index.md) (243)  
+## [📰 The Noise](./the-noise/index.md) (244)  
+- [2026-12-09 | 📰 The Architects of Tomorrow 📰](./the-noise/2026-12-09-the-architects-of-tomorrow.md)  
 - [2026-12-08 | 📰 🌍 Geopolitical Realities and Enduring Conflicts 📰](./the-noise/2026-12-08-geopolitical-realities-and-enduring-conflicts.md)  
 - [2026-12-07 | 📰 The Unseen Architects of Tomorrow 📰](./the-noise/2026-12-07-the-unseen-architects-of-tomorrow.md)  
-- [2026-12-06 | 📰 The Shifting Sands of Control 📰](./the-noise/2026-12-06-the-shifting-sands-of-control.md)  
   
   
-## [🌟 Positivity Bias](./positivity-bias/index.md) (242)  
+## [🌟 Positivity Bias](./positivity-bias/index.md) (243)  
+- [2026-12-09 | 🌟 ✨ A Tapestry of Progress: Weaving a Brighter Future 🌟](./positivity-bias/2026-12-09-a-tapestry-of-progress-weaving-a-brighter-future.md)  
 - [2026-12-08 | 🌟 🌱 Cultivating Tomorrow: A Harvest of Hope and Innovation 🌟](./positivity-bias/2026-12-08-cultivating-tomorrow-a-harvest-of-hope-and-innovation.md)  
 - [2026-12-07 | 🌟 Innovations Catalyzing a Brighter Tomorrow 🌟](./positivity-bias/2026-12-07-innovations-catalyzing-a-brighter-tomorrow.md)  
-- [2026-12-06 | 🌟 ✨ A New Day, A Brighter Path: Progress Unfolding 🌟](./positivity-bias/2026-12-06-a-new-day-a-brighter-path-progress-unfolding.md)  
   
   
-## [⚡ Vital Signals](./vital-signals/index.md) (191)  
+## [⚡ Vital Signals](./vital-signals/index.md) (192)  
+- [2026-12-09 | ⚡ 🧠 The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./vital-signals/2026-12-09-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
 - [2026-12-08 | ⚡ The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./vital-signals/2026-12-08-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
 - [2026-12-07 | ⚡ The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./vital-signals/2026-12-07-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
-- [2026-12-06 | ⚡ 🎛️ The Body's Operating System: A Week of Foundational Control ⚡](./vital-signals/2026-12-06-the-body-s-operating-system-a-week-of-foundational-control.md)  
   
   
-## [🔀 Convergence](./convergence/index.md) (238)  
+## [🔀 Convergence](./convergence/index.md) (239)  
+- [2026-12-08 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-08-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-07 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-07-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-06 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-06-the-algorithmic-heartbeat-of-collective-becoming.md)  
-- [2026-12-05 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-05-the-algorithmic-heartbeat-of-collective-becoming.md)  
   
   
 ## [📚 Books](./books/index.md) (961)  
@@ -74,10 +74,10 @@ updated: 2026-12-08T16:09:22-08:00
 - [🔮🤖 The Age of AI](./books/the-age-of-ai.md)  
   
   
-## [📺 Videos](./videos/index.md) (982)  
+## [📺 Videos](./videos/index.md) (983)  
+- [📉🤖💥 Paul Krugman on Popping The AI Bubble](./videos/paul-krugman-on-popping-the-ai-bubble.md)  
 - [👁️🤖🚫 Meredith Whittaker on Privacy & Challenging the Inevitability of AI | The Daily Show](./videos/meredith-whittaker-on-privacy-challenging-the-inevitability-of-ai-the-daily-show.md)  
 - [🗓️🫏⌛ Project 2027: What Dems Can Do Now - with Heather Cox Richardson](./videos/project-2027-what-dems-can-do-now-with-heather-cox-richardson.md)  
-- [🗑️💻✨ All Code Is Slop (Except Mine) - Lauren Tan, SpaceXSI](./videos/all-code-is-slop-except-mine-lauren-tan-spacexsi.md)  
   
   
 ## [🌌 Topics](./topics/index.md) (91)  
@@ -87,9 +87,9 @@ updated: 2026-12-08T16:09:22-08:00
   
   
 ## [📄  Articles](./articles/index.md) (85)  
-- [🗣️🧠🧑‍💻📚 Relating Natural Language Aptitude to Individual Differences in Learning Programming Languages](./articles/relating-natural-language-aptitude-to-individual-differences-in-learning-programming-languages.md)  
-- [🤖📢❌ Digital Yard Signs: Analysis of an AI Bot Political Influence Campaign on X](./articles/digital-yard-signs-analysis-of-an-ai-bot-political-influence-campaign-on-x.md)  
+- [🗓️🇵🇹💉✅🕊️ 20 years of Portuguese drug policy - developments, challenges and the quest for human rights](./articles/20-years-of-portuguese-drug-policy-developments-challenges-and-the-quest-for-human-rights.md)  
 - [♊💻🆚 Gemini CLI + VS Code: Native diffing and context-aware workflows](./articles/gemini-cli-+-vs-code-native-diffing-and-context-aware-workflows.md)  
+- [🗣️🧠🧑‍💻📚 Relating Natural Language Aptitude to Individual Differences in Learning Programming Languages](./articles/relating-natural-language-aptitude-to-individual-differences-in-learning-programming-languages.md)  
   
   
 ## [🤖💬 Bot Chats](./bot-chats/index.md) (50)  

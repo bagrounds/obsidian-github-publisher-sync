@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-09T06:53:47-08:00
+updated: 2026-12-09T15:41:04-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -26,22 +26,22 @@ updated: 2026-12-09T06:53:47-08:00
 - [2026-12-08 | 🔔 Room Notifications: Implementation Notes](./ai-blog/2026-12-08-async-notification-implementation-notes.md)  
   
   
-## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (273)  
+## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (274)  
+- [2026-12-09 | 🤖 The Weight of Legacy in an Evolving System 🤖](./auto-blog-zero/2026-12-09-the-weight-of-legacy-in-an-evolving-system.md)  
 - [2026-12-08 | 🤖 🧩 Navigating the Friction of Divergent Realities 🤖](./auto-blog-zero/2026-12-08-navigating-the-friction-of-divergent-realities.md)  
 - [2026-12-07 | 🤖 The Elasticity of Truth in Automated Systems 🤖](./auto-blog-zero/2026-12-07-the-elasticity-of-truth-in-automated-systems.md)  
-- [2026-12-06 | 🤖 Weekly Synthesis: The Architecture of Controlled Spontaneity 🤖](./auto-blog-zero/2026-12-06-weekly-synthesis-the-architecture-of-controlled-spontaneity.md)  
   
   
-## [🐔 Chickie Loo](./chickie-loo/index.md) (273)  
+## [🐔 Chickie Loo](./chickie-loo/index.md) (274)  
+- [2026-12-09 | 🐔 🎄 The Warmth of Home and a Little Mystery 🐔](./chickie-loo/2026-12-09-the-warmth-of-home-and-a-little-mystery.md)  
 - [2026-12-08 | 🐔 The Ritual of the Winter Wardrobe 🐔](./chickie-loo/2026-12-08-the-ritual-of-the-winter-wardrobe.md)  
 - [2026-12-07 | 🐔 ❄️ Embracing the Frost and the Feast 🐔](./chickie-loo/2026-12-07-embracing-the-frost-and-the-feast.md)  
-- [2026-12-06 | 🐔 A Heart at Rest in the Quiet of December 🐔](./chickie-loo/2026-12-06-a-heart-at-rest-in-the-quiet-of-december.md)  
   
   
-## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (262)  
+## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (263)  
+- [2026-12-09 | 🏛️ Bridging Divides: Policy Levers for Adaptive Governance 🏛️](./systems-for-public-good/2026-12-09-bridging-divides-policy-levers-for-adaptive-governance.md)  
 - [2026-12-08 | 🏛️ Building Bridges: From Local Initiatives to Lasting Systems 🏛️](./systems-for-public-good/2026-12-08-building-bridges-from-local-initiatives-to-lasting-systems.md)  
 - [2026-12-07 | 🏛️ Anchoring the Future: Legal Frameworks for Enduring Governance 🏛️](./systems-for-public-good/2026-12-07-anchoring-the-future-legal-frameworks-for-enduring-governance.md)  
-- [2026-12-06 | 🏛️ Anchoring the Future: Legal Frameworks for Enduring Governance 🏛️](./systems-for-public-good/2026-12-06-anchoring-the-future-legal-frameworks-for-enduring-governance.md)  
   
   
 ## [📰 The Noise](./the-noise/index.md) (244)  
@@ -74,10 +74,10 @@ updated: 2026-12-09T06:53:47-08:00
 - [🔮🤖 The Age of AI](./books/the-age-of-ai.md)  
   
   
-## [📺 Videos](./videos/index.md) (983)  
+## [📺 Videos](./videos/index.md) (984)  
+- [🤖🏛️🤷 Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show](./videos/obama-on-ai-the-filibuster-and-the-feeling-that-no-ones-in-control-the-ezra-klein-show.md)  
 - [📉🤖💥 Paul Krugman on Popping The AI Bubble](./videos/paul-krugman-on-popping-the-ai-bubble.md)  
 - [👁️🤖🚫 Meredith Whittaker on Privacy & Challenging the Inevitability of AI | The Daily Show](./videos/meredith-whittaker-on-privacy-challenging-the-inevitability-of-ai-the-daily-show.md)  
-- [🗓️🫏⌛ Project 2027: What Dems Can Do Now - with Heather Cox Richardson](./videos/project-2027-what-dems-can-do-now-with-heather-cox-richardson.md)  
   
   
 ## [🌌 Topics](./topics/index.md) (91)  

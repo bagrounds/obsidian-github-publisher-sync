@@ -9,6 +9,10 @@ Platform:
 Channel: Hasan Minhaj
 tags:
 youtube: https://youtu.be/gbK8b6qP3uI
+link_analysis_model: gemini-3.1-flash-lite-preview
+link_analysis_version: "2"
+link_analysis_time: 2026-12-09T00:00:00Z
+force_analyze_links: false
 ---
 [Home](../index.md) > [Videos](./index.md)  
 # 📉🤖💥 Paul Krugman on Popping The AI Bubble  
@@ -52,7 +56,7 @@ youtube: https://youtu.be/gbK8b6qP3uI
   
 * 📚 Arguing with Zombies by Paul Krugman examines persistent economic myths around tax cuts, debt, and markets in depth.  
 * 📚 The Price of Inequality by Joseph E. Stiglitz analyzes how concentrated wealth and political influence shape modern economies.  
-* 📚 Capital in the Twenty-First Century by Thomas Piketty investigates long-term wealth concentration and capital returns across history.  
+* 📚 [💰📈🌍⏳ Capital in the Twenty-First Century](../books/capital-in-the-twenty-first-century.md) by Thomas Piketty investigates long-term wealth concentration and capital returns across history.  
   
 ### 🆚 Contrasting  
   

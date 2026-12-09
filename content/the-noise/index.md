@@ -5,7 +5,7 @@ aliases:
 title: 📰 The Noise
 URL: https://bagrounds.org/the-noise
 backlinks: false
-updated: 2026-12-09T06:53:47-08:00
+updated: 2026-12-09T15:41:04-08:00
 ---
 [🏡 Home](../index.md)  
 # 📰 The Noise (244)  

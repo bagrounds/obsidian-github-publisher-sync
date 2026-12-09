@@ -9,6 +9,10 @@ Platform:
 Channel: Hasan Minhaj
 tags:
 youtube: https://youtu.be/72yfkRK84io
+link_analysis_model: gemini-3.1-flash-lite-preview
+link_analysis_version: "2"
+link_analysis_time: 2026-12-08T00:00:00Z
+force_analyze_links: false
 ---
 [Home](../index.md) > [Videos](./index.md) | [🏛️🇺🇸📖 Heather Cox Richardson](../people/heather-cox-richardson.md)  
 # 🗓️🫏⌛ Project 2027: What Dems Can Do Now - with Heather Cox Richardson  

@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-07T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-06-a-heart-at-rest-in-the-quiet-of-december.md)  
+[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-06-a-heart-at-rest-in-the-quiet-of-december.md) [⏭️](./2026-12-08-the-ritual-of-the-winter-wardrobe.md)  
 # 2026-12-07 | 🐔 ❄️ Embracing the Frost and the Feast 🐔  
 ![chickie-loo-2026-12-07-embracing-the-frost-and-the-feast](../chickie-loo-2026-12-07-embracing-the-frost-and-the-feast.jpg)  
   

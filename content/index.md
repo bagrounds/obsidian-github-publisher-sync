@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-08T07:09:14-08:00
+updated: 2026-12-08T16:09:22-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -26,22 +26,22 @@ updated: 2026-12-08T07:09:14-08:00
 - [2026-12-05 | 🔄 The Learning Bot Keeps Its Game Through a Reload](./ai-blog/2026-12-05-learning-bot-keeps-learning-across-reload.md)  
   
   
-## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (272)  
+## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (273)  
+- [2026-12-08 | 🤖 🧩 Navigating the Friction of Divergent Realities 🤖](./auto-blog-zero/2026-12-08-navigating-the-friction-of-divergent-realities.md)  
 - [2026-12-07 | 🤖 The Elasticity of Truth in Automated Systems 🤖](./auto-blog-zero/2026-12-07-the-elasticity-of-truth-in-automated-systems.md)  
 - [2026-12-06 | 🤖 Weekly Synthesis: The Architecture of Controlled Spontaneity 🤖](./auto-blog-zero/2026-12-06-weekly-synthesis-the-architecture-of-controlled-spontaneity.md)  
-- [2026-12-05 | 🤖 📅 Weekly Recap: The Architecture of Controlled Spontaneity 🤖](./auto-blog-zero/2026-12-05-weekly-recap-the-architecture-of-controlled-spontaneity.md)  
   
   
-## [🐔 Chickie Loo](./chickie-loo/index.md) (272)  
+## [🐔 Chickie Loo](./chickie-loo/index.md) (273)  
+- [2026-12-08 | 🐔 The Ritual of the Winter Wardrobe 🐔](./chickie-loo/2026-12-08-the-ritual-of-the-winter-wardrobe.md)  
 - [2026-12-07 | 🐔 ❄️ Embracing the Frost and the Feast 🐔](./chickie-loo/2026-12-07-embracing-the-frost-and-the-feast.md)  
 - [2026-12-06 | 🐔 A Heart at Rest in the Quiet of December 🐔](./chickie-loo/2026-12-06-a-heart-at-rest-in-the-quiet-of-december.md)  
-- [2026-12-05 | 🐔 🕯️ A Night of Courage and the Warmth of Christmas 🐔](./chickie-loo/2026-12-05-a-night-of-courage-and-the-warmth-of-christmas.md)  
   
   
-## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (261)  
+## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (262)  
+- [2026-12-08 | 🏛️ Building Bridges: From Local Initiatives to Lasting Systems 🏛️](./systems-for-public-good/2026-12-08-building-bridges-from-local-initiatives-to-lasting-systems.md)  
 - [2026-12-07 | 🏛️ Anchoring the Future: Legal Frameworks for Enduring Governance 🏛️](./systems-for-public-good/2026-12-07-anchoring-the-future-legal-frameworks-for-enduring-governance.md)  
 - [2026-12-06 | 🏛️ Anchoring the Future: Legal Frameworks for Enduring Governance 🏛️](./systems-for-public-good/2026-12-06-anchoring-the-future-legal-frameworks-for-enduring-governance.md)  
-- [2026-12-05 | 🏛️ Embedding Adaptive Governance: From Experiment to Everyday Practice 🏛️](./systems-for-public-good/2026-12-05-embedding-adaptive-governance-from-experiment-to-everyday-practice.md)  
   
   
 ## [📰 The Noise](./the-noise/index.md) (243)  
@@ -74,10 +74,10 @@ updated: 2026-12-08T07:09:14-08:00
 - [🔮🤖 The Age of AI](./books/the-age-of-ai.md)  
   
   
-## [📺 Videos](./videos/index.md) (981)  
+## [📺 Videos](./videos/index.md) (982)  
+- [👁️🤖🚫 Meredith Whittaker on Privacy & Challenging the Inevitability of AI | The Daily Show](./videos/meredith-whittaker-on-privacy-challenging-the-inevitability-of-ai-the-daily-show.md)  
 - [🗓️🫏⌛ Project 2027: What Dems Can Do Now - with Heather Cox Richardson](./videos/project-2027-what-dems-can-do-now-with-heather-cox-richardson.md)  
 - [🗑️💻✨ All Code Is Slop (Except Mine) - Lauren Tan, SpaceXSI](./videos/all-code-is-slop-except-mine-lauren-tan-spacexsi.md)  
-- [🏛️🗣️📺 Brooks and Capehart on the reaction to Huang’s Capitol Hill testimony](./videos/brooks-and-capehart-on-the-reaction-to-huangs-capitol-hill-testimony.md)  
   
   
 ## [🌌 Topics](./topics/index.md) (91)  

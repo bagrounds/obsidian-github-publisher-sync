@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-08T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🏛️ Systems for Public Good](./index.md) | [⏮️](./2026-12-07-anchoring-the-future-legal-frameworks-for-enduring-governance.md)  
+[Home](../index.md) > [🏛️ Systems for Public Good](./index.md) | [⏮️](./2026-12-07-anchoring-the-future-legal-frameworks-for-enduring-governance.md) [⏭️](./2026-12-09-bridging-divides-policy-levers-for-adaptive-governance.md)  
 # 2026-12-08 | 🏛️ Building Bridges: From Local Initiatives to Lasting Systems 🏛️  
 ![systems-for-public-good-2026-12-08-building-bridges-from-local-initiatives-to-lasting-systems](../systems-for-public-good-2026-12-08-building-bridges-from-local-initiatives-to-lasting-systems.jpg)  
   

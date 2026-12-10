@@ -9,6 +9,10 @@ Platform:
 Channel: The Ezra Klein Show
 tags:
 youtube: https://youtu.be/yIUOejRifIQ
+link_analysis_model: gemini-3.1-flash-lite-preview
+link_analysis_version: "2"
+link_analysis_time: 2026-12-09T00:00:00Z
+force_analyze_links: false
 ---
 [Home](../index.md) > [Videos](./index.md)  
 # 🤖🏛️🤷 Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show  
@@ -61,7 +65,7 @@ youtube: https://youtu.be/yIUOejRifIQ
   
 ### ↔️ Similar  
   
-* 📘 Abundance by Ezra Klein and Derek Thompson examines how modern American liberalism allowed well-intentioned regulations and procedural bottlenecks to stall housing, infrastructure, and clean energy development, directly echoing the governance reforms discussed in the interview.  
+* 📘 [✅➕ Abundance](../books/abundance.md) by Ezra Klein and Derek Thompson examines how modern American liberalism allowed well-intentioned regulations and procedural bottlenecks to stall housing, infrastructure, and clean energy development, directly echoing the governance reforms discussed in the interview.  
 * 📗 Public Opinion by Walter Lippmann analyzes how mass media shapes the mental pictures inside citizens' heads and why complex modern democracies struggle when public perception diverges from reality.  
   
 ### 🆚 Contrasting  

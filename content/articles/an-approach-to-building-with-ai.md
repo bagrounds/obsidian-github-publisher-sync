@@ -13,6 +13,7 @@ link_analysis_version: "2"
 image_date: 2026-05-15T10:56:33Z
 image_model: "@cf/black-forest-labs/flux-1-schnell"
 image_prompt: A clean, isometric-style illustration featuring a glowing, translucent human silhouette standing at a high-tech drafting table. The figure is strategically placing glowing, golden building blocks—representing logic and architecture—into a complex, multi-layered structure. Floating above the table are holographic nodes and intricate schematics, symbolizing the iterative design process. The background is a soft, deep navy gradient, suggesting a modern, professional workspace. The scene uses sharp geometric lines and a palette of cool blues, crisp whites, and vibrant amber highlights to emphasize the synthesis of human intuition and artificial intelligence in software construction. The composition is balanced and meticulous, reflecting a structured, thoughtful engineering environment.
+updated: 2026-12-10T10:16:53
 ---
 [Home](../index.md) > [Articles](./index.md)  
 # [🤖🧱🏗️🧠 An Approach to Building with AI](https://github.com/ajelinek/vibe-rules)  
@@ -41,4 +42,12 @@ The Vibe-Rules approach ⚖️ is a meticulous framework that prioritizes human 
 * [🦄👤🗓️ The Mythical Man-Month: Essays on Software Engineering](../books/the-mythical-man-month.md) by Frederick Brooks Jr.: This classic explores the challenges of software project management, offering a contrasting perspective on why adding more people to a late project often makes it later. ⏱️ It provides context for the strategic, human-centric focus of Vibe-Rules.  
 * [💺🚪💡🤔 The Design of Everyday Things](../books/the-design-of-everyday-things.md) by Don Norman: This creatively related book 🤔 discusses the principles of good design in products, providing a broader understanding of the thoughtful, user-centric approach that Vibe-Rules applies to software architecture.  
 * [🗑️✨ Refactoring: Improving the Design of Existing Code](../books/refactoring-improving-the-design-of-existing-code.md) by Martin Fowler: This book ✍️ offers practical advice on how to improve the structure of existing code, a skill that would complement the Vibe-Rules process of creating clean code from the start.  
-* Agile Software Development, Principles, Patterns, and Practices by Robert C. Martin: A contrasting view on software development methodologies, 🏃 this book explores a more flexible and iterative approach that could be compared with the structured Vibe-Rules framework.
+* Agile Software Development, Principles, Patterns, and Practices by Robert C. Martin: A contrasting view on software development methodologies, 🏃 this book explores a more flexible and iterative approach that could be compared with the structured Vibe-Rules framework.  
+  
+## 🦋 Bluesky    
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:i4yli6h7x2uoj7acxunww2fc/app.bsky.feed.post/3n4cnjuenif24" data-bluesky-cid="bafyreialn7b57fndulubkoipl6ruy3m7dc6cddwdgm3bhvrn4gmon7rtyi"><p>🤖🧱🏗️🧠 An Approach to Building with AI  
+  
+#AI Q: 🤖 Prefer meticulous AI planning or fast prototyping?  
+  
+💻 Software Engineering | 🏛️ System Architecture | 🧼 Clean Code | ⚙️ Development Workflow  
+https://bagrounds.org/articles/an-approach-to-building-with-ai</p>&mdash; <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc?ref_src=embed">Bryan Grounds (@bagrounds.bsky.social)</a> <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc/post/3n4cnjuenif24?ref_src=embed">2026-12-10T10:16:48.000Z</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>

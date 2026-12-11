@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-11T05:43:46-08:00
+updated: 2026-12-11T06:42:39-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -44,16 +44,16 @@ updated: 2026-12-11T05:43:46-08:00
 - [2026-12-08 | 🏛️ Building Bridges: From Local Initiatives to Lasting Systems 🏛️](./systems-for-public-good/2026-12-08-building-bridges-from-local-initiatives-to-lasting-systems.md)  
   
   
-## [📰 The Noise](./the-noise/index.md) (245)  
+## [📰 The Noise](./the-noise/index.md) (246)  
+- [2026-12-11 | 📰 The Tectonic Shift 📰](./the-noise/2026-12-11-the-tectonic-shift.md)  
 - [2026-12-10 | 📰 The Unseen Architects of Tomorrow 📰](./the-noise/2026-12-10-the-unseen-architects-of-tomorrow.md)  
 - [2026-12-09 | 📰 The Architects of Tomorrow 📰](./the-noise/2026-12-09-the-architects-of-tomorrow.md)  
-- [2026-12-08 | 📰 🌍 Geopolitical Realities and Enduring Conflicts 📰](./the-noise/2026-12-08-geopolitical-realities-and-enduring-conflicts.md)  
   
   
-## [🌟 Positivity Bias](./positivity-bias/index.md) (244)  
+## [🌟 Positivity Bias](./positivity-bias/index.md) (245)  
+- [2026-12-11 | 🌟 Innovations Catalyzing a Brighter Tomorrow 🌟](./positivity-bias/2026-12-11-innovations-catalyzing-a-brighter-tomorrow.md)  
 - [2026-12-10 | 🌟 Innovations Catalyzing a Brighter Tomorrow 🌟](./positivity-bias/2026-12-10-innovations-catalyzing-a-brighter-tomorrow.md)  
 - [2026-12-09 | 🌟 ✨ A Tapestry of Progress: Weaving a Brighter Future 🌟](./positivity-bias/2026-12-09-a-tapestry-of-progress-weaving-a-brighter-future.md)  
-- [2026-12-08 | 🌟 🌱 Cultivating Tomorrow: A Harvest of Hope and Innovation 🌟](./positivity-bias/2026-12-08-cultivating-tomorrow-a-harvest-of-hope-and-innovation.md)  
   
   
 ## [⚡ Vital Signals](./vital-signals/index.md) (194)  

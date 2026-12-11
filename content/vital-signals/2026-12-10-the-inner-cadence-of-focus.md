@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-10T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [⚡ Vital Signals](./index.md) | [⏮️](./2026-12-09-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
+[Home](../index.md) > [⚡ Vital Signals](./index.md) | [⏮️](./2026-12-09-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md) [⏭️](./2026-12-11-the-inner-cadence-of-focus.md)  
 # 2026-12-10 | ⚡ The Inner Cadence of Focus ⚡  
 ![vital-signals-2026-12-10-the-inner-cadence-of-focus](../vital-signals-2026-12-10-the-inner-cadence-of-focus.jpg)  
   

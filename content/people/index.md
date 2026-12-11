@@ -5,7 +5,7 @@ aliases:
   - 👥 People
 backlinks: false
 URL: https://bagrounds.org/people
-updated: 2026-12-10T18:38:12-08:00
+updated: 2026-12-11T05:43:46-08:00
 ---
 [Home](../index.md)  
 # 👥 People (18)  

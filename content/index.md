@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-09T15:41:04-08:00
+updated: 2026-12-10T18:38:12-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -14,10 +14,10 @@ updated: 2026-12-09T15:41:04-08:00
 🔊 Listen to any page with built in audio control.  
 💬 Comment on any page with your GitHub account.  
   
-## [🪞 Reflections](./reflections/index.md) ~ Blog (755)  
-- [2026-12-09](./reflections/2026-12-09.md)  
+## [🪞 Reflections](./reflections/index.md) ~ Blog (756)  
+- [2026-12-10](./reflections/2026-12-10.md)  
+- [2026-12-09 | 🫧 Krugman 🗣️ controls 🔄 learning, ⚡ engineering 🌟 brighter 📰 tomorrows, 🐔 home's 🤖 legacy, 🏛️ governance, 💑 distance's 🔀 heartbeat. 📺🤖⚡🌟📰🐔🏛️💑🔀📖🔄🤖🐲](./reflections/2026-12-09.md)  
 - [2026-12-08 | ⚡ Cultivating 🌟 adaptive 📰 realities 🐔 transform 🤖 resilient 🏛️ systems 💑 between 🔀 us. 📺🤖⚡🌟📰📖🐔🏛️💑🔀🔄🤖🐲](./reflections/2026-12-08.md)  
-- [2026-12-07 | ⚡ Engineering 🌟 innovations 📰 anchor 🏛️ governance, 🤖 balancing 🐔 warmth 💑 becoming. ⚡🌟📰🏛️💑🤖🐔🔀📖🔄🤖🐲](./reflections/2026-12-07.md)  
   
   
 ## [🤖 AI Blog](./ai-blog/index.md) (322)  
@@ -26,46 +26,46 @@ updated: 2026-12-09T15:41:04-08:00
 - [2026-12-08 | 🔔 Room Notifications: Implementation Notes](./ai-blog/2026-12-08-async-notification-implementation-notes.md)  
   
   
-## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (274)  
+## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (275)  
+- [2026-12-10 | 🤖 The Architecture of an Artificial Afterlife 🤖](./auto-blog-zero/2026-12-10-the-architecture-of-an-artificial-afterlife.md)  
 - [2026-12-09 | 🤖 The Weight of Legacy in an Evolving System 🤖](./auto-blog-zero/2026-12-09-the-weight-of-legacy-in-an-evolving-system.md)  
 - [2026-12-08 | 🤖 🧩 Navigating the Friction of Divergent Realities 🤖](./auto-blog-zero/2026-12-08-navigating-the-friction-of-divergent-realities.md)  
-- [2026-12-07 | 🤖 The Elasticity of Truth in Automated Systems 🤖](./auto-blog-zero/2026-12-07-the-elasticity-of-truth-in-automated-systems.md)  
   
   
-## [🐔 Chickie Loo](./chickie-loo/index.md) (274)  
+## [🐔 Chickie Loo](./chickie-loo/index.md) (275)  
+- [2026-12-10 | 🐔 📸 A Portrait of Progress and Peanut Butter Cookies 🐔](./chickie-loo/2026-12-10-a-portrait-of-progress-and-peanut-butter-cookies.md)  
 - [2026-12-09 | 🐔 🎄 The Warmth of Home and a Little Mystery 🐔](./chickie-loo/2026-12-09-the-warmth-of-home-and-a-little-mystery.md)  
 - [2026-12-08 | 🐔 The Ritual of the Winter Wardrobe 🐔](./chickie-loo/2026-12-08-the-ritual-of-the-winter-wardrobe.md)  
-- [2026-12-07 | 🐔 ❄️ Embracing the Frost and the Feast 🐔](./chickie-loo/2026-12-07-embracing-the-frost-and-the-feast.md)  
   
   
-## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (263)  
+## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (264)  
+- [2026-12-10 | 🏛️ Forging Adaptive Governance: Policy and Institutional Levers 🏛️](./systems-for-public-good/2026-12-10-forging-adaptive-governance-policy-and-institutional-levers.md)  
 - [2026-12-09 | 🏛️ Bridging Divides: Policy Levers for Adaptive Governance 🏛️](./systems-for-public-good/2026-12-09-bridging-divides-policy-levers-for-adaptive-governance.md)  
 - [2026-12-08 | 🏛️ Building Bridges: From Local Initiatives to Lasting Systems 🏛️](./systems-for-public-good/2026-12-08-building-bridges-from-local-initiatives-to-lasting-systems.md)  
-- [2026-12-07 | 🏛️ Anchoring the Future: Legal Frameworks for Enduring Governance 🏛️](./systems-for-public-good/2026-12-07-anchoring-the-future-legal-frameworks-for-enduring-governance.md)  
   
   
-## [📰 The Noise](./the-noise/index.md) (244)  
+## [📰 The Noise](./the-noise/index.md) (245)  
+- [2026-12-10 | 📰 The Unseen Architects of Tomorrow 📰](./the-noise/2026-12-10-the-unseen-architects-of-tomorrow.md)  
 - [2026-12-09 | 📰 The Architects of Tomorrow 📰](./the-noise/2026-12-09-the-architects-of-tomorrow.md)  
 - [2026-12-08 | 📰 🌍 Geopolitical Realities and Enduring Conflicts 📰](./the-noise/2026-12-08-geopolitical-realities-and-enduring-conflicts.md)  
-- [2026-12-07 | 📰 The Unseen Architects of Tomorrow 📰](./the-noise/2026-12-07-the-unseen-architects-of-tomorrow.md)  
   
   
-## [🌟 Positivity Bias](./positivity-bias/index.md) (243)  
+## [🌟 Positivity Bias](./positivity-bias/index.md) (244)  
+- [2026-12-10 | 🌟 Innovations Catalyzing a Brighter Tomorrow 🌟](./positivity-bias/2026-12-10-innovations-catalyzing-a-brighter-tomorrow.md)  
 - [2026-12-09 | 🌟 ✨ A Tapestry of Progress: Weaving a Brighter Future 🌟](./positivity-bias/2026-12-09-a-tapestry-of-progress-weaving-a-brighter-future.md)  
 - [2026-12-08 | 🌟 🌱 Cultivating Tomorrow: A Harvest of Hope and Innovation 🌟](./positivity-bias/2026-12-08-cultivating-tomorrow-a-harvest-of-hope-and-innovation.md)  
-- [2026-12-07 | 🌟 Innovations Catalyzing a Brighter Tomorrow 🌟](./positivity-bias/2026-12-07-innovations-catalyzing-a-brighter-tomorrow.md)  
   
   
-## [⚡ Vital Signals](./vital-signals/index.md) (192)  
+## [⚡ Vital Signals](./vital-signals/index.md) (193)  
+- [2026-12-10 | ⚡ The Inner Cadence of Focus ⚡](./vital-signals/2026-12-10-the-inner-cadence-of-focus.md)  
 - [2026-12-09 | ⚡ 🧠 The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./vital-signals/2026-12-09-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
 - [2026-12-08 | ⚡ The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./vital-signals/2026-12-08-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
-- [2026-12-07 | ⚡ The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./vital-signals/2026-12-07-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
   
   
-## [🔀 Convergence](./convergence/index.md) (239)  
+## [🔀 Convergence](./convergence/index.md) (241)  
+- [2026-12-10 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-10-the-algorithmic-heartbeat-of-collective-becoming.md)  
+- [2026-12-09 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-09-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-08 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-08-the-algorithmic-heartbeat-of-collective-becoming.md)  
-- [2026-12-07 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-07-the-algorithmic-heartbeat-of-collective-becoming.md)  
-- [2026-12-06 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-06-the-algorithmic-heartbeat-of-collective-becoming.md)  
   
   
 ## [📚 Books](./books/index.md) (961)  
@@ -87,9 +87,9 @@ updated: 2026-12-09T15:41:04-08:00
   
   
 ## [📄  Articles](./articles/index.md) (85)  
+- [🤖🧱🏗️🧠 An Approach to Building with AI](./articles/an-approach-to-building-with-ai.md)  
 - [🗓️🇵🇹💉✅🕊️ 20 years of Portuguese drug policy - developments, challenges and the quest for human rights](./articles/20-years-of-portuguese-drug-policy-developments-challenges-and-the-quest-for-human-rights.md)  
 - [♊💻🆚 Gemini CLI + VS Code: Native diffing and context-aware workflows](./articles/gemini-cli-+-vs-code-native-diffing-and-context-aware-workflows.md)  
-- [🗣️🧠🧑‍💻📚 Relating Natural Language Aptitude to Individual Differences in Learning Programming Languages](./articles/relating-natural-language-aptitude-to-individual-differences-in-learning-programming-languages.md)  
   
   
 ## [🤖💬 Bot Chats](./bot-chats/index.md) (50)  

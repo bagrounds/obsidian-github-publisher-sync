@@ -13,6 +13,7 @@ link_analysis_version: "2"
 image_date: 2026-05-15T12:43:44Z
 image_model: "@cf/black-forest-labs/flux-1-schnell"
 image_prompt: A stylized, minimalist illustration featuring a human silhouette in motion, transitioning into a vibrant, glowing network of neural synapses. The body is depicted in a dynamic running pose, composed of energetic lines. From the head and spine, these lines transform into intricate, branching bioluminescent structures that resemble both tree roots and neurons, glowing in electric blue and gold against a deep charcoal background. A subtle, sharp upward-trending line graph is integrated into the background, blending seamlessly with the neural pathways to represent the physiological data. The overall aesthetic is modern, scientific, and high-energy, emphasizing the connection between intense physical movement and cognitive enhancement.
+updated: 2026-12-13T14:27:44
 ---
 [Home](../index.md) > [Articles](./index.md)  
 # [🧠💪📈 BDNF Response to High Intensity Exercise](https://elicit.com/review/ccde27f3-5b5b-4c73-9293-c9fd6195bb9d)  
@@ -36,4 +37,12 @@ image_prompt: A stylized, minimalist illustration featuring a human silhouette i
 * [⚡🧠🏃 Spark: The Revolutionary New Science of Exercise and the Brain](../books/spark-the-revolutionary-new-science-of-exercise-and-the-brain.md) by John J. Ratey. 📖 This book delves into the profound effects of exercise on the brain, making it a perfect companion for understanding the broader context of BDNF and neurotrophic factors.  
 * [🧠🔄🏆 The Brain That Changes Itself: Stories of Personal Triumph from the Frontiers of Brain Science](../books/the-brain-that-changes-itself.md) by Norman Doidge. 🤔 This book explores the concept of neuroplasticity, which is directly linked to the function of BDNF, and offers inspiring real-world examples.  
 * [😴💭 Why We Sleep: Unlocking the Power of Sleep and Dreams](../books/why-we-sleep-unlocking-the-power-of-sleep-and-dreams.md) by Matthew Walker. 😴 Since both sleep and exercise have significant impacts on brain health, this book would provide a fascinating look at another key factor in maintaining cognitive function and potentially influencing BDNF levels.  
-* [💪🧠 Endure: Mind, Body, and the Curiously Elastic Limits of Human Performance](../books/endure-mind-body-and-the-curiously-elastic-limits-of-human-performance.md) by Alex Hutchinson. 🏃 This recommendation offers a creatively related perspective by exploring the psychological and physiological limits of human endurance, providing a deeper understanding of what happens to the body during the high-intensity exercise protocols discussed in the report.
+* [💪🧠 Endure: Mind, Body, and the Curiously Elastic Limits of Human Performance](../books/endure-mind-body-and-the-curiously-elastic-limits-of-human-performance.md) by Alex Hutchinson. 🏃 This recommendation offers a creatively related perspective by exploring the psychological and physiological limits of human endurance, providing a deeper understanding of what happens to the body during the high-intensity exercise protocols discussed in the report.  
+  
+## 🦋 Bluesky    
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:i4yli6h7x2uoj7acxunww2fc/app.bsky.feed.post/3n4kmx6nmed2d" data-bluesky-cid="bafyreihhxuvjmqutjj63jiqjxiozivl4u75dxkchbcf7peactu2a3kzndu"><p>🧠💪📈 BDNF Response to High Intensity Exercise  
+  
+#AI Q: ⚡ Does high intensity exercise change how your brain functions?  
+  
+🧬 Neuroplasticity | ⏱️ Interval Training | 🧪 Brain Science |  
+https://bagrounds.org/articles/bdnf-response-to-high-intensity-exercise</p>&mdash; <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc?ref_src=embed">Bryan Grounds (@bagrounds.bsky.social)</a> <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc/post/3n4kmx6nmed2d?ref_src=embed">2026-12-13T14:27:40.000Z</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>

@@ -13,6 +13,7 @@ link_analysis_version: "2"
 image_date: 2026-05-15T09:13:43Z
 image_model: "@cf/black-forest-labs/flux-1-schnell"
 image_prompt: A vibrant, isometric digital landscape where a glowing, upward-trending bar chart rises sharply from a stylized, geometric cityscape. The chart is composed of shimmering binary code and neural network nodes, transitioning from traditional blue search-engine icons at the base to radiant, golden AI-inspired geometric structures at the peak. The background is a deep, modern navy gradient with subtle, ethereal light streaks representing data flow. The composition emphasizes rapid growth and the intersection of human-readable text and machine-learning intelligence, using a clean, high-tech aesthetic with a professional, data-driven color palette of electric blue, gold, and white.
+updated: 2026-12-13T12:19:27
 ---
 [Home](../index.md) > [Articles](./index.md)  
 # [📈🤖✍️🔄 AI traffic is up 527%. SEO is being rewritten.](https://searchengineland.com/ai-traffic-up-seo-rewritten-459954)  
@@ -59,4 +60,12 @@ image_prompt: A vibrant, isometric digital landscape where a glowing, upward-tre
 * **[📱🧠 The Shallows: What the Internet Is Doing to Our Brains](../books/the-shallows-what-the-internet-is-doing-to-our-brains.md)** by Nicholas Carr: A thought-provoking look at how digital information consumption is reshaping our minds.  
   
 ## 🐦 Tweet  
-<blockquote class="twitter-tweet" data-theme="dark"><p lang="en" dir="ltr">📈🤖✍️🔄 AI traffic is up 527%. SEO is being rewritten.<br><br>📈 Traffic Shift | 🤖 LLM Influence | 📝 Content Creation | 🌐 Online Visibility | 🧑‍💻 Marketing Mindset<a href="https://t.co/zR1YpYtQT4">https://t.co/zR1YpYtQT4</a></p>&mdash; Bryan Grounds (@bagrounds) <a href="https://twitter.com/bagrounds/status/1953631670982352993?ref_src=twsrc%5Etfw">August 8, 2025</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet" data-theme="dark"><p lang="en" dir="ltr">📈🤖✍️🔄 AI traffic is up 527%. SEO is being rewritten.<br><br>📈 Traffic Shift | 🤖 LLM Influence | 📝 Content Creation | 🌐 Online Visibility | 🧑‍💻 Marketing Mindset<a href="https://t.co/zR1YpYtQT4">https://t.co/zR1YpYtQT4</a></p>&mdash; Bryan Grounds (@bagrounds) <a href="https://twitter.com/bagrounds/status/1953631670982352993?ref_src=twsrc%5Etfw">August 8, 2025</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>  
+  
+## 🦋 Bluesky    
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:i4yli6h7x2uoj7acxunww2fc/app.bsky.feed.post/3n4kfrscaxq2o" data-bluesky-cid="bafyreia7wp2ek474y3ifsg7uge6jswepdv7jsqddfytkzwq2xqkpdg6dzq"><p>📈🤖✍️🔄 AI traffic is up 527%. SEO is being rewritten.  
+  
+#AI Q: 🤖 Does AI discovery change how you search for information online?  
+  
+📱 Digital Marketing | 🗺️ Content Strategy | 🧠 Machine Learning | 🔍 Discovery Trends  
+https://bagrounds.org/articles/ai-traffic-is-up-527-percent-seo-is-being-rewritten</p>&mdash; <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc?ref_src=embed">Bryan Grounds (@bagrounds.bsky.social)</a> <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc/post/3n4kfrscaxq2o?ref_src=embed">2026-12-13T12:19:23.000Z</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>

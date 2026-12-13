@@ -13,6 +13,7 @@ link_analysis_version: "2"
 image_date: 2026-05-16T00:42:59Z
 image_model: "@cf/black-forest-labs/flux-1-schnell"
 image_prompt: A minimalist, isometric illustration featuring a central, glowing lead node connected by thin, luminous data lines to a constellation of smaller, satellite-like AI agents. The agents are arranged in a circular, collaborative formation against a deep navy blue background. Each satellite agent is casting soft, distinct beams of light toward a central, holographic document or research file, representing the synthesis of information. The aesthetic is clean and futuristic, utilizing a palette of electric blue, soft teal, and sharp white. The visual composition emphasizes a hub-and-spoke architecture, suggesting parallel processing and interconnected intelligence, with subtle geometric nodes pulsating to convey dynamic movement and activity.
+updated: 2026-12-13T04:27:52
 ---
 [Home](../index.md) > [Articles](./index.md)  
 # [🤖🧠👨‍💻🏗️ How we built our multi Agent research system](https://www.anthropic.com/engineering/multi-agent-research-system)  
@@ -48,4 +49,12 @@ image_prompt: A minimalist, isometric illustration featuring a central, glowing 
   
 * **[👤🧬 The Selfish Gene](../books/the-selfish-gene.md)** by Richard Dawkins: While not about AI, it offers a foundational understanding of how independent agents (genes) interact to produce complex, emergent behaviors in biological systems, which is a great creative analogy for a multi-agent AI system.  
 * **[♾️📐🎶🥨 Gödel, Escher, Bach: An Eternal Golden Braid](../books/godel-escher-bach.md)** by Douglas Hofstadter: A deeply creative recommendation, this book explores how complex, hierarchical systems and emergent properties arise from simple, self-referential rules. It is a masterpiece that provides a philosophical and logical framework for understanding complex systems like multi-agent AI.  
-* 💰 **The Wealth of Nations** by Adam Smith: This classic economic text introduces the idea of the "invisible hand," where individual agents (people) pursuing their own interests can lead to a coherent, functional system (a market). This concept is a powerful analogy for how decentralized, multi-agent AI systems can achieve a collective goal.
+* 💰 **The Wealth of Nations** by Adam Smith: This classic economic text introduces the idea of the "invisible hand," where individual agents (people) pursuing their own interests can lead to a coherent, functional system (a market). This concept is a powerful analogy for how decentralized, multi-agent AI systems can achieve a collective goal.  
+  
+## 🦋 Bluesky    
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:i4yli6h7x2uoj7acxunww2fc/app.bsky.feed.post/3n4jlgk3cuq2h" data-bluesky-cid="bafyreia2hhhrjq6heu5e34yquoojnq5hwarsr734b6dflnr45p27yengzu"><p>🤖🧠👨‍💻🏗️ How we built our multi Agent research system  
+  
+#AI Q: 🤖 Is it better to have one brilliant AI or a team of specialized agents?  
+  
+🐢 Decentralized Logic | 🧠 Synthetic Psychology | ⚡ Token Optimization  
+https://bagrounds.org/articles/how-we-built-our-multi-agent-research-system</p>&mdash; <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc?ref_src=embed">Bryan Grounds (@bagrounds.bsky.social)</a> <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc/post/3n4jlgk3cuq2h?ref_src=embed">2026-12-13T04:27:48.000Z</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>

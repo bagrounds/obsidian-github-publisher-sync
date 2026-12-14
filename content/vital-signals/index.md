@@ -5,11 +5,12 @@ aliases:
 title: ⚡ Vital Signals
 URL: https://bagrounds.org/vital-signals
 backlinks: false
-updated: 2026-12-13T08:03:50-08:00
+updated: 2026-12-14T07:06:56-08:00
 ---
 [🏡 Home](../index.md)  
-# ⚡ Vital Signals (196)  
+# ⚡ Vital Signals (197)  
 - [⚡ Vital Signals — AGENTS.md](./AGENTS.md)  
+- [2026-12-14 | ⚡ The Rhythmic Engine: Harnessing Ultradian Cycles for Peak Performance ⚡](./2026-12-14-the-rhythmic-engine-harnessing-ultradian-cycles-for-peak-performance.md)  
 - [2026-12-13 | ⚡ The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./2026-12-13-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
 - [2026-12-12 | ⚡ The Power of Ultradian Rhythms ⚡](./2026-12-12-the-power-of-ultradian-rhythms.md)  
 - [2026-12-11 | ⚡ The Inner Cadence of Focus ⚡](./2026-12-11-the-inner-cadence-of-focus.md)  

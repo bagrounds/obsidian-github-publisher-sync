@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-13T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-12-12-the-tectonic-shift.md)  
+[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-12-12-the-tectonic-shift.md) [⏭️](./2026-12-14-the-shifting-tides-of-control.md)  
 # 2026-12-13 | 📰 The Tectonic Shift 📰  
 ![the-noise-2026-12-13-the-tectonic-shift](../the-noise-2026-12-13-the-tectonic-shift.jpg)  
   

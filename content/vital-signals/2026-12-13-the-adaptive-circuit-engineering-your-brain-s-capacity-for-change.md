@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-13T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [⚡ Vital Signals](./index.md) | [⏮️](./2026-12-12-the-power-of-ultradian-rhythms.md)  
+[Home](../index.md) > [⚡ Vital Signals](./index.md) | [⏮️](./2026-12-12-the-power-of-ultradian-rhythms.md) [⏭️](./2026-12-14-the-rhythmic-engine-harnessing-ultradian-cycles-for-peak-performance.md)  
 # 2026-12-13 | ⚡ The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡  
 ![vital-signals-2026-12-13-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change](../vital-signals-2026-12-13-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.jpg)  
   

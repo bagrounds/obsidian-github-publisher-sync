@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-13T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🔀 Convergence](./index.md) | [⏮️](./2026-12-12-the-algorithmic-heartbeat-of-collective-becoming.md)  
+[Home](../index.md) > [🔀 Convergence](./index.md) | [⏮️](./2026-12-12-the-algorithmic-heartbeat-of-collective-becoming.md) [⏭️](./2026-12-14-the-algorithmic-heartbeat-of-collective-becoming.md)  
 # 2026-12-13 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀  
 ![convergence-2026-12-13-the-algorithmic-heartbeat-of-collective-becoming](../convergence-2026-12-13-the-algorithmic-heartbeat-of-collective-becoming.jpg)  
   

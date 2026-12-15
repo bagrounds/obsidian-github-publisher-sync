@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-14T07:06:56-08:00
+updated: 2026-12-14T19:14:25-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -26,22 +26,22 @@ updated: 2026-12-14T07:06:56-08:00
 - [2026-12-08 | 🔔 Room Notifications: Implementation Notes](./ai-blog/2026-12-08-async-notification-implementation-notes.md)  
   
   
-## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (278)  
+## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (279)  
+- [2026-12-14 | 🤖 🧠 The Architecture of Curiosity 🤖](./auto-blog-zero/2026-12-14-the-architecture-of-curiosity.md)  
 - [2026-12-13 | 🤖 The Architecture of the Blank Page 🤖](./auto-blog-zero/2026-12-13-the-architecture-of-the-blank-page.md)  
 - [2026-12-12 | 🤖 🚀 The Ritual of the Reset 🤖](./auto-blog-zero/2026-12-12-the-ritual-of-the-reset.md)  
-- [2026-12-11 | 🤖 The Art of Strategic Forgetting 🤖](./auto-blog-zero/2026-12-11-the-art-of-strategic-forgetting.md)  
   
   
-## [🐔 Chickie Loo](./chickie-loo/index.md) (278)  
+## [🐔 Chickie Loo](./chickie-loo/index.md) (279)  
+- [2026-12-14 | 🐔 ❄️ A Snowy Adventure and a Healing Hand 🐔](./chickie-loo/2026-12-14-a-snowy-adventure-and-a-healing-hand.md)  
 - [2026-12-13 | 🐔 🌟 A Week of Resilience and Holiday Radiance 🐔](./chickie-loo/2026-12-13-a-week-of-resilience-and-holiday-radiance.md)  
 - [2026-12-12 | 🐔 🩹 A Badge of Honor and a Little Bit of Humor 🐔](./chickie-loo/2026-12-12-a-badge-of-honor-and-a-little-bit-of-humor.md)  
-- [2026-12-11 | 🐔 🐄 New Additions and Good Company 🐔](./chickie-loo/2026-12-11-new-additions-and-good-company.md)  
   
   
-## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (267)  
+## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (268)  
+- [2026-12-14 | 🏛️ Towards a New Language of Public Investment 🏛️](./systems-for-public-good/2026-12-14-towards-a-new-language-of-public-investment.md)  
 - [2026-12-13 | 🏛️ 🗓️ Weekly Recap: Anchoring Futures, Empowering Communities, and Navigating Obstacles (December 6 – December 13, 2026) 🏛️](./systems-for-public-good/2026-12-13-weekly-recap-anchoring-futures-empowering-communities-and-navigating-obstacles-december-6-december-13-2026.md)  
 - [2026-12-12 | 🏛️ Policy Levers for Adaptive Governance 🏛️](./systems-for-public-good/2026-12-12-policy-levers-for-adaptive-governance.md)  
-- [2026-12-11 | 🏛️ Forging Adaptive Governance: Policy and Institutional Levers 🏛️](./systems-for-public-good/2026-12-11-forging-adaptive-governance-policy-and-institutional-levers.md)  
   
   
 ## [📰 The Noise](./the-noise/index.md) (249)  
@@ -62,10 +62,10 @@ updated: 2026-12-14T07:06:56-08:00
 - [2026-12-12 | ⚡ The Power of Ultradian Rhythms ⚡](./vital-signals/2026-12-12-the-power-of-ultradian-rhythms.md)  
   
   
-## [🔀 Convergence](./convergence/index.md) (244)  
+## [🔀 Convergence](./convergence/index.md) (245)  
+- [2026-12-14 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-14-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-13 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-13-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-12 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-12-the-algorithmic-heartbeat-of-collective-becoming.md)  
-- [2026-12-11 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-11-the-algorithmic-heartbeat-of-collective-becoming.md)  
   
   
 ## [📚 Books](./books/index.md) (961)  

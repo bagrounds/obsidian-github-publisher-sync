@@ -13,6 +13,7 @@ link_analysis_version: "2"
 image_date: 2026-05-16T11:33:34Z
 image_model: "@cf/black-forest-labs/flux-1-schnell"
 image_prompt: A high-contrast, minimalist illustration featuring a stark, monolithic silhouette of a human figure standing against a deep crimson background. The figure is captured in a rigid, angular posture with one arm extended upward in a diagonal line, casting a long, distorted shadow that stretches across the floor. The composition emphasizes sharp, geometric lines and heavy shadows to evoke a sense of authoritarian tension. Subtle, abstract textures resembling weathered concrete or stone suggest a historical, monumental aesthetic. The color palette is strictly limited to deep black, charcoal gray, and a piercing, blood-red hue, creating a somber and ominous atmosphere that focuses on the power dynamics of the gesture.
+updated: 2026-12-16T12:18:30
 ---
 [Home](../index.md) > [Articles](./index.md)  
 # 🙋‍♂️🚩🚫 Musk’s inauguration salute is not the only apparent fascist signal from Trump’s administration  
@@ -48,4 +49,12 @@ The controversy surrounding 🚀 **Musk's** salute is contextualized by other si
   
 ### 🎨 Creatively Related  
 * [🤖⚠️📈 Superintelligence: Paths, Dangers, Strategies](../books/superintelligence-paths-dangers-strategies.md) by Nick Bostrom: 🧠 Explores existential risks tied to unchecked power held by technological figures like **Musk**.  
-* [📺💀 Amusing Ourselves to Death: Public Discourse in the Age of Show Business](../books/amusing-ourselves-to-death-public-discourse-in-the-age-of-show-business.md) by Neil Postman: 📺 Critiques how media turns serious politics into **spectacle**, explaining the intense focus on the gesture's visual nature.
+* [📺💀 Amusing Ourselves to Death: Public Discourse in the Age of Show Business](../books/amusing-ourselves-to-death-public-discourse-in-the-age-of-show-business.md) by Neil Postman: 📺 Critiques how media turns serious politics into **spectacle**, explaining the intense focus on the gesture's visual nature.  
+  
+## 🦋 Bluesky    
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:i4yli6h7x2uoj7acxunww2fc/app.bsky.feed.post/3n4rx4u46kl24" data-bluesky-cid="bafyreih2oqm5dxwgbcsidfvsn6phscoa6zelm4ng6yox6p2fljcf6jizde"><p>🙋‍♂️🚩🚫 Musk’s inauguration salute is not the only apparent fascist signal from Trump’s administration  
+  
+#AI Q: 🚩 Do symbols define politics?  
+  
+🏛️ Authoritarianism  
+https://bagrounds.org/articles/musks-inauguration-salute-is-not-the-only-apparent-fascist-signal-from-trumps-administration</p>&mdash; <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc?ref_src=embed">Bryan Grounds (@bagrounds.bsky.social)</a> <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc/post/3n4rx4u46kl24?ref_src=embed">2026-12-16T12:18:25.000Z</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>

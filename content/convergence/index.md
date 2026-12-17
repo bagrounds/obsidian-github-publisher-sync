@@ -5,11 +5,13 @@ aliases:
 title: 🔀 Convergence
 URL: https://bagrounds.org/convergence
 backlinks: false
-updated: 2026-12-15T07:01:09-08:00
+updated: 2026-12-16T21:54:35-08:00
 ---
 [🏡 Home](../index.md)  
-# 🔀 Convergence (245)  
+# 🔀 Convergence (247)  
 - [🔀 Convergence — AGENTS.md](./AGENTS.md)  
+- [2026-12-16 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./2026-12-16-the-algorithmic-heartbeat-of-collective-becoming.md)  
+- [2026-12-15 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./2026-12-15-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-14 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./2026-12-14-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-13 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./2026-12-13-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-12 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./2026-12-12-the-algorithmic-heartbeat-of-collective-becoming.md)  

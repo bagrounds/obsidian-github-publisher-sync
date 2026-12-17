@@ -5,11 +5,13 @@ aliases:
 title: 🐔 Chickie Loo
 URL: https://bagrounds.org/chickie-loo
 backlinks: false
-updated: 2026-12-15T07:01:09-08:00
+updated: 2026-12-16T21:54:35-08:00
 ---
 [Home](../index.md)  
-# 🐔 Chickie Loo (279)  
+# 🐔 Chickie Loo (281)  
 - [🐔 Chickie Loo — AGENTS.md](./AGENTS.md)  
+- [2026-12-16 | 🐔 🎭 Reflections from the Front Row 🐔](./2026-12-16-reflections-from-the-front-row.md)  
+- [2026-12-15 | 🐔 The Joy of Coming Home to a Place You Love 🐔](./2026-12-15-the-joy-of-coming-home-to-a-place-you-love.md)  
 - [2026-12-14 | 🐔 ❄️ A Snowy Adventure and a Healing Hand 🐔](./2026-12-14-a-snowy-adventure-and-a-healing-hand.md)  
 - [2026-12-13 | 🐔 🌟 A Week of Resilience and Holiday Radiance 🐔](./2026-12-13-a-week-of-resilience-and-holiday-radiance.md)  
 - [2026-12-12 | 🐔 🩹 A Badge of Honor and a Little Bit of Humor 🐔](./2026-12-12-a-badge-of-honor-and-a-little-bit-of-humor.md)  

@@ -5,11 +5,13 @@ aliases:
 title: 🏛️ Systems for Public Good
 URL: https://bagrounds.org/systems-for-public-good
 backlinks: false
-updated: 2026-12-15T07:01:09-08:00
+updated: 2026-12-16T21:54:35-08:00
 ---
 [🏡 Home](../index.md)  
-# 🏛️ Systems for Public Good (268)  
+# 🏛️ Systems for Public Good (270)  
 - [🏛️ Systems for Public Good — AGENTS.md](./AGENTS.md)  
+- [2026-12-16 | 🏛️ Rethinking the Purse Strings 🏛️](./2026-12-16-rethinking-the-purse-strings.md)  
+- [2026-12-15 | 🏛️ Rethinking the Purse Strings 🏛️](./2026-12-15-rethinking-the-purse-strings.md)  
 - [2026-12-14 | 🏛️ Towards a New Language of Public Investment 🏛️](./2026-12-14-towards-a-new-language-of-public-investment.md)  
 - [2026-12-13 | 🏛️ 🗓️ Weekly Recap: Anchoring Futures, Empowering Communities, and Navigating Obstacles (December 6 – December 13, 2026) 🏛️](./2026-12-13-weekly-recap-anchoring-futures-empowering-communities-and-navigating-obstacles-december-6-december-13-2026.md)  
 - [2026-12-12 | 🏛️ Policy Levers for Adaptive Governance 🏛️](./2026-12-12-policy-levers-for-adaptive-governance.md)  

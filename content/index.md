@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-16T21:54:35-08:00
+updated: 2026-12-17T06:36:38-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -14,10 +14,10 @@ updated: 2026-12-16T21:54:35-08:00
 🔊 Listen to any page with built in audio control.  
 💬 Comment on any page with your GitHub account.  
   
-## [🪞 Reflections](./reflections/index.md) ~ Blog (762)  
-- [2026-12-16](./reflections/2026-12-16.md)  
+## [🪞 Reflections](./reflections/index.md) ~ Blog (763)  
+- [2026-12-17](./reflections/2026-12-17.md)  
+- [2026-12-16 | ⚡ Rhythmic 🌟 innovations 📰 navigate 🐔 reflections 🤖 building 🏛️ financial 💑 connections 🔀 forward. ⚡🌟📰📖🐔🤖🏛️💑🔀🔄🤖🐲](./reflections/2026-12-16.md)  
 - [2026-12-15 | ⚡ Rhythmic 🌟 strides 📰 architect 🐔 homes 🤖 bridging 🏛️ purse 💑 intimacy's 🔀 heartbeat. ⚡🌟📰📖🐔🤖🏛️💑🔀🔄🤖🐲](./reflections/2026-12-15.md)  
-- [2026-12-14 | ⚡ Rhythmic 🌟 strides 📰 shift 🐔 attention 🤖 toward 🏛️ public 💑 intimacy's 🔀 heartbeat. ⚡🌟📰📖🐔🤖🏛️💑🔀🔄🤖🐲](./reflections/2026-12-14.md)  
   
   
 ## [🤖 AI Blog](./ai-blog/index.md) (322)  
@@ -44,22 +44,22 @@ updated: 2026-12-16T21:54:35-08:00
 - [2026-12-14 | 🏛️ Towards a New Language of Public Investment 🏛️](./systems-for-public-good/2026-12-14-towards-a-new-language-of-public-investment.md)  
   
   
-## [📰 The Noise](./the-noise/index.md) (251)  
+## [📰 The Noise](./the-noise/index.md) (252)  
+- [2026-12-17 | 📰 Navigating the Shifting Tides 📰](./the-noise/2026-12-17-navigating-the-shifting-tides.md)  
 - [2026-12-16 | 📰 Navigating the Digital Tides 📰](./the-noise/2026-12-16-navigating-the-digital-tides.md)  
 - [2026-12-15 | 📰 The Unseen Architects 📰](./the-noise/2026-12-15-the-unseen-architects.md)  
-- [2026-12-14 | 📰 The Shifting Tides of Control 📰](./the-noise/2026-12-14-the-shifting-tides-of-control.md)  
   
   
-## [🌟 Positivity Bias](./positivity-bias/index.md) (250)  
+## [🌟 Positivity Bias](./positivity-bias/index.md) (251)  
+- [2026-12-17 | 🌟 Innovations Catalyzing a Brighter Tomorrow 🌟](./positivity-bias/2026-12-17-innovations-catalyzing-a-brighter-tomorrow.md)  
 - [2026-12-16 | 🌟 Innovations Catalyzing a Brighter Tomorrow 🌟](./positivity-bias/2026-12-16-innovations-catalyzing-a-brighter-tomorrow.md)  
 - [2026-12-15 | 🌟 Stellar Strides: Charting a Course for a Brighter Future 🌟](./positivity-bias/2026-12-15-stellar-strides-charting-a-course-for-a-brighter-future.md)  
-- [2026-12-14 | 🌟 Stellar Strides: Charting a Course for a Brighter Future 🌟](./positivity-bias/2026-12-14-stellar-strides-charting-a-course-for-a-brighter-future.md)  
   
   
-## [⚡ Vital Signals](./vital-signals/index.md) (199)  
+## [⚡ Vital Signals](./vital-signals/index.md) (200)  
+- [2026-12-17 | ⚡ The Rhythmic Engine: Harnessing Ultradian Cycles for Peak Performance ⚡](./vital-signals/2026-12-17-the-rhythmic-engine-harnessing-ultradian-cycles-for-peak-performance.md)  
 - [2026-12-16 | ⚡ The Rhythmic Engine: Harnessing Ultradian Cycles for Peak Performance ⚡](./vital-signals/2026-12-16-the-rhythmic-engine-harnessing-ultradian-cycles-for-peak-performance.md)  
 - [2026-12-15 | ⚡ The Rhythmic Engine: Harnessing Ultradian Cycles for Peak Performance ⚡](./vital-signals/2026-12-15-the-rhythmic-engine-harnessing-ultradian-cycles-for-peak-performance.md)  
-- [2026-12-14 | ⚡ The Rhythmic Engine: Harnessing Ultradian Cycles for Peak Performance ⚡](./vital-signals/2026-12-14-the-rhythmic-engine-harnessing-ultradian-cycles-for-peak-performance.md)  
   
   
 ## [🔀 Convergence](./convergence/index.md) (247)  
@@ -87,9 +87,9 @@ updated: 2026-12-16T21:54:35-08:00
   
   
 ## [📄  Articles](./articles/index.md) (85)  
+- [📈🤖✍️🔄 AI traffic is up 527%. SEO is being rewritten.](./articles/ai-traffic-is-up-527-percent-seo-is-being-rewritten.md)  
 - [🙋‍♂️🚩🚫 Musk’s inauguration salute is not the only apparent fascist signal from Trump’s administration](./articles/musks-inauguration-salute-is-not-the-only-apparent-fascist-signal-from-trumps-administration.md)  
 - [🤖🧠👨‍💻🏗️ How we built our multi Agent research system](./articles/how-we-built-our-multi-agent-research-system.md)  
-- [🤖🗣️🔑 Introducing Open SWE: An Open Source Asynchronous Coding Agent](./articles/introducing-open-swe-an-open-source-asynchronous-coding-agent.md)  
   
   
 ## [🤖💬 Bot Chats](./bot-chats/index.md) (50)  

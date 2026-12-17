@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-16T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-12-15-the-unseen-architects.md)  
+[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-12-15-the-unseen-architects.md) [⏭️](./2026-12-17-navigating-the-shifting-tides.md)  
 # 2026-12-16 | 📰 Navigating the Digital Tides 📰  
 ![the-noise-2026-12-16-navigating-the-digital-tides](../the-noise-2026-12-16-navigating-the-digital-tides.jpg)  
   

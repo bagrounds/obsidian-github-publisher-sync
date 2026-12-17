@@ -5,11 +5,13 @@ aliases:
 title: 💑 Relationship Miniseries
 URL: https://bagrounds.org/relationship-miniseries
 backlinks: false
-updated: 2026-12-15T07:01:09-08:00
+updated: 2026-12-16T21:54:35-08:00
 ---
 [🏡 Home](../index.md)  
-# 💑 Relationship Miniseries (152)  
+# 💑 Relationship Miniseries (154)  
 - [💑 Relationship Miniseries — AGENTS.md](./AGENTS.md)  
+- [2026-12-16 | 💑 Bids for Connection 💑](./2026-12-16-bids-for-connection.md)  
+- [2026-12-15 | 💑 The Architecture of Intimacy 💑](./2026-12-15-the-architecture-of-intimacy.md)  
 - [2026-12-14 | 💑 The Architecture of Intimacy 💑](./2026-12-14-the-architecture-of-intimacy.md)  
 - [2026-12-13 | 💑 The Architecture of Intimacy 💑](./2026-12-13-the-architecture-of-intimacy.md)  
 - [2026-12-12 | 💑 The Architecture of Intimacy 💑](./2026-12-12-the-architecture-of-intimacy.md)  

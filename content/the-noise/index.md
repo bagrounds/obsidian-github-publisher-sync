@@ -5,11 +5,12 @@ aliases:
 title: 📰 The Noise
 URL: https://bagrounds.org/the-noise
 backlinks: false
-updated: 2026-12-17T06:36:38-08:00
+updated: 2026-12-18T07:04:32-08:00
 ---
 [🏡 Home](../index.md)  
-# 📰 The Noise (252)  
+# 📰 The Noise (253)  
 - [📰 The Noise — AGENTS.md](./AGENTS.md)  
+- [2026-12-18 | 📰 Global Dynamics Under Pressure 📰](./2026-12-18-global-dynamics-under-pressure.md)  
 - [2026-12-17 | 📰 Navigating the Shifting Tides 📰](./2026-12-17-navigating-the-shifting-tides.md)  
 - [2026-12-16 | 📰 Navigating the Digital Tides 📰](./2026-12-16-navigating-the-digital-tides.md)  
 - [2026-12-15 | 📰 The Unseen Architects 📰](./2026-12-15-the-unseen-architects.md)  

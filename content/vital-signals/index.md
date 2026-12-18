@@ -5,11 +5,12 @@ aliases:
 title: ⚡ Vital Signals
 URL: https://bagrounds.org/vital-signals
 backlinks: false
-updated: 2026-12-17T06:36:38-08:00
+updated: 2026-12-18T07:04:32-08:00
 ---
 [🏡 Home](../index.md)  
-# ⚡ Vital Signals (200)  
+# ⚡ Vital Signals (201)  
 - [⚡ Vital Signals — AGENTS.md](./AGENTS.md)  
+- [2026-12-18 | ⚡ The Unseen Rhythm: Harnessing Ultradian Cycles for Peak Performance ⚡](./2026-12-18-the-unseen-rhythm-harnessing-ultradian-cycles-for-peak-performance.md)  
 - [2026-12-17 | ⚡ The Rhythmic Engine: Harnessing Ultradian Cycles for Peak Performance ⚡](./2026-12-17-the-rhythmic-engine-harnessing-ultradian-cycles-for-peak-performance.md)  
 - [2026-12-16 | ⚡ The Rhythmic Engine: Harnessing Ultradian Cycles for Peak Performance ⚡](./2026-12-16-the-rhythmic-engine-harnessing-ultradian-cycles-for-peak-performance.md)  
 - [2026-12-15 | ⚡ The Rhythmic Engine: Harnessing Ultradian Cycles for Peak Performance ⚡](./2026-12-15-the-rhythmic-engine-harnessing-ultradian-cycles-for-peak-performance.md)  

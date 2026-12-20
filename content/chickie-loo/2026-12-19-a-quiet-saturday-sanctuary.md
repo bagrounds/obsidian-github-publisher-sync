@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-19T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-18-a-little-bit-of-progress-and-a-whole-lot-of-peace.md)  
+[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-18-a-little-bit-of-progress-and-a-whole-lot-of-peace.md) [⏭️](./2026-12-20-a-sunday-of-renewal-and-reflections.md)  
 # 2026-12-19 | 🐔 🕯️ A Quiet Saturday Sanctuary 🐔  
 ![chickie-loo-2026-12-19-a-quiet-saturday-sanctuary](../chickie-loo-2026-12-19-a-quiet-saturday-sanctuary.jpg)  
   

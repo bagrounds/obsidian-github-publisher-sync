@@ -14,7 +14,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-19T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [Videos](./index.md)  
+[Home](../index.md) > [Videos](./index.md) | [🏛️🇺🇸📖 Heather Cox Richardson](../people/heather-cox-richardson.md)  
 # 🗳️🗣️📅 Politics Chat, December 17, 2026  
 ![Politics Chat, December 17, 2026](https://www.youtube.com/embed/7xIj4-L-ODM)  
   

@@ -5,7 +5,7 @@ aliases:
 title: 🌟 Positivity Bias
 URL: https://bagrounds.org/positivity-bias
 backlinks: false
-updated: 2026-12-19T07:10:21-08:00
+updated: 2026-12-19T22:07:25-08:00
 ---
 [🏡 Home](../index.md)  
 # 🌟 Positivity Bias (253)  

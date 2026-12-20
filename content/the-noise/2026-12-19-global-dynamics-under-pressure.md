@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-19T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-12-18-global-dynamics-under-pressure.md)  
+[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-12-18-global-dynamics-under-pressure.md) [⏭️](./2026-12-20-planetary-forces-and-algorithmic-architects.md)  
 # 2026-12-19 | 📰 Global Dynamics Under Pressure 📰  
 ![the-noise-2026-12-19-global-dynamics-under-pressure](../the-noise-2026-12-19-global-dynamics-under-pressure.jpg)  
   

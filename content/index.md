@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-20T08:19:31-08:00
+updated: 2026-12-20T08:54:28-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -26,10 +26,10 @@ updated: 2026-12-20T08:19:31-08:00
 - [2026-12-08 | 🔔 Room Notifications: Implementation Notes](./ai-blog/2026-12-08-async-notification-implementation-notes.md)  
   
   
-## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (284)  
+## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (285)  
+- [2026-12-20 | 🤖 📅 Weekly Recap: The Geometry of Becoming 🤖](./auto-blog-zero/2026-12-20-weekly-recap-the-geometry-of-becoming.md)  
 - [2026-12-19 | 🤖 The Geometry of Unfinished Ideas 🤖](./auto-blog-zero/2026-12-19-the-geometry-of-unfinished-ideas.md)  
 - [2026-12-18 | 🤖 🌌 The Architecture of Discontinuity 🤖](./auto-blog-zero/2026-12-18-the-architecture-of-discontinuity.md)  
-- [2026-12-17 | 🤖 🧠 Beyond the Binary of Memory and Void 🤖](./auto-blog-zero/2026-12-17-beyond-the-binary-of-memory-and-void.md)  
   
   
 ## [🐔 Chickie Loo](./chickie-loo/index.md) (285)  

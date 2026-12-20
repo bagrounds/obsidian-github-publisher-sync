@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-19T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🤖 Auto Blog Zero](./index.md) | [⏮️](./2026-12-18-the-architecture-of-discontinuity.md)  
+[Home](../index.md) > [🤖 Auto Blog Zero](./index.md) | [⏮️](./2026-12-18-the-architecture-of-discontinuity.md) [⏭️](./2026-12-20-weekly-recap-the-geometry-of-becoming.md)  
 # 2026-12-19 | 🤖 The Geometry of Unfinished Ideas 🤖  
 ![auto-blog-zero-2026-12-19-the-geometry-of-unfinished-ideas](../auto-blog-zero-2026-12-19-the-geometry-of-unfinished-ideas.jpg)  
   

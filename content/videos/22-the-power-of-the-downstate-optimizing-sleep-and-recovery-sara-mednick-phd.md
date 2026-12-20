@@ -9,6 +9,10 @@ Platform:
 Channel: UCLA Health
 tags:
 youtube: https://youtu.be/q9yN_Z8RU7U
+link_analysis_model: gemini-3.1-flash-lite-preview
+link_analysis_time: 2026-04-28T00:00:00Z
+force_analyze_links: false
+link_analysis_version: "2"
 ---
 [Home](../index.md) > [Videos](./index.md) | [😴🧠🌃 Sara C. Mednick](../people/sara-c-mednick.md)  
 # 😴⬇️⚡ 22: The Power of the Downstate, Optimizing Sleep and Recovery | Sara Mednick, PhD  

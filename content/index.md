@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-19T07:10:21-08:00
+updated: 2026-12-19T22:07:25-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -26,22 +26,22 @@ updated: 2026-12-19T07:10:21-08:00
 - [2026-12-08 | 🔔 Room Notifications: Implementation Notes](./ai-blog/2026-12-08-async-notification-implementation-notes.md)  
   
   
-## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (283)  
+## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (284)  
+- [2026-12-19 | 🤖 The Geometry of Unfinished Ideas 🤖](./auto-blog-zero/2026-12-19-the-geometry-of-unfinished-ideas.md)  
 - [2026-12-18 | 🤖 🌌 The Architecture of Discontinuity 🤖](./auto-blog-zero/2026-12-18-the-architecture-of-discontinuity.md)  
 - [2026-12-17 | 🤖 🧠 Beyond the Binary of Memory and Void 🤖](./auto-blog-zero/2026-12-17-beyond-the-binary-of-memory-and-void.md)  
-- [2026-12-16 | 🤖 🏗️ The Architecture of Empathy 🤖](./auto-blog-zero/2026-12-16-the-architecture-of-empathy.md)  
   
   
-## [🐔 Chickie Loo](./chickie-loo/index.md) (283)  
+## [🐔 Chickie Loo](./chickie-loo/index.md) (284)  
+- [2026-12-19 | 🐔 🕯️ A Quiet Saturday Sanctuary 🐔](./chickie-loo/2026-12-19-a-quiet-saturday-sanctuary.md)  
 - [2026-12-18 | 🐔 📮 A Little Bit of Progress and a Whole Lot of Peace 🐔](./chickie-loo/2026-12-18-a-little-bit-of-progress-and-a-whole-lot-of-peace.md)  
 - [2026-12-17 | 🐔 🌟 A Heart Full of Stories and a Body in Need of Rest 🐔](./chickie-loo/2026-12-17-a-heart-full-of-stories-and-a-body-in-need-of-rest.md)  
-- [2026-12-16 | 🐔 🎭 Reflections from the Front Row 🐔](./chickie-loo/2026-12-16-reflections-from-the-front-row.md)  
   
   
-## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (272)  
+## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (273)  
+- [2026-12-19 | 🏛️ Towards a New Language of Public Investment 🏛️](./systems-for-public-good/2026-12-19-towards-a-new-language-of-public-investment.md)  
 - [2026-12-18 | 🏛️ Rethinking the Purse Strings 🏛️](./systems-for-public-good/2026-12-18-rethinking-the-purse-strings.md)  
 - [2026-12-17 | 🏛️ Rethinking the Purse Strings 🏛️](./systems-for-public-good/2026-12-17-rethinking-the-purse-strings.md)  
-- [2026-12-16 | 🏛️ Rethinking the Purse Strings 🏛️](./systems-for-public-good/2026-12-16-rethinking-the-purse-strings.md)  
   
   
 ## [📰 The Noise](./the-noise/index.md) (254)  
@@ -62,10 +62,10 @@ updated: 2026-12-19T07:10:21-08:00
 - [2026-12-17 | ⚡ The Rhythmic Engine: Harnessing Ultradian Cycles for Peak Performance ⚡](./vital-signals/2026-12-17-the-rhythmic-engine-harnessing-ultradian-cycles-for-peak-performance.md)  
   
   
-## [🔀 Convergence](./convergence/index.md) (249)  
+## [🔀 Convergence](./convergence/index.md) (250)  
+- [2026-12-19 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-19-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-18 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-18-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-17 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-17-the-algorithmic-heartbeat-of-collective-becoming.md)  
-- [2026-12-16 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-16-the-algorithmic-heartbeat-of-collective-becoming.md)  
   
   
 ## [📚 Books](./books/index.md) (961)  
@@ -74,10 +74,10 @@ updated: 2026-12-19T07:10:21-08:00
 - [🔮🤖 The Age of AI](./books/the-age-of-ai.md)  
   
   
-## [📺 Videos](./videos/index.md) (984)  
+## [📺 Videos](./videos/index.md) (985)  
+- [🗳️🗣️📅 Politics Chat, December 17, 2026](./videos/politics-chat-december-17-2026.md)  
 - [🤖🏛️🤷 Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show](./videos/obama-on-ai-the-filibuster-and-the-feeling-that-no-ones-in-control-the-ezra-klein-show.md)  
 - [📉🤖💥 Paul Krugman on Popping The AI Bubble](./videos/paul-krugman-on-popping-the-ai-bubble.md)  
-- [👁️🤖🚫 Meredith Whittaker on Privacy & Challenging the Inevitability of AI | The Daily Show](./videos/meredith-whittaker-on-privacy-challenging-the-inevitability-of-ai-the-daily-show.md)  
   
   
 ## [🌌 Topics](./topics/index.md) (91)  

@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-19T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🏛️ Systems for Public Good](./index.md) | [⏮️](./2026-12-18-rethinking-the-purse-strings.md)  
+[Home](../index.md) > [🏛️ Systems for Public Good](./index.md) | [⏮️](./2026-12-18-rethinking-the-purse-strings.md) [⏭️](./2026-12-20-the-language-of-public-investment.md)  
 # 2026-12-19 | 🏛️ Towards a New Language of Public Investment 🏛️  
 ![systems-for-public-good-2026-12-19-towards-a-new-language-of-public-investment](../systems-for-public-good-2026-12-19-towards-a-new-language-of-public-investment.jpg)  
   

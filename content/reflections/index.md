@@ -5,7 +5,7 @@ aliases:
 title: 🪞 Reflections
 URL: https://bagrounds.org/reflections
 backlinks: false
-updated: 2026-12-20T19:54:07-08:00
+updated: 2026-12-20T19:59:12-08:00
 ---
 [Home](../index.md)  
 # 🪞 Reflections (766)  

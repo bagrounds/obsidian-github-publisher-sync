@@ -5,10 +5,10 @@ aliases:
 title: 📺 Videos
 URL: https://bagrounds.org/videos
 backlinks: false
-updated: 2026-12-20T19:54:07-08:00
+updated: 2026-12-20T19:59:12-08:00
 ---
 [Home](../index.md)  
-# 📺 Videos (986)  
+# 📺 Videos (987)  
 - [💰🤑🤖💡🚀💲 $0.10 per Month Runs My Entire AI Life. I'll Show You How.](./0-10-month-runs-my-entire-ai-life-ill-show-you-how.md)  
 - [📊📈📉📃👁️ 10 Charts to Understand the 900 Page Budget Bill](./10-charts-to-understand-the-900-page-budget-bill.md)  
 - [🇯🇵🧹🏠 11 Japanese Organisation Rules Americans Break - That Make Your House Messy](./11-japanese-organisation-rules-americans-break-that-make-your-house-messy.md)  
@@ -783,6 +783,7 @@ updated: 2026-12-20T19:54:07-08:00
 - [🚫🏛️🛑 The Ultimate Bully Move to Stop Congress From Its Job | Explainer](./the-ultimate-bully-move-to-stop-congress-from-its-job-explainer.md)  
 - [🚧⏳ The Unfinished Revolution with Atlantic EIC Jeffrey Goldberg](./the-unfinished-revolution-with-atlantic-eic-jeffrey-goldberg.md)  
 - [📜🇺🇸🏛️⚖️ The United States Constitution | Heather Cox Richardson](./the-united-states-constitution-heather-cox-richardson.md)  
+- [🤡👥📉 The Untalented Group Standing Behind Trump | Explainer](./the-untalented-group-standing-behind-trump-explainer.md)  
 - [🧏🎭📖 The Untold Story of Deaf Theater](./the-untold-story-of-deaf-theater.md)  
 - [👩🕵️‍♀️💻📉 The Woman at the Center of the Nvidia Spy Saga](./the-woman-at-the-center-of-the-nvidia-spy-saga.md)  
 - [🏠👩‍👧‍👦💸💰 The women who demanded wages for housework - Witness History, BBC World Service](./the-women-who-demanded-wages-for-housework-witness-history-bbc-world-service.md)  

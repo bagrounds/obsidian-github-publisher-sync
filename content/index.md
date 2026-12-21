@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-20T19:54:07-08:00
+updated: 2026-12-20T19:59:12-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -74,10 +74,10 @@ updated: 2026-12-20T19:54:07-08:00
 - [🔮🤖 The Age of AI](./books/the-age-of-ai.md)  
   
   
-## [📺 Videos](./videos/index.md) (986)  
+## [📺 Videos](./videos/index.md) (987)  
+- [🤡👥📉 The Untalented Group Standing Behind Trump | Explainer](./videos/the-untalented-group-standing-behind-trump-explainer.md)  
 - [📸🔴🇺🇸 A Poor Snapshot of Trump and a Red Line | Explainer](./videos/a-poor-snapshot-of-trump-and-a-red-line-explainer.md)  
 - [🗳️🗣️📅 Politics Chat, December 17, 2026](./videos/politics-chat-december-17-2026.md)  
-- [🤖🏛️🤷 Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show](./videos/obama-on-ai-the-filibuster-and-the-feeling-that-no-ones-in-control-the-ezra-klein-show.md)  
   
   
 ## [🌌 Topics](./topics/index.md) (91)  

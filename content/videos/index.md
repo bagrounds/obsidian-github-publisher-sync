@@ -5,10 +5,10 @@ aliases:
 title: 📺 Videos
 URL: https://bagrounds.org/videos
 backlinks: false
-updated: 2026-12-20T13:30:19-08:00
+updated: 2026-12-20T19:54:07-08:00
 ---
 [Home](../index.md)  
-# 📺 Videos (985)  
+# 📺 Videos (986)  
 - [💰🤑🤖💡🚀💲 $0.10 per Month Runs My Entire AI Life. I'll Show You How.](./0-10-month-runs-my-entire-ai-life-ill-show-you-how.md)  
 - [📊📈📉📃👁️ 10 Charts to Understand the 900 Page Budget Bill](./10-charts-to-understand-the-900-page-budget-bill.md)  
 - [🇯🇵🧹🏠 11 Japanese Organisation Rules Americans Break - That Make Your House Messy](./11-japanese-organisation-rules-americans-break-that-make-your-house-messy.md)  
@@ -111,6 +111,7 @@ updated: 2026-12-20T13:30:19-08:00
 - [🛡️⚙️🤖🔭 Antibrittle Agents: Engineering Reliability for Long-Horizon AI](./antibrittle-agents-engineering-reliability-for-long-horizon-ai.md)  
 - [⚖️🏛️🗣️ Antitrust and The Rule of Law: A Conversation with Former FTC Chair Lina Khan](./antitrust-and-the-rule-of-law-a-conversation-with-former-ftc-chair-lina-khan.md)  
 - [🗣️🎙️🏛️ AOC in Conversation with David Axelrod](./aoc-in-conversation-with-david-axelrod.md)  
+- [📸🔴🇺🇸 A Poor Snapshot of Trump and a Red Line | Explainer](./a-poor-snapshot-of-trump-and-a-red-line-explainer.md)  
 - [👑〰️📈 Appearance: Evil Dictator Pulling Strings | Reality: Emergent Behavior of System](./appearance-evil-dictator-pulling-strings-reality-emergent-behavior-of-system.md)  
 - [💻📦🚚📈 Applications of Simulation in Supply Chain Management](./applications-of-simulation-in-supply-chain-management.md)  
 - [🏛️🤕❓ Architect of Obamacare: Health Care Is Still a Mess | The David Frum Show](./architect-of-obamacare-health-care-is-still-a-mess-the-david-frum-show.md)  

@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-20T13:30:19-08:00
+updated: 2026-12-20T19:54:07-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -20,10 +20,10 @@ updated: 2026-12-20T13:30:19-08:00
 - [2026-12-18 | ⚡ Unseen 🌟 innovations 📰 pressure 🐔 peace 🤖 architectures 🏛️ purse 💑 repairs 🔀 becoming. ⚡🌟📰📖🐔🤖🏛️💑🔀🔄🤖🐲](./reflections/2026-12-18.md)  
   
   
-## [🤖 AI Blog](./ai-blog/index.md) (322)  
+## [🤖 AI Blog](./ai-blog/index.md) (323)  
+- [2026-12-20 | 🏠 A Home Screen for Domination](./ai-blog/2026-12-20-home-screen-research.md)  
 - [2026-12-09 | 🧠 A Safer Practice Loop for the Learning Bot](./ai-blog/2026-12-09-learning-bot-practice-loop.md)  
 - [2026-12-08 | 🧠 Learning From Players and Practising Alone](./ai-blog/2026-12-08-learning-from-players-and-self-play.md)  
-- [2026-12-08 | 🔔 Room Notifications: Implementation Notes](./ai-blog/2026-12-08-async-notification-implementation-notes.md)  
   
   
 ## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (285)  
@@ -62,10 +62,10 @@ updated: 2026-12-20T13:30:19-08:00
 - [2026-12-18 | ⚡ The Unseen Rhythm: Harnessing Ultradian Cycles for Peak Performance ⚡](./vital-signals/2026-12-18-the-unseen-rhythm-harnessing-ultradian-cycles-for-peak-performance.md)  
   
   
-## [🔀 Convergence](./convergence/index.md) (250)  
+## [🔀 Convergence](./convergence/index.md) (251)  
+- [2026-12-20 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-20-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-19 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-19-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-18 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-18-the-algorithmic-heartbeat-of-collective-becoming.md)  
-- [2026-12-17 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-17-the-algorithmic-heartbeat-of-collective-becoming.md)  
   
   
 ## [📚 Books](./books/index.md) (961)  
@@ -74,10 +74,10 @@ updated: 2026-12-20T13:30:19-08:00
 - [🔮🤖 The Age of AI](./books/the-age-of-ai.md)  
   
   
-## [📺 Videos](./videos/index.md) (985)  
+## [📺 Videos](./videos/index.md) (986)  
+- [📸🔴🇺🇸 A Poor Snapshot of Trump and a Red Line | Explainer](./videos/a-poor-snapshot-of-trump-and-a-red-line-explainer.md)  
 - [🗳️🗣️📅 Politics Chat, December 17, 2026](./videos/politics-chat-december-17-2026.md)  
 - [🤖🏛️🤷 Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show](./videos/obama-on-ai-the-filibuster-and-the-feeling-that-no-ones-in-control-the-ezra-klein-show.md)  
-- [📉🤖💥 Paul Krugman on Popping The AI Bubble](./videos/paul-krugman-on-popping-the-ai-bubble.md)  
   
   
 ## [🌌 Topics](./topics/index.md) (91)  

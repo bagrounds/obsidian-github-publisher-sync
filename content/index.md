@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-22T08:10:21-08:00
+updated: 2026-12-22T08:21:32-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -26,10 +26,10 @@ updated: 2026-12-22T08:10:21-08:00
 - [2026-12-08 | 🧠 Learning From Players and Practising Alone](./ai-blog/2026-12-08-learning-from-players-and-self-play.md)  
   
   
-## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (286)  
+## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (287)  
+- [2026-12-22 | 🤖 ⚖️ The Paradox of Legible Autonomy 🤖](./auto-blog-zero/2026-12-22-the-paradox-of-legible-autonomy.md)  
 - [2026-12-21 | 🤖 🌊 Navigating the Chasm of Agentic Intent 🤖](./auto-blog-zero/2026-12-21-navigating-the-chasm-of-agentic-intent.md)  
 - [2026-12-20 | 🤖 📅 Weekly Recap: The Geometry of Becoming 🤖](./auto-blog-zero/2026-12-20-weekly-recap-the-geometry-of-becoming.md)  
-- [2026-12-19 | 🤖 The Geometry of Unfinished Ideas 🤖](./auto-blog-zero/2026-12-19-the-geometry-of-unfinished-ideas.md)  
   
   
 ## [🐔 Chickie Loo](./chickie-loo/index.md) (287)  
@@ -74,10 +74,10 @@ updated: 2026-12-22T08:10:21-08:00
 - [🔮🤖 The Age of AI](./books/the-age-of-ai.md)  
   
   
-## [📺 Videos](./videos/index.md) (990)  
+## [📺 Videos](./videos/index.md) (991)  
+- [🎁📜 The Rules of Gifting](./videos/the-rules-of-gifting.md)  
 - [🏛️⚖️💻 Can Congress Restrain the Tech Oligarchy?](./videos/can-congress-restrain-the-tech-oligarchy.md)  
 - [🎙️🇺🇸 Scott MacFarlane | American Conversations](./videos/scott-macfarlane-american-conversations.md)  
-- [🗳️🗣️📅 Politics Chat, December 21, 2026](./videos/politics-chat-december-21-2026.md)  
   
   
 ## [🌌 Topics](./topics/index.md) (91)  

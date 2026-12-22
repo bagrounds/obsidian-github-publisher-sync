@@ -9,6 +9,10 @@ Platform:
 Channel: Heather Cox Richardson
 tags:
 youtube: https://youtu.be/WKfW0BYH-fQ
+link_analysis_model: gemini-3.1-flash-lite-preview
+link_analysis_version: "2"
+link_analysis_time: 2026-12-20T00:00:00Z
+force_analyze_links: false
 ---
 [Home](../index.md) > [Videos](./index.md) | [🏛️🇺🇸📖 Heather Cox Richardson](../people/heather-cox-richardson.md)  
 # 📸🔴🇺🇸 A Poor Snapshot of Trump and a Red Line | Explainer  
@@ -53,7 +57,7 @@ youtube: https://youtu.be/WKfW0BYH-fQ
   
 ### ↔️ Similar  
   
-* 📚 Diplomacy by Henry Kissinger examines how great powers manage coalitions, balance of power, and multilateral order.  
+* 📚 [🤝🌍 Diplomacy](../books/diplomacy.md) by Henry Kissinger examines how great powers manage coalitions, balance of power, and multilateral order.  
 * 📉 The End of the World Is Just the Beginning by Peter Zeihan analyzes how retreating from global trade networks and alliances reshapes economics and security.  
   
 ### 🆚 Contrasting  

@@ -9,6 +9,10 @@ Platform:
 Channel: Heather Cox Richardson
 tags:
 youtube: https://youtu.be/yY4vFNzUh8Q
+link_analysis_model: gemini-3.1-flash-lite-preview
+link_analysis_version: "2"
+link_analysis_time: 2026-12-20T00:00:00Z
+force_analyze_links: false
 ---
 [Home](../index.md) > [Videos](./index.md) | [🏛️🇺🇸📖 Heather Cox Richardson](../people/heather-cox-richardson.md)  
 # 🤡👥📉 The Untalented Group Standing Behind Trump | Explainer  
@@ -49,7 +53,7 @@ youtube: https://youtu.be/yY4vFNzUh8Q
   
 ### ↔️ Similar  
   
-* 📖 Strongmen by Ruth Ben-Ghiat examines how authoritarian leaders cultivate personal loyalty, weaken democratic institutions, and use propaganda to cling to power.  
+* 📖 [🇮🇹🇩🇪🇱🇾🇷🇺🇺🇸 Strongmen: Mussolini to the Present](../books/strongmen.md) by Ruth Ben-Ghiat examines how authoritarian leaders cultivate personal loyalty, weaken democratic institutions, and use propaganda to cling to power.  
 * 📉 How Democracies Die by Steven Levitsky and Daniel Ziblatt analyzes how elected leaders erode democratic norms while party insiders enable them out of fear of losing political influence.  
   
 ### 🆚 Contrasting  

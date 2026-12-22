@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-21T20:15:34-08:00
+updated: 2026-12-21T21:10:42-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -74,10 +74,10 @@ updated: 2026-12-21T20:15:34-08:00
 - [🔮🤖 The Age of AI](./books/the-age-of-ai.md)  
   
   
-## [📺 Videos](./videos/index.md) (988)  
+## [📺 Videos](./videos/index.md) (990)  
+- [🏛️⚖️💻 Can Congress Restrain the Tech Oligarchy?](./videos/can-congress-restrain-the-tech-oligarchy.md)  
+- [🎙️🇺🇸 Scott MacFarlane | American Conversations](./videos/scott-macfarlane-american-conversations.md)  
 - [🗳️🗣️📅 Politics Chat, December 21, 2026](./videos/politics-chat-december-21-2026.md)  
-- [🤡👥📉 The Untalented Group Standing Behind Trump | Explainer](./videos/the-untalented-group-standing-behind-trump-explainer.md)  
-- [📸🔴🇺🇸 A Poor Snapshot of Trump and a Red Line | Explainer](./videos/a-poor-snapshot-of-trump-and-a-red-line-explainer.md)  
   
   
 ## [🌌 Topics](./topics/index.md) (91)  

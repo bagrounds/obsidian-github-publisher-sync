@@ -5,10 +5,10 @@ aliases:
 title: 📺 Videos
 URL: https://bagrounds.org/videos
 backlinks: false
-updated: 2026-12-21T20:15:34-08:00
+updated: 2026-12-21T21:10:42-08:00
 ---
 [Home](../index.md)  
-# 📺 Videos (988)  
+# 📺 Videos (990)  
 - [💰🤑🤖💡🚀💲 $0.10 per Month Runs My Entire AI Life. I'll Show You How.](./0-10-month-runs-my-entire-ai-life-ill-show-you-how.md)  
 - [📊📈📉📃👁️ 10 Charts to Understand the 900 Page Budget Bill](./10-charts-to-understand-the-900-page-budget-bill.md)  
 - [🇯🇵🧹🏠 11 Japanese Organisation Rules Americans Break - That Make Your House Messy](./11-japanese-organisation-rules-americans-break-that-make-your-house-messy.md)  
@@ -164,6 +164,7 @@ updated: 2026-12-21T20:15:34-08:00
 - [🛠️🧬✨ Build your own self evolving dev tools an make yourself unique - Steve Sanderson - NDC Oslo 2026](./build-your-own-self-evolving-dev-tools-an-make-yourself-unique-steve-sanderson-ndc-oslo-2026.md)  
 - [📒 Bullet Journal](./bullet-journal.md)  
 - [🇺🇸💔🩹❓ Can a divided America heal? | Jonathan Haidt](./can-a-divided-america-heal-jonathan-haidt.md)  
+- [🏛️⚖️💻 Can Congress Restrain the Tech Oligarchy?](./can-congress-restrain-the-tech-oligarchy.md)  
 - [🧬🤖❓ Can We Build a Human? – A Question of Science with Professor Brian Cox](./can-we-build-a-human-a-question-of-science-with-professor-brian-cox.md)  
 - [🍏🥕🔬🤔❓🤔 Can We Trust The Science Of Nutrition? – A Question of Science with Brian Cox](./can-we-trust-the-science-of-nutrition-a-question-of-science-with-brian-cox.md)  
 - [🤖📈 💯📊 👩‍💻👨‍💻 Can you prove AI ROI in Software Eng? (Stanford 120k Devs Study) – Yegor Denisov-Blanch, Stanford](./can-you-prove-ai-roi-in-software-eng-stanford-120k-devs-study-yegor-denisov-blanch-stanford.md)  
@@ -618,6 +619,7 @@ updated: 2026-12-21T20:15:34-08:00
 - [Scientists sound alarm on Trump administration's dismantling of research funding](./scientists-sound-alarm-on-trump-administrations-dismantling-of-research-funding.md)  
 - [💰🚫💻📈 Scott Galloway Is Calling for a Big Tech Boycott - Here’s Why | Amanpour and Company](./scott-galloway-is-calling-for-a-big-tech-boycott-heres-why-amanpour-and-company.md)  
 - [💸📉🇺🇸 Scott Galloway: Why I'm selling my American stocks](./scott-galloway-why-im-selling-my-american-stocks.md)  
+- [🎙️🇺🇸 Scott MacFarlane | American Conversations](./scott-macfarlane-american-conversations.md)  
 - [👨‍🦳🆚💰 Senator Bernie Sanders on Fighting the Billionaires](./senator-bernie-sanders-on-fighting-the-billionaires.md)  
 - [🇺🇸🗣️👑 Senator Slotkin Delivers Speech on Trump's Authoritarian Playbook](./senator-slotkin-delivers-speech-on-trumps-authoritarian-playbook.md)  
 - [🚫👑⚡✊ Sen. Bernie Sanders - Harnessing Energy From «No Kings» Rally to «Fight Oligarchy» | The Daily Show](./sen-bernie-sanders-harnessing-energy-from-no-kings-rally-to-fight-oligarchy-the-daily-show.md)  

@@ -5,11 +5,12 @@ aliases:
 title: 🪞 Reflections
 URL: https://bagrounds.org/reflections
 backlinks: false
-updated: 2026-12-21T21:10:42-08:00
+updated: 2026-12-22T08:21:32-08:00
 ---
 [Home](../index.md)  
-# 🪞 Reflections (767)  
-- [2026-12-21](./2026-12-21.md)  
+# 🪞 Reflections (768)  
+- [2026-12-22](./2026-12-22.md)  
+- [2026-12-21 | 🗳️ Politics 🗣️ restrains 🏛️ congressional 🌟 progress, 📰 architecting 🐔 belonging 🤖 bridging 💑 public 🔀 becoming. 📺⚡🌟📰📖🐔🤖🏛️💑🔀🔄🤖🐲](./2026-12-21.md)  
 - [2026-12-20 | 📸 Poor 📱 screen 💻 embedded ⚡ circuit 🌟 of 📰 algorithmic 🐔 reflections 🤖 becoming 🏛️ public 💑 reflections 🔀 heartbeat 📺🤖🙏🐙⚡🌟📰📖🐔🏛️💑🔀🔄🤖🐲](./2026-12-20.md)  
 - [2026-12-19 | 🗳️ Politics ⚡ pulses 🌟 across 📰 pressure's 🐔 quiet 🤖 geometry, 🏛️ investing 💑 Sunday's 🔀 heartbeat. 📺⚡🌟📰📖🐔🤖🏛️💑🔀🔄🤖🐲](./2026-12-19.md)  
 - [2026-12-18 | ⚡ Unseen 🌟 innovations 📰 pressure 🐔 peace 🤖 architectures 🏛️ purse 💑 repairs 🔀 becoming. ⚡🌟📰📖🐔🤖🏛️💑🔀🔄🤖🐲](./2026-12-18.md)  

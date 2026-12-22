@@ -5,11 +5,12 @@ aliases:
 title: 🐔 Chickie Loo
 URL: https://bagrounds.org/chickie-loo
 backlinks: false
-updated: 2026-12-21T21:10:42-08:00
+updated: 2026-12-22T08:21:32-08:00
 ---
 [Home](../index.md)  
-# 🐔 Chickie Loo (286)  
+# 🐔 Chickie Loo (287)  
 - [🐔 Chickie Loo — AGENTS.md](./AGENTS.md)  
+- [2026-12-22 | 🐔 🌲 A Seat at the Christmas Table 🐔](./2026-12-22-a-seat-at-the-christmas-table.md)  
 - [2026-12-21 | 🐔 🏡 The Beautiful Harvest of Belonging 🐔](./2026-12-21-the-beautiful-harvest-of-belonging.md)  
 - [2026-12-20 | 🐔 ☀️ A Sunday of Renewal and Reflections 🐔](./2026-12-20-a-sunday-of-renewal-and-reflections.md)  
 - [2026-12-19 | 🐔 🕯️ A Quiet Saturday Sanctuary 🐔](./2026-12-19-a-quiet-saturday-sanctuary.md)  

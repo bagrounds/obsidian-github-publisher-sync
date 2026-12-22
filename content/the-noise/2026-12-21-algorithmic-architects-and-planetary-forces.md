@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-21T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-12-20-planetary-forces-and-algorithmic-architects.md)  
+[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-12-20-planetary-forces-and-algorithmic-architects.md) [⏭️](./2026-12-22-shifting-tides-of-control.md)  
 # 2026-12-21 | 📰 Algorithmic Architects and Planetary Forces 📰  
 ![the-noise-2026-12-21-algorithmic-architects-and-planetary-forces](../the-noise-2026-12-21-algorithmic-architects-and-planetary-forces.jpg)  
   

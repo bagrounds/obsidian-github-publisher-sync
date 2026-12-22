@@ -13,6 +13,7 @@ link_analysis_version: "2"
 image_date: 2026-05-16T14:37:02Z
 image_model: "@cf/black-forest-labs/flux-1-schnell"
 image_prompt: A central, glowing digital node representing the Manager Agent sits at the heart of an intricate, translucent network. From this node, luminous golden threads extend outward, connecting to a diverse cluster of human silhouettes and glowing geometric AI icons. The scene is set against a deep navy blue, tech-inspired background with subtle, shifting graph patterns and faint grid lines. The composition emphasizes a balanced, collaborative ecosystem where the central agent orchestrates the flow of data and tasks between the human and artificial entities. The lighting is soft but precise, highlighting the connections as pathways of information, suggesting a complex, multi-objective workflow being managed in real-time.
+updated: 2026-12-21T08:23:49
 ---
 [Home](../index.md) > [Articles](./index.md)  
 # [🧑‍🤝‍🧑🤖🧠 Orchestrating Human AI Teams: The Manager Agent as a Unifying Research Challenge](https://arxiv.org/pdf/2510.02557)  
@@ -58,4 +59,12 @@ image_prompt: A central, glowing digital node representing the Manager Agent sit
   
 ### 🎨 Creatively Related  
 * 🔨 The AI-Assisted Project Management Framework: A Guide for Ethical, Efficient and Effective Human-AI Collaboration in Projects by Emanuela Giangregorio. This book provides a practical, structured framework, including templates for integrating AI ethically into project lifecycles, offering a ready-to-use governance perspective.  
-* 🔮 Artificial Intelligence and Project Management by Tadeusz A. Grzeszczyk. This resource explores the theoretical and practical intersection of AI across all phases of project management, providing a broad, integrated approach to knowledge-based evaluation and decision-making.
+* 🔮 Artificial Intelligence and Project Management by Tadeusz A. Grzeszczyk. This resource explores the theoretical and practical intersection of AI across all phases of project management, providing a broad, integrated approach to knowledge-based evaluation and decision-making.  
+  
+## 🦋 Bluesky    
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:i4yli6h7x2uoj7acxunww2fc/app.bsky.feed.post/3n564dt7bfv27" data-bluesky-cid="bafyreibavygcm2i7i76jeijpi57rknscss7jrmd4i5scjcnrdta7odlzau"><p>🧑‍🤝‍🧑🤖🧠 Orchestrating Human AI Teams: The Manager Agent as a Unifying Research Challenge  
+  
+#AI Q: 🤖 Trust AI boss?  
+  
+🎲 Game Theory | 📈 Project Management | ⚖️ Algorithmic Governance | 🧩  
+https://bagrounds.org/articles/orchestrating-human-ai-teams-the-manager-agent-as-a-unifying-research-challenge</p>&mdash; <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc?ref_src=embed">Bryan Grounds (@bagrounds.bsky.social)</a> <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc/post/3n564dt7bfv27?ref_src=embed">2026-12-21T08:23:45.000Z</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>

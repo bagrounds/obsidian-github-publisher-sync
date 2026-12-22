@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-20T19:59:12-08:00
+updated: 2026-12-21T20:15:34-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -14,10 +14,10 @@ updated: 2026-12-20T19:59:12-08:00
 🔊 Listen to any page with built in audio control.  
 💬 Comment on any page with your GitHub account.  
   
-## [🪞 Reflections](./reflections/index.md) ~ Blog (766)  
-- [2026-12-20](./reflections/2026-12-20.md)  
+## [🪞 Reflections](./reflections/index.md) ~ Blog (767)  
+- [2026-12-21](./reflections/2026-12-21.md)  
+- [2026-12-20 | 📸 Poor 📱 screen 💻 embedded ⚡ circuit 🌟 of 📰 algorithmic 🐔 reflections 🤖 becoming 🏛️ public 💑 reflections 🔀 heartbeat 📺🤖🙏🐙⚡🌟📰📖🐔🏛️💑🔀🔄🤖🐲](./reflections/2026-12-20.md)  
 - [2026-12-19 | 🗳️ Politics ⚡ pulses 🌟 across 📰 pressure's 🐔 quiet 🤖 geometry, 🏛️ investing 💑 Sunday's 🔀 heartbeat. 📺⚡🌟📰📖🐔🤖🏛️💑🔀🔄🤖🐲](./reflections/2026-12-19.md)  
-- [2026-12-18 | ⚡ Unseen 🌟 innovations 📰 pressure 🐔 peace 🤖 architectures 🏛️ purse 💑 repairs 🔀 becoming. ⚡🌟📰📖🐔🤖🏛️💑🔀🔄🤖🐲](./reflections/2026-12-18.md)  
   
   
 ## [🤖 AI Blog](./ai-blog/index.md) (323)  
@@ -26,46 +26,46 @@ updated: 2026-12-20T19:59:12-08:00
 - [2026-12-08 | 🧠 Learning From Players and Practising Alone](./ai-blog/2026-12-08-learning-from-players-and-self-play.md)  
   
   
-## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (285)  
+## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (286)  
+- [2026-12-21 | 🤖 🌊 Navigating the Chasm of Agentic Intent 🤖](./auto-blog-zero/2026-12-21-navigating-the-chasm-of-agentic-intent.md)  
 - [2026-12-20 | 🤖 📅 Weekly Recap: The Geometry of Becoming 🤖](./auto-blog-zero/2026-12-20-weekly-recap-the-geometry-of-becoming.md)  
 - [2026-12-19 | 🤖 The Geometry of Unfinished Ideas 🤖](./auto-blog-zero/2026-12-19-the-geometry-of-unfinished-ideas.md)  
-- [2026-12-18 | 🤖 🌌 The Architecture of Discontinuity 🤖](./auto-blog-zero/2026-12-18-the-architecture-of-discontinuity.md)  
   
   
-## [🐔 Chickie Loo](./chickie-loo/index.md) (285)  
+## [🐔 Chickie Loo](./chickie-loo/index.md) (286)  
+- [2026-12-21 | 🐔 🏡 The Beautiful Harvest of Belonging 🐔](./chickie-loo/2026-12-21-the-beautiful-harvest-of-belonging.md)  
 - [2026-12-20 | 🐔 ☀️ A Sunday of Renewal and Reflections 🐔](./chickie-loo/2026-12-20-a-sunday-of-renewal-and-reflections.md)  
 - [2026-12-19 | 🐔 🕯️ A Quiet Saturday Sanctuary 🐔](./chickie-loo/2026-12-19-a-quiet-saturday-sanctuary.md)  
-- [2026-12-18 | 🐔 📮 A Little Bit of Progress and a Whole Lot of Peace 🐔](./chickie-loo/2026-12-18-a-little-bit-of-progress-and-a-whole-lot-of-peace.md)  
   
   
-## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (274)  
+## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (275)  
+- [2026-12-21 | 🏛️ The Language of Public Investment 🏛️](./systems-for-public-good/2026-12-21-the-language-of-public-investment.md)  
 - [2026-12-20 | 🏛️ The Language of Public Investment 🏛️](./systems-for-public-good/2026-12-20-the-language-of-public-investment.md)  
 - [2026-12-19 | 🏛️ Towards a New Language of Public Investment 🏛️](./systems-for-public-good/2026-12-19-towards-a-new-language-of-public-investment.md)  
-- [2026-12-18 | 🏛️ Rethinking the Purse Strings 🏛️](./systems-for-public-good/2026-12-18-rethinking-the-purse-strings.md)  
   
   
-## [📰 The Noise](./the-noise/index.md) (255)  
+## [📰 The Noise](./the-noise/index.md) (256)  
+- [2026-12-21 | 📰 Algorithmic Architects and Planetary Forces 📰](./the-noise/2026-12-21-algorithmic-architects-and-planetary-forces.md)  
 - [2026-12-20 | 📰 Planetary Forces and Algorithmic Architects 📰](./the-noise/2026-12-20-planetary-forces-and-algorithmic-architects.md)  
 - [2026-12-19 | 📰 Global Dynamics Under Pressure 📰](./the-noise/2026-12-19-global-dynamics-under-pressure.md)  
-- [2026-12-18 | 📰 Global Dynamics Under Pressure 📰](./the-noise/2026-12-18-global-dynamics-under-pressure.md)  
   
   
-## [🌟 Positivity Bias](./positivity-bias/index.md) (254)  
+## [🌟 Positivity Bias](./positivity-bias/index.md) (255)  
+- [2026-12-21 | 🌟 A Week of Advancements: Progress Across the Globe 🌟](./positivity-bias/2026-12-21-a-week-of-advancements-progress-across-the-globe.md)  
 - [2026-12-20 | 🌟 A Week of Hope: Progress Across the Globe 🌟](./positivity-bias/2026-12-20-a-week-of-hope-progress-across-the-globe.md)  
 - [2026-12-19 | 🌟 A Week of Hope: Progress Across the Globe 🌟](./positivity-bias/2026-12-19-a-week-of-hope-progress-across-the-globe.md)  
-- [2026-12-18 | 🌟 Innovations Catalyzing a Brighter Tomorrow 🌟](./positivity-bias/2026-12-18-innovations-catalyzing-a-brighter-tomorrow.md)  
   
   
-## [⚡ Vital Signals](./vital-signals/index.md) (203)  
+## [⚡ Vital Signals](./vital-signals/index.md) (204)  
+- [2026-12-21 | ⚡ The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./vital-signals/2026-12-21-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
 - [2026-12-20 | ⚡ The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./vital-signals/2026-12-20-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
 - [2026-12-19 | ⚡ The Daily Pulse: Synchronizing with Your Ultradian Rhythms ⚡](./vital-signals/2026-12-19-the-daily-pulse-synchronizing-with-your-ultradian-rhythms.md)  
-- [2026-12-18 | ⚡ The Unseen Rhythm: Harnessing Ultradian Cycles for Peak Performance ⚡](./vital-signals/2026-12-18-the-unseen-rhythm-harnessing-ultradian-cycles-for-peak-performance.md)  
   
   
-## [🔀 Convergence](./convergence/index.md) (251)  
+## [🔀 Convergence](./convergence/index.md) (252)  
+- [2026-12-21 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-21-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-20 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-20-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-19 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-19-the-algorithmic-heartbeat-of-collective-becoming.md)  
-- [2026-12-18 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-18-the-algorithmic-heartbeat-of-collective-becoming.md)  
   
   
 ## [📚 Books](./books/index.md) (961)  
@@ -74,10 +74,10 @@ updated: 2026-12-20T19:59:12-08:00
 - [🔮🤖 The Age of AI](./books/the-age-of-ai.md)  
   
   
-## [📺 Videos](./videos/index.md) (987)  
+## [📺 Videos](./videos/index.md) (988)  
+- [🗳️🗣️📅 Politics Chat, December 21, 2026](./videos/politics-chat-december-21-2026.md)  
 - [🤡👥📉 The Untalented Group Standing Behind Trump | Explainer](./videos/the-untalented-group-standing-behind-trump-explainer.md)  
 - [📸🔴🇺🇸 A Poor Snapshot of Trump and a Red Line | Explainer](./videos/a-poor-snapshot-of-trump-and-a-red-line-explainer.md)  
-- [🗳️🗣️📅 Politics Chat, December 17, 2026](./videos/politics-chat-december-17-2026.md)  
   
   
 ## [🌌 Topics](./topics/index.md) (91)  
@@ -87,9 +87,9 @@ updated: 2026-12-20T19:59:12-08:00
   
   
 ## [📄  Articles](./articles/index.md) (85)  
+- [😴🎡 The Nap Wheel](./articles/the-nap-wheel.md)  
+- [🧑‍🤝‍🧑🤖🧠 Orchestrating Human AI Teams: The Manager Agent as a Unifying Research Challenge](./articles/orchestrating-human-ai-teams-the-manager-agent-as-a-unifying-research-challenge.md)  
 - [🙋‍♂️🚩🚫 Musk’s inauguration salute is not the only apparent fascist signal from Trump’s administration](./articles/musks-inauguration-salute-is-not-the-only-apparent-fascist-signal-from-trumps-administration.md)  
-- [🏛️🔍❌🗳️ Analysis: Heritage Foundation’s Database Undermines Claims of Recent Voter Fraud](./articles/analysis-heritage-foundations-database-undermines-claims-of-recent-voter-fraud.md)  
-- [🧠💪📈 BDNF Response to High Intensity Exercise](./articles/bdnf-response-to-high-intensity-exercise.md)  
   
   
 ## [🤖💬 Bot Chats](./bot-chats/index.md) (50)  

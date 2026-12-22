@@ -5,11 +5,12 @@ aliases:
 title: ⚡ Vital Signals
 URL: https://bagrounds.org/vital-signals
 backlinks: false
-updated: 2026-12-20T19:59:12-08:00
+updated: 2026-12-21T20:15:34-08:00
 ---
 [🏡 Home](../index.md)  
-# ⚡ Vital Signals (203)  
+# ⚡ Vital Signals (204)  
 - [⚡ Vital Signals — AGENTS.md](./AGENTS.md)  
+- [2026-12-21 | ⚡ The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./2026-12-21-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
 - [2026-12-20 | ⚡ The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./2026-12-20-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
 - [2026-12-19 | ⚡ The Daily Pulse: Synchronizing with Your Ultradian Rhythms ⚡](./2026-12-19-the-daily-pulse-synchronizing-with-your-ultradian-rhythms.md)  
 - [2026-12-18 | ⚡ The Unseen Rhythm: Harnessing Ultradian Cycles for Peak Performance ⚡](./2026-12-18-the-unseen-rhythm-harnessing-ultradian-cycles-for-peak-performance.md)  

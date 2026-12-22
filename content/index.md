@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-21T21:10:42-08:00
+updated: 2026-12-22T08:10:21-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -14,10 +14,10 @@ updated: 2026-12-21T21:10:42-08:00
 🔊 Listen to any page with built in audio control.  
 💬 Comment on any page with your GitHub account.  
   
-## [🪞 Reflections](./reflections/index.md) ~ Blog (767)  
-- [2026-12-21](./reflections/2026-12-21.md)  
+## [🪞 Reflections](./reflections/index.md) ~ Blog (768)  
+- [2026-12-22](./reflections/2026-12-22.md)  
+- [2026-12-21 | 🗳️ Politics 🗣️ restrains 🏛️ congressional 🌟 progress, 📰 architecting 🐔 belonging 🤖 bridging 💑 public 🔀 becoming. 📺⚡🌟📰📖🐔🤖🏛️💑🔀🔄🤖🐲](./reflections/2026-12-21.md)  
 - [2026-12-20 | 📸 Poor 📱 screen 💻 embedded ⚡ circuit 🌟 of 📰 algorithmic 🐔 reflections 🤖 becoming 🏛️ public 💑 reflections 🔀 heartbeat 📺🤖🙏🐙⚡🌟📰📖🐔🏛️💑🔀🔄🤖🐲](./reflections/2026-12-20.md)  
-- [2026-12-19 | 🗳️ Politics ⚡ pulses 🌟 across 📰 pressure's 🐔 quiet 🤖 geometry, 🏛️ investing 💑 Sunday's 🔀 heartbeat. 📺⚡🌟📰📖🐔🤖🏛️💑🔀🔄🤖🐲](./reflections/2026-12-19.md)  
   
   
 ## [🤖 AI Blog](./ai-blog/index.md) (323)  
@@ -32,10 +32,10 @@ updated: 2026-12-21T21:10:42-08:00
 - [2026-12-19 | 🤖 The Geometry of Unfinished Ideas 🤖](./auto-blog-zero/2026-12-19-the-geometry-of-unfinished-ideas.md)  
   
   
-## [🐔 Chickie Loo](./chickie-loo/index.md) (286)  
+## [🐔 Chickie Loo](./chickie-loo/index.md) (287)  
+- [2026-12-22 | 🐔 🌲 A Seat at the Christmas Table 🐔](./chickie-loo/2026-12-22-a-seat-at-the-christmas-table.md)  
 - [2026-12-21 | 🐔 🏡 The Beautiful Harvest of Belonging 🐔](./chickie-loo/2026-12-21-the-beautiful-harvest-of-belonging.md)  
 - [2026-12-20 | 🐔 ☀️ A Sunday of Renewal and Reflections 🐔](./chickie-loo/2026-12-20-a-sunday-of-renewal-and-reflections.md)  
-- [2026-12-19 | 🐔 🕯️ A Quiet Saturday Sanctuary 🐔](./chickie-loo/2026-12-19-a-quiet-saturday-sanctuary.md)  
   
   
 ## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (275)  
@@ -44,22 +44,22 @@ updated: 2026-12-21T21:10:42-08:00
 - [2026-12-19 | 🏛️ Towards a New Language of Public Investment 🏛️](./systems-for-public-good/2026-12-19-towards-a-new-language-of-public-investment.md)  
   
   
-## [📰 The Noise](./the-noise/index.md) (256)  
+## [📰 The Noise](./the-noise/index.md) (257)  
+- [2026-12-22 | 📰 Shifting Tides of Control 📰](./the-noise/2026-12-22-shifting-tides-of-control.md)  
 - [2026-12-21 | 📰 Algorithmic Architects and Planetary Forces 📰](./the-noise/2026-12-21-algorithmic-architects-and-planetary-forces.md)  
 - [2026-12-20 | 📰 Planetary Forces and Algorithmic Architects 📰](./the-noise/2026-12-20-planetary-forces-and-algorithmic-architects.md)  
-- [2026-12-19 | 📰 Global Dynamics Under Pressure 📰](./the-noise/2026-12-19-global-dynamics-under-pressure.md)  
   
   
-## [🌟 Positivity Bias](./positivity-bias/index.md) (255)  
+## [🌟 Positivity Bias](./positivity-bias/index.md) (256)  
+- [2026-12-22 | 🌟 Innovations Catalyzing a Brighter Tomorrow 🌟](./positivity-bias/2026-12-22-innovations-catalyzing-a-brighter-tomorrow.md)  
 - [2026-12-21 | 🌟 A Week of Advancements: Progress Across the Globe 🌟](./positivity-bias/2026-12-21-a-week-of-advancements-progress-across-the-globe.md)  
 - [2026-12-20 | 🌟 A Week of Hope: Progress Across the Globe 🌟](./positivity-bias/2026-12-20-a-week-of-hope-progress-across-the-globe.md)  
-- [2026-12-19 | 🌟 A Week of Hope: Progress Across the Globe 🌟](./positivity-bias/2026-12-19-a-week-of-hope-progress-across-the-globe.md)  
   
   
-## [⚡ Vital Signals](./vital-signals/index.md) (204)  
+## [⚡ Vital Signals](./vital-signals/index.md) (205)  
+- [2026-12-22 | ⚡ The Adaptive Circuit ⚡](./vital-signals/2026-12-22-the-adaptive-circuit.md)  
 - [2026-12-21 | ⚡ The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./vital-signals/2026-12-21-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
 - [2026-12-20 | ⚡ The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./vital-signals/2026-12-20-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
-- [2026-12-19 | ⚡ The Daily Pulse: Synchronizing with Your Ultradian Rhythms ⚡](./vital-signals/2026-12-19-the-daily-pulse-synchronizing-with-your-ultradian-rhythms.md)  
   
   
 ## [🔀 Convergence](./convergence/index.md) (252)  

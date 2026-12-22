@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-21T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-20-a-sunday-of-renewal-and-reflections.md)  
+[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-20-a-sunday-of-renewal-and-reflections.md) [⏭️](./2026-12-22-a-seat-at-the-christmas-table.md)  
 # 2026-12-21 | 🐔 🏡 The Beautiful Harvest of Belonging 🐔  
 ![chickie-loo-2026-12-21-the-beautiful-harvest-of-belonging](../chickie-loo-2026-12-21-the-beautiful-harvest-of-belonging.jpg)  
   

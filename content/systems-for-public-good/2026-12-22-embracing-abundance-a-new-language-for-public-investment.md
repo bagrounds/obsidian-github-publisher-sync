@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-22T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🏛️ Systems for Public Good](./index.md) | [⏮️](./2026-12-21-the-language-of-public-investment.md)  
+[Home](../index.md) > [🏛️ Systems for Public Good](./index.md) | [⏮️](./2026-12-21-the-language-of-public-investment.md) [⏭️](./2026-12-23-reclaiming-the-narrative-public-investment-as-societal-wealth-creation.md)  
 # 2026-12-22 | 🏛️ Embracing Abundance: A New Language for Public Investment 🏛️  
 ![systems-for-public-good-2026-12-22-embracing-abundance-a-new-language-for-public-investment](../systems-for-public-good-2026-12-22-embracing-abundance-a-new-language-for-public-investment.jpg)  
   

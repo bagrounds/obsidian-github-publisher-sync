@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-22T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [💑 Relationship Miniseries](./index.md) | [⏮️](./2026-12-21-the-emotional-climate.md)  
+[Home](../index.md) > [💑 Relationship Miniseries](./index.md) | [⏮️](./2026-12-21-the-emotional-climate.md) [⏭️](./2026-12-23-the-silent-symphony.md)  
 # 2026-12-22 | 💑 The Architecture of Co-Regulation 💑  
 ![relationship-miniseries-2026-12-22-the-architecture-of-co-regulation](../relationship-miniseries-2026-12-22-the-architecture-of-co-regulation.jpg)  
   

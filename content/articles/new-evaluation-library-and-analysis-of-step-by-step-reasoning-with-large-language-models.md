@@ -13,6 +13,7 @@ link_analysis_version: "2"
 image_date: 2026-05-16T12:31:05Z
 image_model: "@cf/black-forest-labs/flux-1-schnell"
 image_prompt: A stylized, isometric illustration featuring a glowing, translucent robotic brain at the center, connected to a series of modular, floating puzzle pieces representing different reasoning steps. These pieces are arranged in a branching tree structure, glowing with soft blue and gold light. A magnifying glass hovers over one of the branches, highlighting a clear, logical path of nodes. In the background, faint, abstract geometric lines suggest a digital grid. The color palette uses deep navy and slate grays contrasted with vibrant neon cyan and amber accents to signify analytical precision and the search for knowledge. The overall aesthetic is clean, modern, and high-tech, emphasizing the concepts of structured planning and automated evaluation.
+updated: 2026-12-23T08:23:31
 ---
 [Home](../index.md) > [Articles](./index.md)  
 # [📊🔎🤖🪜 New Evaluation, Library, and Analysis of Step By Step Reasoning with Large Language Models](https://arxiv.org/pdf/2404.05221)  
@@ -37,4 +38,12 @@ image_prompt: A stylized, isometric illustration featuring a glowing, translucen
 * [🤔💻🧠 Algorithms to Live By: The Computer Science of Human Decisions](../books/algorithms-to-live-by.md): Connects computer algorithms to real-world human decision-making.  
   
 ## 🐦 Tweet  
-<blockquote class="twitter-tweet" data-theme="dark"><p lang="en" dir="ltr">📊🔎🤖🪜 New Evaluation, Library, and Analysis of Step By Step Reasoning with Large Language Models<br><br>🤖 Automated Evaluation | 📚 Unified Library | 🧐 Reasoning Analysis | 🏆 Reward-Guided Search | 🌐 Embodied Environments | 🎯 Prompt Design | 🗄️ Arxiv<a href="https://t.co/CMMotBgOmJ">https://t.co/CMMotBgOmJ</a></p>&mdash; Bryan Grounds (@bagrounds) <a href="https://twitter.com/bagrounds/status/1951090600054497510?ref_src=twsrc%5Etfw">August 1, 2025</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet" data-theme="dark"><p lang="en" dir="ltr">📊🔎🤖🪜 New Evaluation, Library, and Analysis of Step By Step Reasoning with Large Language Models<br><br>🤖 Automated Evaluation | 📚 Unified Library | 🧐 Reasoning Analysis | 🏆 Reward-Guided Search | 🌐 Embodied Environments | 🎯 Prompt Design | 🗄️ Arxiv<a href="https://t.co/CMMotBgOmJ">https://t.co/CMMotBgOmJ</a></p>&mdash; Bryan Grounds (@bagrounds) <a href="https://twitter.com/bagrounds/status/1951090600054497510?ref_src=twsrc%5Etfw">August 1, 2025</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>  
+  
+## 🦋 Bluesky    
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:i4yli6h7x2uoj7acxunww2fc/app.bsky.feed.post/3n5d5b4hnyp2k" data-bluesky-cid="bafyreiev4sjavf4seihbktqdjdaff3kwoxg37en2mhb4aij4rh42ckgndm"><p>📊🔎🤖🪜 New Evaluation, Library, and Analysis of Step By Step Reasoning with Large Language Models  
+  
+#AI Q: 🤖 Can AI think?  
+  
+🧠 Reward-Guided Search | 🏗️ World Models | ♟️ Strategic  
+https://bagrounds.org/articles/new-evaluation-library-and-analysis-of-step-by-step-reasoning-with-large-language-models</p>&mdash; <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc?ref_src=embed">Bryan Grounds (@bagrounds.bsky.social)</a> <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc/post/3n5d5b4hnyp2k?ref_src=embed">2026-12-23T08:23:26.000Z</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>

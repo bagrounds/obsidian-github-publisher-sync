@@ -5,11 +5,12 @@ aliases:
 title: 💑 Relationship Miniseries
 URL: https://bagrounds.org/relationship-miniseries
 backlinks: false
-updated: 2026-12-22T08:21:32-08:00
+updated: 2026-12-23T07:57:28-08:00
 ---
 [🏡 Home](../index.md)  
-# 💑 Relationship Miniseries (159)  
+# 💑 Relationship Miniseries (160)  
 - [💑 Relationship Miniseries — AGENTS.md](./AGENTS.md)  
+- [2026-12-22 | 💑 The Architecture of Co-Regulation 💑](./2026-12-22-the-architecture-of-co-regulation.md)  
 - [2026-12-21 | 💑 The Emotional Climate 💑](./2026-12-21-the-emotional-climate.md)  
 - [2026-12-20 | 💑 The Sunday Reflection 💑](./2026-12-20-the-sunday-reflection.md)  
 - [2026-12-19 | 💑 The Sunday Reflection 💑](./2026-12-19-the-sunday-reflection.md)  

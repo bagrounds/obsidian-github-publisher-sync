@@ -9,6 +9,10 @@ Platform:
 Channel: Van Neistat
 tags:
 youtube: https://youtu.be/WqYIkm66RSI
+link_analysis_model: gemini-3.1-flash-lite-preview
+link_analysis_version: "2"
+link_analysis_time: 2026-12-22T00:00:00Z
+force_analyze_links: false
 ---
 [Home](../index.md) > [Videos](./index.md)  
 # 🎁📜 The Rules of Gifting  
@@ -61,7 +65,7 @@ youtube: https://youtu.be/WqYIkm66RSI
 ### ↔️ Similar  
   
 * 🧵 Shop Class as Soulcraft by Matthew Crawford explores the value of hands on craftsmanship, repair, and personal investment that underpins handmade and customized gifts  
-* 🎁 The Gift by Lewis Hyde examines the spirit of creativity, reciprocity, and emotional exchange involved in giving things that carry real personal meaning  
+* 🎁 [🎁🔄 The Gift: The Form and Reason for Exchange in Archaic Societies](../books/the-gift-the-form-and-reason-for-exchange-in-archaic-societies.md) by Lewis Hyde examines the spirit of creativity, reciprocity, and emotional exchange involved in giving things that carry real personal meaning  
   
 ### 🆚 Contrasting  
   

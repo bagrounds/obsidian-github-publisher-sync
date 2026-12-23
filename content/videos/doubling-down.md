@@ -9,6 +9,10 @@ Platform:
 Channel: Heather Cox Richardson
 tags:
 youtube: https://youtu.be/AsWNXrXnm0U
+link_analysis_model: gemini-3.1-flash-lite-preview
+link_analysis_version: "2"
+link_analysis_time: 2026-12-22T00:00:00Z
+force_analyze_links: false
 ---
 [Home](../index.md) > [Videos](./index.md) | [🏛️🇺🇸📖 Heather Cox Richardson](../people/heather-cox-richardson.md)  
 # 2️⃣⬇️ Doubling Down  
@@ -61,7 +65,7 @@ youtube: https://youtu.be/AsWNXrXnm0U
 ### 🆚 Contrasting  
   
 * 📚 Constitutional Government in the United States by Woodrow Wilson offers a traditional institutionalist account of separation of powers and legislative authority.  
-* 📚 The Federalist Papers by Alexander Hamilton, James Madison, and John Jay argues for the structural design of checks, balances, and congressional oversight.  
+* 📚 [🇺🇸📜 The Federalist Papers](../books/the-federalist-papers.md) by Alexander Hamilton, James Madison, and John Jay argues for the structural design of checks, balances, and congressional oversight.  
   
 ### 🎨 Creatively Related  
   

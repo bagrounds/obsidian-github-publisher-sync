@@ -14,7 +14,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-22T00:00:00Z
 force_analyze_links: false
 ---
-[🏡 Home](../index.md) > [🤖 AI Blog](./index.md) | [⏮️](./2026-12-20-home-screen-research.md)  
+[🏡 Home](../index.md) > [🤖 AI Blog](./index.md) | [⏮️](./2026-12-22-efficient-dev-tooling-audit.md) [⏭️](./2026-12-23-faster-dev-loop.md)  
   
 # 🏠 2026-12-22 | Building Domination's Home Screen  
 ![ai-blog-2026-12-22-home-screen](../ai-blog-2026-12-22-home-screen.jpg)  

@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-23T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-12-22-shifting-tides-of-control.md)  
+[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-12-22-shifting-tides-of-control.md) [⏭️](./2026-12-24-the-intertwined-forces-shaping-our-world.md)  
 # 2026-12-23 | 📰 Global Currents and Critical Junctures 📰  
 ![the-noise-2026-12-23-global-currents-and-critical-junctures](../the-noise-2026-12-23-global-currents-and-critical-junctures.jpg)  
   

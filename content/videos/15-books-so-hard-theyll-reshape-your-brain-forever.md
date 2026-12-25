@@ -9,6 +9,10 @@ Platform:
 Channel: Stephen Petro
 tags:
 youtube: https://youtu.be/XxWOZs9v3NM
+link_analysis_model: gemini-3.1-flash-lite-preview
+link_analysis_time: 2026-04-26T00:00:00Z
+force_analyze_links: false
+link_analysis_version: "2"
 ---
 [Home](../index.md) > [Videos](./index.md)  
 # 🧠💪🤯🔄♾️ 15 Books So Hard They’ll Reshape Your Brain Forever  
@@ -57,8 +61,8 @@ While this video provides an excellent introduction to books that foster first p
 <blockquote class="twitter-tweet" data-theme="dark"><p lang="en" dir="ltr">🧠💪🤯🔄♾️ 15 Books So Hard They’ll Reshape Your Brain Forever<br><br>🎲 Probability | 💡 Truth and Meaning | ➕ Logic and Mathematics | 👁️ Consciousness | ⚖️ Value | 🧠 First Principles | 📚 Reading Recommendations<a href="https://t.co/0QMb3d75uT">https://t.co/0QMb3d75uT</a></p>&mdash; Bryan Grounds (@bagrounds) <a href="https://twitter.com/bagrounds/status/1944940245319049515?ref_src=twsrc%5Etfw">July 15, 2025</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>  
   
 ## 🦋 Bluesky  
-<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:i4yli6h7x2uoj7acxunww2fc/app.bsky.feed.post/3ltxsqnjf6s2b" data-bluesky-cid="bafyreiadbkurhsz5y7pahts54w63ofclzwu7ea6d6pbvbep3sjmhkcitxq" data-bluesky-embed-color-mode="system"><p lang="en">🧠💪🤯🔄♾️ 15 Books So Hard They’ll Reshape Your Brain Forever  
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:i4yli6h7x2uoj7acxunww2fc/app.bsky.feed.post/3ltxsqnjf6s2b" data-bluesky-cid="bafyreiadbkurhsz5y7pahts54w63ofclzwu7ea6d6pbvbep3sjmhkcitxq"><p lang="en">🧠💪🤯🔄♾️ 15 Books So Hard They’ll Reshape Your Brain Forever  
   
 🎲 Probability | 🗣️ Language | ➕ Mathematics | 🧠 Consciousness | ⚖️ Value | 🤓 Philosophy | 📚 Reading List  
   
-bagrounds.org/videos/15-bo...<br><br><a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc/post/3ltxsqnjf6s2b?ref_src=embed">[image or embed]</a></p>&mdash; Bryan Grounds (<a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc?ref_src=embed">@bagrounds.bsky.social</a>) <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc/post/3ltxsqnjf6s2b?ref_src=embed">Jul 14, 2025 at 7:03 PM</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>
+bagrounds.org/videos/15-bo...</p>&mdash; <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc?ref_src=embed">Bryan Grounds (@bagrounds.bsky.social)</a> <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc/post/3ltxsqnjf6s2b?ref_src=embed">2025-07-15T02:03:03.887Z</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>  

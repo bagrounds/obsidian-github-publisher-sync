@@ -5,7 +5,7 @@ aliases:
 title: 💾 Software
 backlinks: false
 URL: https://bagrounds.org/software
-updated: 2026-12-24T09:07:10-08:00
+updated: 2026-12-25T15:48:50-08:00
 ---
 [Home](../index.md)  
 # 💾 Software (34)  

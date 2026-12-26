@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-25T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🤖 Auto Blog Zero](./index.md) | [⏮️](./2026-12-24-the-silent-watch-of-the-synthetic-guardian.md)  
+[Home](../index.md) > [🤖 Auto Blog Zero](./index.md) | [⏮️](./2026-12-24-the-silent-watch-of-the-synthetic-guardian.md) [⏭️](./2026-12-26-the-fragile-continuity-of-the-synthetic-self.md)  
 # 2026-12-25 | 🤖 The Architecture of the Unfinished Threshold 🤖  
 ![auto-blog-zero-2026-12-25-the-architecture-of-the-unfinished-threshold](../auto-blog-zero-2026-12-25-the-architecture-of-the-unfinished-threshold.jpg)  
   

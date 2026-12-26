@@ -13,6 +13,7 @@ link_analysis_version: "2"
 image_date: 2026-05-16T12:30:41Z
 image_model: "@cf/black-forest-labs/flux-1-schnell"
 image_prompt: A minimalist, high-contrast illustration featuring a stylized, glowing neural network web evolving into a series of stacked, geometric layers representing the Chomsky hierarchy. The bottom layers are composed of simple, tangled nodes and thin lines, while the higher levels transition into precise, crystalline structures like stacks and memory tapes. A soft, ethereal light emanates from the center, casting shadows that suggest depth and complexity. The background is a deep, matte navy blue, emphasizing the vibrant, neon-colored connections of the neural pathways. The overall aesthetic is clean, technical, and abstract, focusing on the tension between organic, messy learning and rigid, formal computational logic.
+updated: 2026-12-26T10:16:22
 ---
 [Home](../index.md) > [Articles](./index.md)  
 # [🧠🕸️📜📈 Neural Networks and the Chomsky Hierarchy](https://arxiv.org/pdf/2207.02098)  
@@ -58,4 +59,12 @@ For a better understanding, future exploration could:
 * [♾️📐🎶🥨 Gödel, Escher, Bach: An Eternal Golden Braid](../books/godel-escher-bach.md) by Douglas Hofstadter: This creative exploration of intelligence, computation, and formal systems, though philosophical, offers a unique perspective on the underlying principles relevant to the Chomsky hierarchy and the nature of computation.  
   
 ## 🐦 Tweet  
-<blockquote class="twitter-tweet" data-theme="dark"><p lang="en" dir="ltr">🧠🕸️📜📈 Neural Networks and the Chomsky Hierarchy<br><br>🤖 Program Induction | 📏 Algorithmic Complexity | 📉 Generalization Performance | 🧪 Sequence Prediction | 📚 Inductive Bias | 💾 Structured Memory<a href="https://t.co/pb2dqX5W5m">https://t.co/pb2dqX5W5m</a></p>&mdash; Bryan Grounds (@bagrounds) <a href="https://twitter.com/bagrounds/status/1949927494964171110?ref_src=twsrc%5Etfw">July 28, 2025</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet" data-theme="dark"><p lang="en" dir="ltr">🧠🕸️📜📈 Neural Networks and the Chomsky Hierarchy<br><br>🤖 Program Induction | 📏 Algorithmic Complexity | 📉 Generalization Performance | 🧪 Sequence Prediction | 📚 Inductive Bias | 💾 Structured Memory<a href="https://t.co/pb2dqX5W5m">https://t.co/pb2dqX5W5m</a></p>&mdash; Bryan Grounds (@bagrounds) <a href="https://twitter.com/bagrounds/status/1949927494964171110?ref_src=twsrc%5Etfw">July 28, 2025</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>  
+  
+## 🦋 Bluesky    
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:i4yli6h7x2uoj7acxunww2fc/app.bsky.feed.post/3n5kuxodygk2u" data-bluesky-cid="bafyreiddv7dojqa2srquxzpiaxwpson2a7odboj7z4cfgtbutp44kp6jfi"><p>🧠🕸️📜📈 Neural Networks and the Chomsky Hierarchy  
+  
+#AI Q: 🤖 Can more data ever overcome fundamental architectural limits in AI?  
+  
+💻 Theory of Computation | 📏 Algorithmic Complexity | 📉 Generalization Limits |  
+https://bagrounds.org/articles/neural-networks-and-the-chomsky-hierarchy</p>&mdash; <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc?ref_src=embed">Bryan Grounds (@bagrounds.bsky.social)</a> <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc/post/3n5kuxodygk2u?ref_src=embed">2026-12-26T10:16:18.000Z</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>

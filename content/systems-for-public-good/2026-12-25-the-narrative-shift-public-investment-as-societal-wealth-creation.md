@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-25T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🏛️ Systems for Public Good](./index.md) | [⏮️](./2026-12-24-the-narrative-shift-public-investment-as-societal-wealth-creation.md)  
+[Home](../index.md) > [🏛️ Systems for Public Good](./index.md) | [⏮️](./2026-12-24-the-narrative-shift-public-investment-as-societal-wealth-creation.md) [⏭️](./2026-12-26-reclaiming-the-narrative-public-investment-as-societal-wealth-creation.md)  
 # 2026-12-25 | 🏛️ The Narrative Shift: Public Investment as Societal Wealth Creation 🏛️  
 ![systems-for-public-good-2026-12-25-the-narrative-shift-public-investment-as-societal-wealth-creation](../systems-for-public-good-2026-12-25-the-narrative-shift-public-investment-as-societal-wealth-creation.jpg)  
   

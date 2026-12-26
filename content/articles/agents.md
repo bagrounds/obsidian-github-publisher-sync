@@ -13,6 +13,7 @@ link_analysis_version: "2"
 image_date: 2026-05-15T09:13:40Z
 image_model: "@cf/black-forest-labs/flux-1-schnell"
 image_prompt: "A conceptual, high-tech illustration featuring a stylized, glowing neural network brain at the center, acting as a central hub. Surrounding the brain are various floating, translucent icons representing digital tools: a calculator, a globe, a magnifying glass, and a code script bracket. Faint, glowing lines of light connect the brain to these tools, illustrating a decision-making process. The background is a clean, dark navy gradient, suggesting a sophisticated digital environment. The composition is balanced and modern, using a palette of electric blue, soft white, and subtle metallic gold to represent intelligence and technical precision. The overall aesthetic is sleek, professional, and abstract, focusing on the synergy between artificial cognition and practical utility."
+updated: 2026-12-26T12:23:51
 ---
 [Home](../index.md) > [Articles](./index.md)  
 # [🕵️‍♀️💼👥 Agents](https://huyenchip.com//2025/01/07/agents.html)  
@@ -60,4 +61,12 @@ To gain a better understanding, it would be beneficial to explore:
 * 📘 **[🤖🏗️ AI Engineering: Building Applications with Foundation Models](../books/ai-engineering-building-applications-with-foundation-models.md)** by Chip Huyen: The source from which this post is adapted, likely offering a more in-depth exploration of the topics discussed, especially the practical aspects of building AI systems.  
 * **[💾⬆️🛡️ Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems](../books/designing-data-intensive-applications.md)** by Martin Kleppmann: While not directly about AI agents, this book provides essential knowledge on building robust, scalable, and reliable data systems, which are often the backbone for agents requiring extensive data access and processing.  
 * **[🤔🐇🐢 Thinking, Fast and Slow](../books/thinking-fast-and-slow.md)** by Daniel Kahneman: Explores the two systems that drive the way we think, offering insights into cognitive processes that could be analogously applied to understanding how AI models "reason" and "plan," and their potential biases or limitations.  
-* **[🧬👥💾 Life 3.0: Being Human in the Age of Artificial Intelligence](../books/life-3-0.md)** by Max Tegmark: Provides a broader philosophical perspective on the future of AI and its potential impact on humanity, relevant for considering the long-term implications of advanced autonomous agents.
+* **[🧬👥💾 Life 3.0: Being Human in the Age of Artificial Intelligence](../books/life-3-0.md)** by Max Tegmark: Provides a broader philosophical perspective on the future of AI and its potential impact on humanity, relevant for considering the long-term implications of advanced autonomous agents.  
+  
+## 🦋 Bluesky    
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:i4yli6h7x2uoj7acxunww2fc/app.bsky.feed.post/3n5l43nckbm2v" data-bluesky-cid="bafyreiauvrup7a6jdiwbvl5ed2yw3ea7ulpw3krrprf4venfldlxvfa3zi"><p>🕵️‍♀️💼👥 Agents  
+  
+#AI Q: 🤖 Should autonomous AI agents handle high stakes tasks without human oversight?  
+  
+🤖 Machine Intelligence | 🗺️ Strategic Planning | 🛠️ Tool Augmentation  
+https://bagrounds.org/articles/agents</p>&mdash; <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc?ref_src=embed">Bryan Grounds (@bagrounds.bsky.social)</a> <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc/post/3n5l43nckbm2v?ref_src=embed">2026-12-26T12:23:47.000Z</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>

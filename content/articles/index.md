@@ -5,7 +5,7 @@ aliases:
 title: 📄 Articles
 backlinks: false
 URL: https://bagrounds.org/articles
-updated: 2026-12-27T19:50:51-08:00
+updated: 2026-12-28T07:46:36-08:00
 ---
 [Home](../index.md)  
 # 📄 Articles (85)  

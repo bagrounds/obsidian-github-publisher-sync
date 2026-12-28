@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-27T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [⚡ Vital Signals](./index.md) | [⏮️](./2026-12-26-the-unseen-rhythm.md)  
+[Home](../index.md) > [⚡ Vital Signals](./index.md) | [⏮️](./2026-12-26-the-unseen-rhythm.md) [⏭️](./2026-12-28-the-rhythmic-foundation-of-focus.md)  
 # 2026-12-27 | ⚡ The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡  
 ![vital-signals-2026-12-27-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change](../vital-signals-2026-12-27-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.jpg)  
   

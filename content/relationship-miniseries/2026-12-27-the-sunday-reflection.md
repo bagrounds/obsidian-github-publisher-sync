@@ -13,7 +13,7 @@ image_date: 2026-12-27T19:18:40Z
 image_model: "@cf/black-forest-labs/flux-1-schnell"
 image_prompt: A cozy, dimly lit kitchen at dusk. On a granite countertop, a single piece of crusty bread rests on a wooden board next to a half-filled glass of water. A soft, blue-toned light from a smartphone screen casts long, dramatic shadows across the surface, illuminating a small gap between the glass and the bread. The scene is quiet and minimalist, focusing on the texture of the stone and the play of light. Through a nearby window, a blurred view of a soft, evening cityscape creates a sense of domestic solitude. The composition is intimate and cinematic, emphasizing the physical space between objects to represent the canyon of communication described in the reflection.
 ---
-[Home](../index.md) > [💑 Relationship Miniseries](./index.md) | [⏮️](./2026-12-26-the-architecture-of-bids.md)  
+[Home](../index.md) > [💑 Relationship Miniseries](./index.md) | [⏮️](./2026-12-26-the-architecture-of-bids.md) [⏭️](./2026-12-28-the-architecture-of-bids.md)  
 # 2026-12-27 | 💑 The Sunday Reflection 💑  
 ![relationship-miniseries-2026-12-27-the-sunday-reflection](../relationship-miniseries-2026-12-27-the-sunday-reflection.jpg)  
   

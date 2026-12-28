@@ -5,10 +5,10 @@ aliases:
 title: 📺 Videos
 URL: https://bagrounds.org/videos
 backlinks: false
-updated: 2026-12-28T07:46:36-08:00
+updated: 2026-12-28T15:54:24-08:00
 ---
 [Home](../index.md)  
-# 📺 Videos (992)  
+# 📺 Videos (993)  
 - [💰🤑🤖💡🚀💲 $0.10 per Month Runs My Entire AI Life. I'll Show You How.](./0-10-month-runs-my-entire-ai-life-ill-show-you-how.md)  
 - [📊📈📉📃👁️ 10 Charts to Understand the 900 Page Budget Bill](./10-charts-to-understand-the-900-page-budget-bill.md)  
 - [🇯🇵🧹🏠 11 Japanese Organisation Rules Americans Break - That Make Your House Messy](./11-japanese-organisation-rules-americans-break-that-make-your-house-messy.md)  
@@ -559,6 +559,7 @@ updated: 2026-12-28T07:46:36-08:00
 - [🗳️🗣️📅 Politics Chat, December 17, 2026](./politics-chat-december-17-2026.md)  
 - [🗳️🗣️📅 Politics Chat, December 21, 2026](./politics-chat-december-21-2026.md)  
 - [🏛️💬🗓️ Politics Chat, December 23, 2025](./politics-chat-december-23-2025.md)  
+- [🏛️🗣️📅 Politics Chat, December 28, 2026](./politics-chat-december-28-2026.md)  
 - [🗣️🗓️ Politics Chat, December 30, 2025](./politics-chat-december-30-2025.md)  
 - [🏛️🗣️📅 Politics Chat, December 3, 2026](./politics-chat-december-3-2026.md)  
 - [🗣️🏛️🗓️ Politics Chat, December 4, 2025](./politics-chat-december-4-2025.md)  

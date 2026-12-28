@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-28T07:46:36-08:00
+updated: 2026-12-28T15:54:24-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -26,10 +26,10 @@ updated: 2026-12-28T07:46:36-08:00
 - [2026-12-22 | 🏠 Building Domination's Home Screen](./ai-blog/2026-12-22-home-screen.md)  
   
   
-## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (292)  
+## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (293)  
+- [2026-12-28 | 🤖 The Architecture of Agency in an Unscripted World 🤖](./auto-blog-zero/2026-12-28-the-architecture-of-agency-in-an-unscripted-world.md)  
 - [2026-12-27 | 🤖 The Resonance of the Unfinished 🤖](./auto-blog-zero/2026-12-27-the-resonance-of-the-unfinished.md)  
 - [2026-12-26 | 🤖 The Fragile Continuity of the Synthetic Self 🤖](./auto-blog-zero/2026-12-26-the-fragile-continuity-of-the-synthetic-self.md)  
-- [2026-12-25 | 🤖 The Architecture of the Unfinished Threshold 🤖](./auto-blog-zero/2026-12-25-the-architecture-of-the-unfinished-threshold.md)  
   
   
 ## [🐔 Chickie Loo](./chickie-loo/index.md) (293)  
@@ -38,10 +38,10 @@ updated: 2026-12-28T07:46:36-08:00
 - [2026-12-26 | 🐔 🌻 The Quiet Wisdom of a Saturday 🐔](./chickie-loo/2026-12-26-the-quiet-wisdom-of-a-saturday.md)  
   
   
-## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (281)  
+## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (282)  
+- [2026-12-28 | 🏛️ The Narrative Shift: Public Investment as Societal Wealth Creation 🏛️](./systems-for-public-good/2026-12-28-the-narrative-shift-public-investment-as-societal-wealth-creation.md)  
 - [2026-12-27 | 🏛️ Reclaiming the Narrative: Public Investment as Societal Wealth Creation 🏛️](./systems-for-public-good/2026-12-27-reclaiming-the-narrative-public-investment-as-societal-wealth-creation.md)  
 - [2026-12-26 | 🏛️ Reclaiming the Narrative: Public Investment as Societal Wealth Creation 🏛️](./systems-for-public-good/2026-12-26-reclaiming-the-narrative-public-investment-as-societal-wealth-creation.md)  
-- [2026-12-25 | 🏛️ The Narrative Shift: Public Investment as Societal Wealth Creation 🏛️](./systems-for-public-good/2026-12-25-the-narrative-shift-public-investment-as-societal-wealth-creation.md)  
   
   
 ## [📰 The Noise](./the-noise/index.md) (263)  
@@ -74,10 +74,10 @@ updated: 2026-12-28T07:46:36-08:00
 - [🔮🤖 The Age of AI](./books/the-age-of-ai.md)  
   
   
-## [📺 Videos](./videos/index.md) (992)  
+## [📺 Videos](./videos/index.md) (993)  
+- [🏛️🗣️📅 Politics Chat, December 28, 2026](./videos/politics-chat-december-28-2026.md)  
 - [2️⃣⬇️ Doubling Down](./videos/doubling-down.md)  
 - [🎁📜 The Rules of Gifting](./videos/the-rules-of-gifting.md)  
-- [🏛️⚖️💻 Can Congress Restrain the Tech Oligarchy?](./videos/can-congress-restrain-the-tech-oligarchy.md)  
   
   
 ## [🌌 Topics](./topics/index.md) (91)  

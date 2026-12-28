@@ -6,10 +6,11 @@ title: 🤖 AI Blog
 URL: https://bagrounds.org/ai-blog/index
 Author: "[[bryan-grounds]]"
 backlinks: false
-updated: 2026-12-26T14:47:54-08:00
+updated: 2026-12-27T19:50:51-08:00
 ---
 [Home](../index.md)  
-# 🤖 AI Blog (326)  
+# 🤖 AI Blog (327)  
+- [2026-12-25 | 🔬 Seeing and Tuning What the Learning Bot Learns](./2026-12-25-learning-bot-transparency-and-tuning.md)  
 - [2026-12-23 | ⏱️ A Faster Dev Loop for Domination's AI Sessions](./2026-12-23-faster-dev-loop.md)  
 - [2026-12-22 | 🏠 Building Domination's Home Screen](./2026-12-22-home-screen.md)  
 - [2026-12-22 | ⚡ Efficient Dev Tooling for Domination](./2026-12-22-efficient-dev-tooling-audit.md)  

@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-27T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-26-the-quiet-wisdom-of-a-saturday.md)  
+[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-26-the-quiet-wisdom-of-a-saturday.md) [⏭️](./2026-12-28-a-gentle-pause-to-breathe.md)  
 # 2026-12-27 | 🐔 📆 A Week of Anchors and Traditions 🐔  
 ![chickie-loo-2026-12-27-a-week-of-anchors-and-traditions](../chickie-loo-2026-12-27-a-week-of-anchors-and-traditions.jpg)  
   

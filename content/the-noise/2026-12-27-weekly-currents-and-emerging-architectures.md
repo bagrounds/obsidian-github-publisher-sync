@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-27T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-12-26-festive-currents-and-lingering-conflicts.md)  
+[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-12-26-festive-currents-and-lingering-conflicts.md) [⏭️](./2026-12-28-global-currents-and-critical-junctures.md)  
 # 2026-12-27 | 📰 Weekly Currents and Emerging Architectures 📰  
 ![the-noise-2026-12-27-weekly-currents-and-emerging-architectures](../the-noise-2026-12-27-weekly-currents-and-emerging-architectures.jpg)  
   

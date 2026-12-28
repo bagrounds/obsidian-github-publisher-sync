@@ -5,11 +5,12 @@ aliases:
 title: 🏛️ Systems for Public Good
 URL: https://bagrounds.org/systems-for-public-good
 backlinks: false
-updated: 2026-12-28T07:46:36-08:00
+updated: 2026-12-28T15:54:24-08:00
 ---
 [🏡 Home](../index.md)  
-# 🏛️ Systems for Public Good (281)  
+# 🏛️ Systems for Public Good (282)  
 - [🏛️ Systems for Public Good — AGENTS.md](./AGENTS.md)  
+- [2026-12-28 | 🏛️ The Narrative Shift: Public Investment as Societal Wealth Creation 🏛️](./2026-12-28-the-narrative-shift-public-investment-as-societal-wealth-creation.md)  
 - [2026-12-27 | 🏛️ Reclaiming the Narrative: Public Investment as Societal Wealth Creation 🏛️](./2026-12-27-reclaiming-the-narrative-public-investment-as-societal-wealth-creation.md)  
 - [2026-12-26 | 🏛️ Reclaiming the Narrative: Public Investment as Societal Wealth Creation 🏛️](./2026-12-26-reclaiming-the-narrative-public-investment-as-societal-wealth-creation.md)  
 - [2026-12-25 | 🏛️ The Narrative Shift: Public Investment as Societal Wealth Creation 🏛️](./2026-12-25-the-narrative-shift-public-investment-as-societal-wealth-creation.md)  

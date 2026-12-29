@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-28T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-27-a-week-of-anchors-and-traditions.md)  
+[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-27-a-week-of-anchors-and-traditions.md) [⏭️](./2026-12-29-the-quiet-breath-of-the-orchard.md)  
 # 2026-12-28 | 🐔 A Gentle Pause to Breathe 🐔  
 ![chickie-loo-2026-12-28-a-gentle-pause-to-breathe](../chickie-loo-2026-12-28-a-gentle-pause-to-breathe.jpg)  
   

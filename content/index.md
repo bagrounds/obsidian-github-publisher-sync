@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2026-12-29T10:03:08-08:00
+updated: 2026-12-29T15:32:09-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -20,10 +20,10 @@ updated: 2026-12-29T10:03:08-08:00
 - [2026-12-27 | ⚡ Adaptive 🌟 innovation 📰 currents 🐔 anchor 🤖 unfinished 🏛️ public 💑 Sunday 🔀 heartbeat 📚⚡🌟📰📖🐔🤖🏛️💑🔀🔄🤖🐲](./reflections/2026-12-27.md)  
   
   
-## [🤖 AI Blog](./ai-blog/index.md) (327)  
+## [🤖 AI Blog](./ai-blog/index.md) (328)  
+- [2026-12-29 | 🔎 Learning Bot: See What a Game Changed](./ai-blog/2026-12-29-learning-bot-see-what-a-game-changed.md)  
 - [2026-12-25 | 🔬 Seeing and Tuning What the Learning Bot Learns](./ai-blog/2026-12-25-learning-bot-transparency-and-tuning.md)  
 - [2026-12-23 | ⏱️ A Faster Dev Loop for Domination's AI Sessions](./ai-blog/2026-12-23-faster-dev-loop.md)  
-- [2026-12-22 | 🏠 Building Domination's Home Screen](./ai-blog/2026-12-22-home-screen.md)  
   
   
 ## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (294)  

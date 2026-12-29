@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-28T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [💑 Relationship Miniseries](./index.md) | [⏮️](./2026-12-27-the-sunday-reflection.md)  
+[Home](../index.md) > [💑 Relationship Miniseries](./index.md) | [⏮️](./2026-12-27-the-sunday-reflection.md) [⏭️](./2026-12-29-the-kitchen-canyon.md)  
 # 2026-12-28 | 💑 The Architecture of Bids 💑  
 ![relationship-miniseries-2026-12-28-the-architecture-of-bids](../relationship-miniseries-2026-12-28-the-architecture-of-bids.jpg)  
   

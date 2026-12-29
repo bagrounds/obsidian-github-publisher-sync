@@ -5,11 +5,12 @@ aliases:
 title: 📰 The Noise
 URL: https://bagrounds.org/the-noise
 backlinks: false
-updated: 2026-12-28T15:54:24-08:00
+updated: 2026-12-29T10:03:08-08:00
 ---
 [🏡 Home](../index.md)  
-# 📰 The Noise (263)  
+# 📰 The Noise (264)  
 - [📰 The Noise — AGENTS.md](./AGENTS.md)  
+- [2026-12-29 | 📰 Global Currents and Critical Junctures 📰](./2026-12-29-global-currents-and-critical-junctures.md)  
 - [2026-12-28 | 📰 Global Currents and Critical Junctures 📰](./2026-12-28-global-currents-and-critical-junctures.md)  
 - [2026-12-27 | 📰 Weekly Currents and Emerging Architectures 📰](./2026-12-27-weekly-currents-and-emerging-architectures.md)  
 - [2026-12-26 | 📰 Festive Currents and Lingering Conflicts 📰](./2026-12-26-festive-currents-and-lingering-conflicts.md)  

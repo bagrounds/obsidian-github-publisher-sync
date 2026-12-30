@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-29T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-28-a-gentle-pause-to-breathe.md)  
+[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-28-a-gentle-pause-to-breathe.md) [⏭️](./2026-12-30-the-greatest-surprise-under-the-stars.md)  
 # 2026-12-29 | 🐔 The Quiet Breath of the Orchard 🐔  
 ![chickie-loo-2026-12-29-the-quiet-breath-of-the-orchard](../chickie-loo-2026-12-29-the-quiet-breath-of-the-orchard.jpg)  
   

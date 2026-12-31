@@ -5,11 +5,12 @@ aliases:
 title: ⚡ Vital Signals
 URL: https://bagrounds.org/vital-signals
 backlinks: false
-updated: 2026-12-30T08:11:59-08:00
+updated: 2026-12-31T07:39:25-08:00
 ---
 [🏡 Home](../index.md)  
-# ⚡ Vital Signals (213)  
+# ⚡ Vital Signals (214)  
 - [⚡ Vital Signals — AGENTS.md](./AGENTS.md)  
+- [2026-12-31 | ⚡ The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./2026-12-31-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
 - [2026-12-30 | ⚡ The Rhythmic Foundation of Focus ⚡](./2026-12-30-the-rhythmic-foundation-of-focus.md)  
 - [2026-12-29 | ⚡ The Rhythmic Foundation of Focus ⚡](./2026-12-29-the-rhythmic-foundation-of-focus.md)  
 - [2026-12-28 | ⚡ The Rhythmic Foundation of Focus ⚡](./2026-12-28-the-rhythmic-foundation-of-focus.md)  

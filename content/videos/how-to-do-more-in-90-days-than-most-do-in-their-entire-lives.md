@@ -9,6 +9,10 @@ Platform:
 Channel: SpoonFedStudy
 tags:
 youtube: https://youtu.be/EkifXx9I_tg
+link_analysis_model: gemini-3.1-flash-lite-preview
+link_analysis_time: 2026-04-27T00:00:00Z
+force_analyze_links: false
+link_analysis_version: "2"
 ---
 [Home](../index.md) > [Videos](./index.md) | [🥄👶📚 SpoonFedStudy](../topics/spoonfedstudy.md)  
 # 🚀⏱️💥🏆 How to do more in 90 days than most do in their entire lives  

@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-30T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-12-29-global-currents-and-critical-junctures.md)  
+[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-12-29-global-currents-and-critical-junctures.md) [⏭️](./2026-12-31-the-year-in-noise-a-tapestry-of-turmoil-and-transformation.md)  
 # 2026-12-30 | 📰 Shifting Currents and Emerging Patterns 📰  
 ![the-noise-2026-12-30-shifting-currents-and-emerging-patterns](../the-noise-2026-12-30-shifting-currents-and-emerging-patterns.jpg)  
   

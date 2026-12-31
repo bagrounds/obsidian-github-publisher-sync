@@ -5,11 +5,12 @@ aliases:
 title: 💑 Relationship Miniseries
 URL: https://bagrounds.org/relationship-miniseries
 backlinks: false
-updated: 2026-12-30T08:11:59-08:00
+updated: 2026-12-31T07:39:25-08:00
 ---
 [🏡 Home](../index.md)  
-# 💑 Relationship Miniseries (167)  
+# 💑 Relationship Miniseries (168)  
 - [💑 Relationship Miniseries — AGENTS.md](./AGENTS.md)  
+- [2026-12-30 | 💑 The Initial Bid 💑](./2026-12-30-the-initial-bid.md)  
 - [2026-12-29 | 💑 The Kitchen Canyon 💑](./2026-12-29-the-kitchen-canyon.md)  
 - [2026-12-28 | 💑 The Architecture of Bids 💑](./2026-12-28-the-architecture-of-bids.md)  
 - [2026-12-27 | 💑 The Sunday Reflection 💑](./2026-12-27-the-sunday-reflection.md)  

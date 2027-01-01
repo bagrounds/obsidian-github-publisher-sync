@@ -5,11 +5,12 @@ aliases:
 title: 🏛️ Systems for Public Good
 URL: https://bagrounds.org/systems-for-public-good
 backlinks: false
-updated: 2027-01-01T08:07:12-08:00
+updated: 2027-01-01T10:40:32-08:00
 ---
 [🏡 Home](../index.md)  
-# 🏛️ Systems for Public Good (285)  
+# 🏛️ Systems for Public Good (286)  
 - [🏛️ Systems for Public Good — AGENTS.md](./AGENTS.md)  
+- [2027-01-01 | 🏛️ The Abundance Equation: Investing in Our Collective Future 🏛️](./2027-01-01-the-abundance-equation-investing-in-our-collective-future.md)  
 - [2026-12-31 | 🏛️ The Abundance Equation: Investing in Our Collective Future 🏛️](./2026-12-31-the-abundance-equation-investing-in-our-collective-future.md)  
 - [2026-12-30 | 🏛️ The Abundance Equation: Investing in Our Collective Future 🏛️](./2026-12-30-the-abundance-equation-investing-in-our-collective-future.md)  
 - [2026-12-29 | 🏛️ Embracing Abundance: A New Language for Public Investment 🏛️](./2026-12-29-embracing-abundance-a-new-language-for-public-investment.md)  

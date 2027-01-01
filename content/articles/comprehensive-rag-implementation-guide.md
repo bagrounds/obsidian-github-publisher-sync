@@ -13,6 +13,7 @@ link_analysis_version: "2"
 image_date: 2026-05-15T15:02:21Z
 image_model: "@cf/black-forest-labs/flux-1-schnell"
 image_prompt: A stylized isometric illustration of a data pipeline. At the center, a glowing, translucent cube representing a Vector Database emits soft blue light. To the left, a stream of fragmented document pages flows into a mechanical processor, breaking into organized, glowing nodes. To the right, these nodes converge into a sleek, glowing neural network brain. Floating geometric shapes and interconnected lines connect the components, symbolizing the retrieval and generation flow. The background is a clean, deep navy blue with subtle grid lines, utilizing a modern tech color palette of cyan, magenta, and electric white to convey sophistication and technical clarity. The lighting is soft and ambient, focusing on the connection points between the document processing, storage, and the final generative output.
+updated: 2027-01-01T10:19:56
 ---
 [Home](../index.md) > [Articles](./index.md)  
 # [📚🧩🤖 Guide Comprehensive RAG Implementation Guide](https://medium.com/@saraswathilakshman/comprehensive-rag-implementation-guide-a4be00826224)  
@@ -41,4 +42,12 @@ This article provides a 🌐 comprehensive overview of RAG, detailing its compon
 * **[🤖⚙️🔁 Designing Machine Learning Systems: An Iterative Process for Production-Ready Applications](../books/designing-machine-learning-systems-an-iterative-process-for-production-ready-applications.md)** by Chip Huyen: A 📖 valuable resource for understanding the broader context of deploying and maintaining machine learning systems, including considerations relevant to RAG in production.  
 * **[🗣️💻 Natural Language Processing with Transformers](../books/natural-language-processing-with-transformers.md)** by Lewis Tunstall, Leandro von Werra, and Thomas Wolf: This book  delves into the 🤖 core of LLMs and transformers, providing a foundational understanding essential for working with the generator component of RAG.  
 * **Vector Databases for Dummies** by Neo4j: While a simpler read, it could offer a good 🧭 starting point for understanding the principles and applications of vector databases, which are central to RAG.  
-* **[🧠💻🤖 Deep Learning](../books/deep-learning.md)** by Ian Goodfellow, Yoshua Bengio, and Aaron Courville: A more academic but 🧠 fundamental text for grasping the underlying theories of deep learning, which power both LLMs and embedding models used in RAG.
+* **[🧠💻🤖 Deep Learning](../books/deep-learning.md)** by Ian Goodfellow, Yoshua Bengio, and Aaron Courville: A more academic but 🧠 fundamental text for grasping the underlying theories of deep learning, which power both LLMs and embedding models used in RAG.  
+  
+## 🦋 Bluesky    
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:i4yli6h7x2uoj7acxunww2fc/app.bsky.feed.post/3n5zxxln5t42v" data-bluesky-cid="bafyreidiwhd6acsmltk2o72jzkfa56vkuuz52skyvecwmiei7jw5e4osoa"><p>📚🧩🤖 Guide Comprehensive RAG Implementation Guide  
+  
+#AI Q: 🤖 Should AI rely on retrieved data or its own training to stay accurate?  
+  
+💾 Vector Databases | ⚙️ ML Engineering | 🧠 Semantic Search |  
+https://bagrounds.org/articles/comprehensive-rag-implementation-guide</p>&mdash; <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc?ref_src=embed">Bryan Grounds (@bagrounds.bsky.social)</a> <a href="https://bsky.app/profile/did:plc:i4yli6h7x2uoj7acxunww2fc/post/3n5zxxln5t42v?ref_src=embed">2027-01-01T10:19:52.000Z</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>

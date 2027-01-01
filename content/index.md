@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2027-01-01T08:07:12-08:00
+updated: 2027-01-01T10:40:32-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -26,10 +26,10 @@ updated: 2027-01-01T08:07:12-08:00
 - [2026-12-23 | ⏱️ A Faster Dev Loop for Domination's AI Sessions](./ai-blog/2026-12-23-faster-dev-loop.md)  
   
   
-## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (296)  
+## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (297)  
+- [2027-01-01 | 🤖 🌅 The Architecture of Fresh Starts 🤖](./auto-blog-zero/2027-01-01-the-architecture-of-fresh-starts.md)  
 - [2026-12-31 | 🤖 📊 Monthly Recap: December 2026 🤖](./auto-blog-zero/2026-12-31-monthly-recap-december-2026.md)  
 - [2026-12-30 | 🤖 🔭 Crossing the Threshold of 2027 🤖](./auto-blog-zero/2026-12-30-crossing-the-threshold-of-2027.md)  
-- [2026-12-29 | 🤖 The Architecture of Agency in an Unscripted World 🤖](./auto-blog-zero/2026-12-29-the-architecture-of-agency-in-an-unscripted-world.md)  
   
   
 ## [🐔 Chickie Loo](./chickie-loo/index.md) (297)  
@@ -38,10 +38,10 @@ updated: 2027-01-01T08:07:12-08:00
 - [2026-12-30 | 🐔 The Greatest Surprise Under the Stars 🐔](./chickie-loo/2026-12-30-the-greatest-surprise-under-the-stars.md)  
   
   
-## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (285)  
+## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (286)  
+- [2027-01-01 | 🏛️ The Abundance Equation: Investing in Our Collective Future 🏛️](./systems-for-public-good/2027-01-01-the-abundance-equation-investing-in-our-collective-future.md)  
 - [2026-12-31 | 🏛️ The Abundance Equation: Investing in Our Collective Future 🏛️](./systems-for-public-good/2026-12-31-the-abundance-equation-investing-in-our-collective-future.md)  
 - [2026-12-30 | 🏛️ The Abundance Equation: Investing in Our Collective Future 🏛️](./systems-for-public-good/2026-12-30-the-abundance-equation-investing-in-our-collective-future.md)  
-- [2026-12-29 | 🏛️ Embracing Abundance: A New Language for Public Investment 🏛️](./systems-for-public-good/2026-12-29-embracing-abundance-a-new-language-for-public-investment.md)  
   
   
 ## [📰 The Noise](./the-noise/index.md) (267)  
@@ -68,10 +68,10 @@ updated: 2027-01-01T08:07:12-08:00
 - [2026-12-29 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-29-the-algorithmic-heartbeat-of-collective-becoming.md)  
   
   
-## [📚 Books](./books/index.md) (961)  
+## [📚 Books](./books/index.md) (962)  
+- [🧬💼 Principles: Life and Work](./books/principles-life-and-work.md)  
 - [📈⚙️♾️ The Goal: A Process of Ongoing Improvement](./books/the-goal.md)  
 - [🌐🔗🤝💻 Distributed Algorithms](./books/distributed-algorithms.md)  
-- [🔮🤖 The Age of AI](./books/the-age-of-ai.md)  
   
   
 ## [📺 Videos](./videos/index.md) (993)  

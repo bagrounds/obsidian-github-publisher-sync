@@ -5,11 +5,11 @@ aliases:
 share: true
 URL: https://bagrounds.org/books
 backlinks: false
-updated: 2027-01-01T08:07:12-08:00
+updated: 2027-01-01T10:40:32-08:00
 book_report_pending: "Cradle to Cradle: Remaking the Way We Make Things"
 ---
 [Home](../index.md)  
-# 📚 Books (961)  
+# 📚 Books (962)  
 - [0️⃣➡️1️⃣ Zero To One](./zero-to-one.md)  
 - [💻0️⃣ Source Code: My Beginnings](./source-code-my-beginnings.md)  
 - [📈🧘🏼‍♀️ 10% Happier](./10-percent-happier.md)  
@@ -516,6 +516,7 @@ book_report_pending: "Cradle to Cradle: Remaking the Way We Make Things"
 - [🔮🤷🏼‍♀️🤪 Predictably Irrational: The Hidden Forces That Shape Our Decisions](./predictably-irrational.md)  
 - [🤖📈 Prediction Machines: The Simple Economics of Artificial Intelligence](./prediction-machines-the-simple-economics-of-artificial-intelligence.md)  
 - [🧑‍🏫📉🎤🧘 Presentation Zen: Simple Ideas on Presentation Design and Delivery](./presentation-zen.md)  
+- [🧬💼 Principles: Life and Work](./principles-life-and-work.md)  
 - [🤖✅ Principles of Model Checking](./principles-of-model-checking.md)  
 - [🧠🤔🧪🔬 Principles of Neuropsychology](./principles-of-neuropsychology.md)  
 - [🎲🧮🧠🤖 Probabilistic Reasoning in Intelligent Systems: Networks of Plausible Inference](./probabilistic-reasoning-in-intelligent-systems.md)  

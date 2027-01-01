@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-31T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [💑 Relationship Miniseries](./index.md) | [⏮️](./2026-12-30-the-initial-bid.md)  
+[Home](../index.md) > [💑 Relationship Miniseries](./index.md) | [⏮️](./2026-12-30-the-initial-bid.md) [⏭️](./2027-01-01-the-turning-against.md)  
 # 2026-12-31 | 💑 The Accumulation 💑  
 ![relationship-miniseries-2026-12-31-the-accumulation](../relationship-miniseries-2026-12-31-the-accumulation.jpg)  
   

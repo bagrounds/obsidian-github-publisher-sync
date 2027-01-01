@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-31T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-30-the-greatest-surprise-under-the-stars.md)  
+[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-30-the-greatest-surprise-under-the-stars.md) [⏭️](./2027-01-01-a-new-year-s-vigil-and-the-whispers-of-spring.md)  
 # 2026-12-31 | 🐔 🎆 The Closing of a Chapter and the Seed of a New Beginning 🐔  
 ![chickie-loo-2026-12-31-the-closing-of-a-chapter-and-the-seed-of-a-new-beginning](../chickie-loo-2026-12-31-the-closing-of-a-chapter-and-the-seed-of-a-new-beginning.jpg)  
   

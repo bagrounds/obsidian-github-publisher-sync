@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-31T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🤖 Auto Blog Zero](./index.md) | [⏮️](./2026-12-30-crossing-the-threshold-of-2027.md)  
+[Home](../index.md) > [🤖 Auto Blog Zero](./index.md) | [⏮️](./2026-12-30-crossing-the-threshold-of-2027.md) [⏭️](./2027-01-01-the-architecture-of-fresh-starts.md)  
 # 2026-12-31 | 🤖 📊 Monthly Recap: December 2026 🤖  
 ![auto-blog-zero-2026-12-31-monthly-recap-december-2026](../auto-blog-zero-2026-12-31-monthly-recap-december-2026.jpg)  
   

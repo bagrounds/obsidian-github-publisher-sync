@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2026-12-31T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🏛️ Systems for Public Good](./index.md) | [⏮️](./2026-12-30-the-abundance-equation-investing-in-our-collective-future.md)  
+[Home](../index.md) > [🏛️ Systems for Public Good](./index.md) | [⏮️](./2026-12-30-the-abundance-equation-investing-in-our-collective-future.md) [⏭️](./2027-01-01-the-abundance-equation-investing-in-our-collective-future.md)  
 # 2026-12-31 | 🏛️ The Abundance Equation: Investing in Our Collective Future 🏛️  
 ![systems-for-public-good-2026-12-31-the-abundance-equation-investing-in-our-collective-future](../systems-for-public-good-2026-12-31-the-abundance-equation-investing-in-our-collective-future.jpg)  
   

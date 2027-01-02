@@ -5,10 +5,10 @@ aliases:
 title: 📺 Videos
 URL: https://bagrounds.org/videos
 backlinks: false
-updated: 2027-01-01T10:40:32-08:00
+updated: 2027-01-02T08:25:08-08:00
 ---
 [Home](../index.md)  
-# 📺 Videos (993)  
+# 📺 Videos (994)  
 - [💰🤑🤖💡🚀💲 $0.10 per Month Runs My Entire AI Life. I'll Show You How.](./0-10-month-runs-my-entire-ai-life-ill-show-you-how.md)  
 - [📊📈📉📃👁️ 10 Charts to Understand the 900 Page Budget Bill](./10-charts-to-understand-the-900-page-budget-bill.md)  
 - [🇯🇵🧹🏠 11 Japanese Organisation Rules Americans Break - That Make Your House Messy](./11-japanese-organisation-rules-americans-break-that-make-your-house-messy.md)  
@@ -897,6 +897,7 @@ updated: 2027-01-01T10:40:32-08:00
 - [WATCH: 'Whose throat do I get to choke’ if tariff approach fails, Tillis asks trade rep](./watch-whose-throat-do-i-get-to-choke-if-tariff-approach-fails-tillis-asks-trade-rep.md)  
 - [🗺️📍🚀 /wayfinder Nothing is too big to plan anymore](./wayfinder-nothing-is-too-big-to-plan-anymore.md)  
 - [⏳🗳️🙅 We Cannot Wait for the Ballot Box in November 2026 | Explainer](./we-cannot-wait-for-the-ballot-box-in-november-2026-explainer.md)  
+- [🔍💰💸 “We Found the Crypto Wallets”: ProPublica Traces Hundreds of Millions in Payouts to Trump & Sons](./we-found-the-crypto-wallets-propublica-traces-hundreds-of-millions-in-payouts-to-trump-sons.md)  
 - [⬆️💸💥💡⬇️ We Found The Radical Solution To Skyrocketing Grocery Prices](./we-found-the-radical-solution-to-skyrocketing-grocery-prices.md)  
 - [🛒💲📈 We Had 400 People Shop For Groceries. What We Found Will Shock You.](./we-had-400-people-shop-for-groceries-what-we-found-will-shock-you.md)  
 - [📢👂🆕💻✨ We heard you: the new Framework Laptop 13 Pro.](./we-heard-you-the-new-framework-laptop-13-pro.md)  

@@ -6,8 +6,16 @@ URL: https://bagrounds.org/books/principles-life-and-work
 share: true
 CTA: ⚖️ Align purpose.
 affiliate link: https://link.amazon/B0cKqzCd6
+image_date: 2027-01-01T19:20:03Z
+image_model: "@cf/black-forest-labs/flux-1-schnell"
+image_prompt: A high-angle, cinematic shot of a sleek, minimalist wooden desk. On the surface, a complex, interconnected mechanical gear system made of polished brass and glass sits next to a single, glowing DNA double-helix structure. Beside these, a pair of balanced scales rests, with a small, neatly arranged notebook and a fountain pen on one side, and a clear, geometric puzzle piece on the other. The lighting is soft and professional, casting long, clean shadows that emphasize structure and order. The color palette is composed of deep navy, warm wood tones, and subtle gold accents, evoking a sense of wisdom, precision, and systematic growth. The background is a blurred, neutral office environment, suggesting a space for deep thought and strategic planning.
+link_analysis_model: gemini-3.1-flash-lite-preview
+link_analysis_version: "2"
+link_analysis_time: 2027-01-01T00:00:00Z
+force_analyze_links: false
 ---
 # 🧬💼 Principles: Life and Work  
+![books-principles-life-and-work](../books-principles-life-and-work.jpg)  
 [🛒 Principles: Life and Work. As an Amazon Associate I earn from qualifying purchases.](https://link.amazon/B0cKqzCd6)  
   
 ## 🤖 AI Summary  
@@ -48,7 +56,7 @@ affiliate link: https://link.amazon/B0cKqzCd6
   
 ### ↔️ Similar  
   
-- 🧠 Thinking, Fast and Slow by Daniel Kahneman explores the cognitive biases and mental shortcuts that distort human judgment and decision-making.  
+- 🧠 [🤔🐇🐢 Thinking, Fast and Slow](./thinking-fast-and-slow.md) by Daniel Kahneman explores the cognitive biases and mental shortcuts that distort human judgment and decision-making.  
 - 🎯 The Effective Executive by Peter F. Drucker outlines systematic practices for managing time, setting priorities, and making sound organizational decisions.  
 - 🌱 An Everyone Culture by Robert Kegan and Lisa Laskow Lahey examines deliberately developmental organizations that use radical transparency and continuous feedback to accelerate personal growth.  
   

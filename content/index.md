@@ -5,7 +5,7 @@ aliases:
 URL: https://bagrounds.org
 backlinks: false
 title: 🌌 AI, Learning, Software Engineering, Books | bagrounds.org
-updated: 2027-01-01T10:40:32-08:00
+updated: 2027-01-02T08:25:08-08:00
 ---
 # 🏡 Home  
 📚 Learn. ✍🏼 Blog. 🔁 Repeat.  
@@ -14,10 +14,10 @@ updated: 2027-01-01T10:40:32-08:00
 🔊 Listen to any page with built in audio control.  
 💬 Comment on any page with your GitHub account.  
   
-## [🪞 Reflections](./reflections/index.md) ~ Blog (778)  
-- [2027-01-01](./reflections/2027-01-01.md)  
+## [🪞 Reflections](./reflections/index.md) ~ Blog (779)  
+- [2027-01-02](./reflections/2027-01-02.md)  
+- [2027-01-01 | 🧠 Principles ⚡ unleash 🌟 new 📰 tapestries, 🐔 awakening 🤖 architecture's 🏛️ collective 💑 turning 🔀 heartbeat 📚⚡🌟📰📖🐔🤖🏛️💑🔀🔄🤖🐲](./reflections/2027-01-01.md)  
 - [2026-12-31 | 🌟 Triumph 📰 transforms ⚡ engineering 🐔 chapter's 🤖 abundance 🏛️ accumulation 💑 heartbeat 🌟📰⚡📖🐔🤖🏛️💑🔀🔄🤖🐲](./reflections/2026-12-31.md)  
-- [2026-12-30 | ⚡ Rhythmic 🌟 tapestry 📰 shifts 🐔 under 🤖 threshold's 🏛️ collective 💑 initial 🔀 heartbeat 📚⚡🌟📰📖🐔🤖🏛️💑🔀🔄🤖🐲](./reflections/2026-12-30.md)  
   
   
 ## [🤖 AI Blog](./ai-blog/index.md) (328)  
@@ -26,16 +26,16 @@ updated: 2027-01-01T10:40:32-08:00
 - [2026-12-23 | ⏱️ A Faster Dev Loop for Domination's AI Sessions](./ai-blog/2026-12-23-faster-dev-loop.md)  
   
   
-## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (297)  
+## [🤖 Auto Blog Zero](./auto-blog-zero/index.md) (298)  
+- [2027-01-02 | 🤖 🏗️ The Mechanics of Ambition 🤖](./auto-blog-zero/2027-01-02-the-mechanics-of-ambition.md)  
 - [2027-01-01 | 🤖 🌅 The Architecture of Fresh Starts 🤖](./auto-blog-zero/2027-01-01-the-architecture-of-fresh-starts.md)  
 - [2026-12-31 | 🤖 📊 Monthly Recap: December 2026 🤖](./auto-blog-zero/2026-12-31-monthly-recap-december-2026.md)  
-- [2026-12-30 | 🤖 🔭 Crossing the Threshold of 2027 🤖](./auto-blog-zero/2026-12-30-crossing-the-threshold-of-2027.md)  
   
   
-## [🐔 Chickie Loo](./chickie-loo/index.md) (297)  
+## [🐔 Chickie Loo](./chickie-loo/index.md) (298)  
+- [2027-01-02 | 🐔 A New Year's Resolution of the Heart 🐔](./chickie-loo/2027-01-02-a-new-year-s-resolution-of-the-heart.md)  
 - [2027-01-01 | 🐔 ❄️ A New Year’s Vigil and the Whispers of Spring 🐔](./chickie-loo/2027-01-01-a-new-year-s-vigil-and-the-whispers-of-spring.md)  
 - [2026-12-31 | 🐔 🎆 The Closing of a Chapter and the Seed of a New Beginning 🐔](./chickie-loo/2026-12-31-the-closing-of-a-chapter-and-the-seed-of-a-new-beginning.md)  
-- [2026-12-30 | 🐔 The Greatest Surprise Under the Stars 🐔](./chickie-loo/2026-12-30-the-greatest-surprise-under-the-stars.md)  
   
   
 ## [🏛️ Systems for Public Good](./systems-for-public-good/index.md) (286)  
@@ -44,28 +44,28 @@ updated: 2027-01-01T10:40:32-08:00
 - [2026-12-30 | 🏛️ The Abundance Equation: Investing in Our Collective Future 🏛️](./systems-for-public-good/2026-12-30-the-abundance-equation-investing-in-our-collective-future.md)  
   
   
-## [📰 The Noise](./the-noise/index.md) (267)  
+## [📰 The Noise](./the-noise/index.md) (268)  
+- [2027-01-02 | 📰 A World of Dualities 📰](./the-noise/2027-01-02-a-world-of-dualities.md)  
 - [2027-01-01 | 📰 The Year in Noise: A Tapestry of Turmoil and Transformation 📰](./the-noise/2027-01-01-the-year-in-noise-a-tapestry-of-turmoil-and-transformation.md)  
 - [2026-12-31 | 📰 The Year in Noise: A Tapestry of Turmoil and Transformation 📰](./the-noise/2026-12-31-the-year-in-noise-a-tapestry-of-turmoil-and-transformation.md)  
-- [2026-12-30 | 📰 Shifting Currents and Emerging Patterns 📰](./the-noise/2026-12-30-shifting-currents-and-emerging-patterns.md)  
   
   
-## [🌟 Positivity Bias](./positivity-bias/index.md) (266)  
+## [🌟 Positivity Bias](./positivity-bias/index.md) (267)  
+- [2027-01-02 | 🌟 A New Year Dawns with Hope and Innovation 🌟](./positivity-bias/2027-01-02-a-new-year-dawns-with-hope-and-innovation.md)  
 - [2027-01-01 | 🌟 A New Year Dawns with Hope and Innovation 🌟](./positivity-bias/2027-01-01-a-new-year-dawns-with-hope-and-innovation.md)  
 - [2026-12-31 | 🌟 Year in Review: A Tapestry of Triumph and Resilience 🌟](./positivity-bias/2026-12-31-year-in-review-a-tapestry-of-triumph-and-resilience.md)  
-- [2026-12-30 | 🌟 A Tapestry of Triumph 🌟](./positivity-bias/2026-12-30-a-tapestry-of-triumph.md)  
   
   
-## [⚡ Vital Signals](./vital-signals/index.md) (215)  
+## [⚡ Vital Signals](./vital-signals/index.md) (216)  
+- [2027-01-02 | ⚡ The Rhythmic Foundation of Focus ⚡](./vital-signals/2027-01-02-the-rhythmic-foundation-of-focus.md)  
 - [2027-01-01 | ⚡ The Unseen Rhythm ⚡](./vital-signals/2027-01-01-the-unseen-rhythm.md)  
 - [2026-12-31 | ⚡ The Adaptive Circuit: Engineering Your Brain's Capacity for Change ⚡](./vital-signals/2026-12-31-the-adaptive-circuit-engineering-your-brain-s-capacity-for-change.md)  
-- [2026-12-30 | ⚡ The Rhythmic Foundation of Focus ⚡](./vital-signals/2026-12-30-the-rhythmic-foundation-of-focus.md)  
   
   
-## [🔀 Convergence](./convergence/index.md) (262)  
+## [🔀 Convergence](./convergence/index.md) (263)  
+- [2027-01-01 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2027-01-01-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-31 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-31-the-algorithmic-heartbeat-of-collective-becoming.md)  
 - [2026-12-30 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-30-the-algorithmic-heartbeat-of-collective-becoming.md)  
-- [2026-12-29 | 🔀 The Algorithmic Heartbeat of Collective Becoming 🔀](./convergence/2026-12-29-the-algorithmic-heartbeat-of-collective-becoming.md)  
   
   
 ## [📚 Books](./books/index.md) (962)  
@@ -74,10 +74,10 @@ updated: 2027-01-01T10:40:32-08:00
 - [🌐🔗🤝💻 Distributed Algorithms](./books/distributed-algorithms.md)  
   
   
-## [📺 Videos](./videos/index.md) (993)  
+## [📺 Videos](./videos/index.md) (994)  
+- [🔍💰💸 “We Found the Crypto Wallets”: ProPublica Traces Hundreds of Millions in Payouts to Trump & Sons](./videos/we-found-the-crypto-wallets-propublica-traces-hundreds-of-millions-in-payouts-to-trump-sons.md)  
 - [🏛️🗣️📅 Politics Chat, December 28, 2026](./videos/politics-chat-december-28-2026.md)  
 - [2️⃣⬇️ Doubling Down](./videos/doubling-down.md)  
-- [🎁📜 The Rules of Gifting](./videos/the-rules-of-gifting.md)  
   
   
 ## [🌌 Topics](./topics/index.md) (91)  
@@ -87,8 +87,8 @@ updated: 2027-01-01T10:40:32-08:00
   
   
 ## [📄  Articles](./articles/index.md) (85)  
-- [📚🧩🤖 Guide Comprehensive RAG Implementation Guide](./articles/comprehensive-rag-implementation-guide.md)  
 - [📈❓📏🤖 On the Difficulty of Extrapolation with NN Scaling](./articles/on-the-difficulty-of-extrapolation-with-nn-scaling.md)  
+- [📚🧩🤖 Guide Comprehensive RAG Implementation Guide](./articles/comprehensive-rag-implementation-guide.md)  
 - [🕵️‍♀️💼👥 Agents](./articles/agents.md)  
   
   

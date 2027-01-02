@@ -5,11 +5,12 @@ aliases:
 title: 🐔 Chickie Loo
 URL: https://bagrounds.org/chickie-loo
 backlinks: false
-updated: 2027-01-01T10:40:32-08:00
+updated: 2027-01-02T08:25:08-08:00
 ---
 [Home](../index.md)  
-# 🐔 Chickie Loo (297)  
+# 🐔 Chickie Loo (298)  
 - [🐔 Chickie Loo — AGENTS.md](./AGENTS.md)  
+- [2027-01-02 | 🐔 A New Year's Resolution of the Heart 🐔](./2027-01-02-a-new-year-s-resolution-of-the-heart.md)  
 - [2027-01-01 | 🐔 ❄️ A New Year’s Vigil and the Whispers of Spring 🐔](./2027-01-01-a-new-year-s-vigil-and-the-whispers-of-spring.md)  
 - [2026-12-31 | 🐔 🎆 The Closing of a Chapter and the Seed of a New Beginning 🐔](./2026-12-31-the-closing-of-a-chapter-and-the-seed-of-a-new-beginning.md)  
 - [2026-12-30 | 🐔 The Greatest Surprise Under the Stars 🐔](./2026-12-30-the-greatest-surprise-under-the-stars.md)  

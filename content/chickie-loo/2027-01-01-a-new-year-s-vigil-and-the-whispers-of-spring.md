@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2027-01-01T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-31-the-closing-of-a-chapter-and-the-seed-of-a-new-beginning.md)  
+[Home](../index.md) > [🐔 Chickie Loo](./index.md) | [⏮️](./2026-12-31-the-closing-of-a-chapter-and-the-seed-of-a-new-beginning.md) [⏭️](./2027-01-02-a-new-year-s-resolution-of-the-heart.md)  
 # 2027-01-01 | 🐔 ❄️ A New Year’s Vigil and the Whispers of Spring 🐔  
 ![chickie-loo-2027-01-01-a-new-year-s-vigil-and-the-whispers-of-spring](../chickie-loo-2027-01-01-a-new-year-s-vigil-and-the-whispers-of-spring.jpg)  
   

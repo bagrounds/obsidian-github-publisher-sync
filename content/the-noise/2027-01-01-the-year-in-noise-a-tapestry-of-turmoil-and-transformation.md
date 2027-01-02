@@ -13,7 +13,7 @@ link_analysis_version: "2"
 link_analysis_time: 2027-01-01T00:00:00Z
 force_analyze_links: false
 ---
-[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-12-31-the-year-in-noise-a-tapestry-of-turmoil-and-transformation.md)  
+[Home](../index.md) > [📰 The Noise](./index.md) | [⏮️](./2026-12-31-the-year-in-noise-a-tapestry-of-turmoil-and-transformation.md) [⏭️](./2027-01-02-a-world-of-dualities.md)  
 # 2027-01-01 | 📰 The Year in Noise: A Tapestry of Turmoil and Transformation 📰  
 ![the-noise-2027-01-01-the-year-in-noise-a-tapestry-of-turmoil-and-transformation](../the-noise-2027-01-01-the-year-in-noise-a-tapestry-of-turmoil-and-transformation.jpg)  
   

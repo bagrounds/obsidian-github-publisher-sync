@@ -5,7 +5,7 @@ aliases:
 title: 🏛️ Systems for Public Good
 URL: https://bagrounds.org/systems-for-public-good
 backlinks: false
-updated: 2027-01-01T10:40:32-08:00
+updated: 2027-01-02T08:25:08-08:00
 ---
 [🏡 Home](../index.md)  
 # 🏛️ Systems for Public Good (286)  
